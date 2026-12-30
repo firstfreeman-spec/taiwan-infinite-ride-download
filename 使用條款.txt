@@ -1,0 +1,11 @@
+無限環島｜使用條款
+
+1. 你可以免費下載、執行這個遊戲，也可以錄影、截圖和直播。
+2. 請不要重新上傳或販賣遊戲檔案，也不要把裡面的模型、貼圖或聲音拆出來使用。各項素材另有自己的授權，見「素材署名.txt」；那些授權給你的權利不受本條款限制。
+3. 「地圖資料」資料夾依 Open Database License (ODbL) 1.0 提供，你可以依該授權使用、修改和分享，不受第 2 條限制。
+4. 遊戲按現狀提供，不保證沒有錯誤，也不保證適合你的電腦。在法律允許的範圍內，作者不負責使用遊戲造成的損失。
+5. 本遊戲使用 Unreal Engine。在法律允許的範圍內，Epic Games, Inc. 及其關係企業不對本遊戲或其中的 Unreal Engine 技術提供任何明示或默示的保證，也不負任何責任。
+
+This product is provided "as is". To the maximum extent permitted by law, Epic Games, Inc. and its affiliates disclaim all warranties, conditions and liabilities, express or implied, relating to the Unreal Engine technology included in this product.
+
+本遊戲與 Epic Games 及素材的各位作者沒有合作或背書關係。
