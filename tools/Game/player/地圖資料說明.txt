@@ -1,0 +1,12 @@
+這個資料夾是遊戲使用的小琉球地圖資料。
+
+island.json 由 OpenStreetMap 的道路、海岸線、房屋輪廓與景點，加上內政部的地形高度製作，經過裁切、平滑、修整與補充推估。坐標為 EPSG:3826（TWD97 / TM2 121），單位公尺。
+
+© OpenStreetMap contributors
+本資料依 Open Database License (ODbL) 1.0 提供：
+https://opendatacommons.org/licenses/odbl/1-0/
+OpenStreetMap 的版權說明：
+https://www.openstreetmap.org/copyright
+
+地形高度：內政部「全臺灣 20 公尺網格數值地形模型 DTM 資料」2025 年版與 2026 年版，政府資料開放授權條款第 1 版。
+https://data.gov.tw/license

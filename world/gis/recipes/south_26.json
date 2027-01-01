@@ -1,0 +1,147 @@
+{
+ "release": "south-26",
+ "version": "0.1.0",
+ "source_year": 2023,
+ "tiles": [
+  "tw121_255_2518",
+  "tw121_256_2518",
+  "tw121_257_2518",
+  "tw121_257_2519",
+  "tw121_258_2519"
+ ],
+ "buffer_m": 80,
+ "unverified": [
+  {
+   "from_m": 0,
+   "to_m": 4510,
+   "reason": "中線更新於 202407 至 202607，地形日期 20200617 至 20231204，未逐段核對是否相符"
+  },
+  {
+   "from_m": 0,
+   "to_m": 4510,
+   "reason": "每向路寬 7 m 為估計值，慢車道、分隔島、路口與號誌未製作"
+  },
+  {
+   "from_m": 0,
+   "to_m": 4510,
+   "reason": "官方里程與機車通行規定未逐段核對，里程由套件邊界起算"
+  },
+  {
+   "from_m": 0,
+   "to_m": 4510,
+   "reason": "橋梁為簡化橋面，橋寬、厚度、護欄與高程為估計，橋墩未製作"
+  },
+  {
+   "from_m": 0,
+   "to_m": 4510,
+   "reason": "大溪明隧道若在本批範圍內，以平面道路處理，未製作棚架"
+  }
+ ],
+ "dtm": {
+  "title": "2025 年版全臺灣 20 公尺網格數值地形模型 DTM 資料",
+  "url": "https://data.gov.tw/dataset/176927",
+  "license": "政府資料開放授權條款第 1 版",
+  "attribution": "內政部 2025",
+  "sheets": [
+   "96184082",
+   "96184083",
+   "96184084",
+   "96184092",
+   "96184093",
+   "96184094"
+  ],
+  "sha256": {
+   "96184082dem.hdr": "9a20265184e76908a4be777e1d8f2d77febf3830b680f4aca40ef331e93a2e5c",
+   "96184082dem.grd": "896ca93030447726a180c069162143b749054774f1db981fad4aa96e82351283",
+   "96184083dem.hdr": "81077d6e809a6e94afc7cf8421c218a0f684e0c4748bab575401dad5faf4c637",
+   "96184083dem.grd": "f80384e3085ef684be1ae34247ceb6946031a67b931ea1186571f5b65b633a56",
+   "96184084dem.hdr": "e1675d3526baf0a2b1293deb32e1cee0c8b4408697c091393bf1ebfb13788792",
+   "96184084dem.grd": "6c80c3d4c0096351ae69959cb69a7d82369b67d60f0e32b5886f1b4a92808d5d",
+   "96184092dem.hdr": "20d086e27ba949127f8028e32c26c3de2e4fbdf96093c28a5d1c4d40f195dab6",
+   "96184092dem.grd": "c69f6d1e8fc46f09ac23c22d8abd1bd70ab4a91de36da13a5e6c0beae1fed2d3",
+   "96184093dem.hdr": "a686870a6d031080198d49af3df532cfc40923f1c32b860e639c56d8bc173808",
+   "96184093dem.grd": "07b245522c6635fe97d4f71e50e18d9e00e569b2299c89c21592c62978ace9ee",
+   "96184094dem.hdr": "6c041e3d8ee4cb4ad2eba0a0fa6ed435fae0208461121dbdefceef4d9d5d9292",
+   "96184094dem.grd": "e23da33d3fd0dcd90bc881f7dbec1f1f0f093da7d1c8b53aefaf17a07e78a56c"
+  },
+  "other_years": [
+   {
+    "sheet": "96184082",
+    "date": "20200617",
+    "reason": "該圖幅在所用版本中沒有其他年份的資料。負責人 2026-12-24 指示使用現有最新資料"
+   }
+  ],
+  "other_datums": [
+   {
+    "sheet": "96184082",
+    "datum": "TWD97[2010]",
+    "reason": "道路不經過此幅，與鄰幅重疊處高差為零"
+   }
+  ]
+ },
+ "road": {
+  "title": "國道及省道（含快速公路以上等級）道路中線",
+  "url": "https://data.gov.tw/dataset/73232",
+  "license": "政府資料開放授權條款第 1 版",
+  "attribution": "內政部國土測繪中心 2026",
+  "sha256": "3ef1ce96d3fe1bfa75d343c4b5bc0ae3a47ccc14b7a969f8555be192436f29b9",
+  "number": "台9+台9戊",
+  "heading": "west",
+  "width_m": 7.0,
+  "speed_mps": 13.889,
+  "spacing_m": 0.2,
+  "smooth_half_window_m": 10,
+  "max_offset_m": 9,
+  "profile_half_window_m": 50
+ },
+ "network": {
+  "snap_m": 20,
+  "bridge_anchor_m": 30,
+  "deck_thickness_m": 1.0,
+  "routes": [
+   {
+    "id": "main",
+    "from": [
+     258880.6,
+     2520039.7
+    ],
+    "to": [
+     255073.1,
+     2517960.6
+    ],
+    "via": []
+   }
+  ],
+  "joins": [
+   {
+    "tile": "tw121_258_2520",
+    "version": "0.1.0",
+    "sha256": "edfdd08b14fec94e4de69f092c48fbbc3beab7cedc7c0252aa80bc8da11e71cf",
+    "terrain_only": true
+   },
+   {
+    "tile": "tw121_259_2520",
+    "version": "0.1.0",
+    "sha256": "00c33abf72c86ccc92b6976ac830b5a895c4631861183472aa735939e2ce850a",
+    "terrain_only": true
+   }
+  ],
+  "level_decks": [],
+  "surface_tunnels": [
+   "大溪明隧道"
+  ],
+  "skip_tunnels": [
+   "草埔森永隧道"
+  ],
+  "ease": [
+   {
+    "at": [
+     258666.6,
+     2519312.9
+    ],
+    "radius_m": 60,
+    "half_m": 20
+   }
+  ]
+ }
+}

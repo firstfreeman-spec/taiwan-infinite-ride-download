@@ -1,0 +1,106 @@
+{
+ "release": "loop15-03",
+ "version": "0.1.0",
+ "source_year": 2022,
+ "tiles": [
+  "tw121_327_2729",
+  "tw121_327_2730",
+  "tw121_327_2731",
+  "tw121_328_2729",
+  "tw121_328_2731"
+ ],
+ "buffer_m": 140,
+ "unverified": [
+  {
+   "from_m": 0,
+   "to_m": 3891,
+   "reason": "中線更新於 202408 至 202609，地形日期 20220712 至 20220712，未逐段核對是否相符"
+  },
+  {
+   "from_m": 0,
+   "to_m": 3891,
+   "reason": "每向路寬 7 m 為估計值，慢車道、分隔島、路口與號誌未製作"
+  },
+  {
+   "from_m": 0,
+   "to_m": 3891,
+   "reason": "官方里程與機車通行規定未逐段核對，里程由套件邊界起算"
+  }
+ ],
+ "dtm": {
+  "title": "2026 年版全臺灣 20 公尺網格數值地形模型 DTM 資料",
+  "url": "https://data.gov.tw/dataset/178729",
+  "license": "政府資料開放授權條款第 1 版",
+  "attribution": "內政部 2026",
+  "sheets": [
+   "97222021",
+   "97222031"
+  ],
+  "sha256": {
+   "97222021dem.hdr": "162b26a64f70e6300708b67c079979999a4412d1f673d6758253ded1f6b56a17",
+   "97222021dem.grd": "c7a47ad573e6b6ba6584879f726c57b12d79f23693125cb2dbbb894ec0a02e53",
+   "97222031dem.hdr": "f6df1ee853de5a28419a948c84686320b7f87bf7990e58e4c4f4d5cda97ecab3",
+   "97222031dem.grd": "1bd785306dbb0cfb3d9cec592bed01330b7fcf54a10a354c93792cd19fce8ec4"
+  },
+  "other_years": []
+ },
+ "road": {
+  "title": "國道及省道（含快速公路以上等級）道路中線",
+  "url": "https://data.gov.tw/dataset/73232",
+  "license": "政府資料開放授權條款第 1 版",
+  "attribution": "內政部國土測繪中心 2026",
+  "sha256": "3ef1ce96d3fe1bfa75d343c4b5bc0ae3a47ccc14b7a969f8555be192436f29b9",
+  "number": "台9",
+  "heading": "south",
+  "width_m": 7.0,
+  "speed_mps": 13.889,
+  "spacing_m": 0.15,
+  "smooth_half_window_m": 10,
+  "max_offset_m": 9,
+  "profile_half_window_m": 50
+ },
+ "network": {
+  "snap_m": 3.0,
+  "bridge_anchor_m": 30,
+  "deck_thickness_m": 1.0,
+  "routes": [
+   {
+    "id": "main",
+    "from": [
+     327870.4,
+     2732099.3
+    ],
+    "to": [
+     328331.4,
+     2728900.3
+    ],
+    "via": []
+   }
+  ],
+  "joins": [
+   {
+    "tile": "tw121_327_2732",
+    "version": "0.1.0",
+    "sha256": "f157daea6c11e46d337837c946e0546cbb0729d513480c342203dd6901d859af",
+    "terrain_only": true
+   }
+  ],
+  "level_decks": [],
+  "reverse_ends": [
+   [
+    328346.7,
+    2728900.8
+   ],
+   [
+    327884.4,
+    2732099.9
+   ]
+  ],
+  "roadless_tiles": [
+   "tw121_328_2731"
+  ],
+  "exact_merge": true,
+  "fine_nodes": true,
+  "min_radius_m": 10
+ }
+}

@@ -1,0 +1,139 @@
+{
+  "release": "north-04",
+  "version": "0.1.0",
+  "source_year": 2023,
+  "tiles": [
+    "tw121_288_2602",
+    "tw121_288_2603",
+    "tw121_288_2604"
+  ],
+  "buffer_m": 140,
+  "unverified": [
+    {
+      "from_m": 0,
+      "to_m": 3030,
+      "reason": "來源雙中線為 2024 年更新，2023 年是否已為分隔道路未核對"
+    },
+    {
+      "from_m": 100,
+      "to_m": 3030,
+      "reason": "地形為 2022 年 7 月測製，與 2023 年是否有差異未核對"
+    },
+    {
+      "from_m": 0,
+      "to_m": 3030,
+      "reason": "現場機車通行未獲官方確認"
+    },
+    {
+      "from_m": 0,
+      "to_m": 3030,
+      "reason": "官方里程坐標未取得，里程由 N2602000 起算投影距離"
+    },
+    {
+      "from_m": 0,
+      "to_m": 3030,
+      "reason": "路口與迴轉道未製作，中央分隔開口位置未查證"
+    },
+    {
+      "from_m": 850,
+      "to_m": 915,
+      "reason": "瑞興橋的實際橋長與橋面高程未查證"
+    },
+    {
+      "from_m": 930,
+      "to_m": 970,
+      "reason": "航照可見東側有大橋在此與台 9 線相接，路口與該橋未製作"
+    }
+  ],
+  "dtm": {
+    "title": "2025 年版全臺灣 20 公尺網格數值地形模型 DTM 資料",
+    "url": "https://data.gov.tw/dataset/176927",
+    "license": "政府資料開放授權條款第 1 版",
+    "attribution": "內政部 2025",
+    "sheets": [
+      "96202075",
+      "96202076",
+      "96202085",
+      "96202086",
+      "96202095",
+      "96202096"
+    ],
+    "sha256": {
+      "96202075dem.hdr": "07e4cd63e19f70fee7d8922d8fda01b3dbddbfdca1c2d14f8716868d11533686",
+      "96202075dem.grd": "b8ce6b23c0edd43eaaea48a7d3bd6e18a847f926adab0da181cf517c98e10b28",
+      "96202076dem.hdr": "add5f6e9ec986a3b30fe4a5e11964ff3fbcfd24fe08f9cc224a1a91095371e9a",
+      "96202076dem.grd": "876ee381d7e5ffbe74c53cc773957f51bd76d8dd9c6b8866bf8b86fa754f0ca6",
+      "96202085dem.hdr": "78bc06b43c2314471e325eb849d813fdc4b07d3f21a30952a20dd1707f3a17dc",
+      "96202085dem.grd": "5b08462ac93feea17e50a71d7911d0773f2f25f086419198cd1168b9051eb789",
+      "96202086dem.hdr": "70ddebabe9a2080c9858882c86f9c064f9f644806572ae60361a20cc150fa116",
+      "96202086dem.grd": "60922a6bb527cd0368ecaa190425978c7df5f55bf4efbdb4c721c25f6f33247e",
+      "96202095dem.hdr": "227626d4a6882ef89509262b7e74911066ad63cb73dca2053930549977d3851a",
+      "96202095dem.grd": "7c80e6fe84172f97c2d4880cdcab1bd202f1ad598de7cb2315950a8d89566d9a",
+      "96202096dem.hdr": "02fabc754c42f855d01715e697ff59d19172202be64cd8aa8b52c56d6d77e1d9",
+      "96202096dem.grd": "aade01d3643f5e7bf0039c04a9bc1433adabc9d8279011d79b42f47c5b1fdf61"
+    },
+    "other_years": [
+      {
+        "sheet": "96202075",
+        "date": "20220701",
+        "reason": "已下載的官方 DTM 中，此圖幅為 2022 年 7 月版本，與相鄰圖幅的重疊點高差在 2 cm 容差內"
+      },
+      {
+        "sheet": "96202076",
+        "date": "20220701",
+        "reason": "已下載的官方 DTM 中，此圖幅為 2022 年 7 月版本，與相鄰圖幅的重疊點高差在 2 cm 容差內"
+      },
+      {
+        "sheet": "96202085",
+        "date": "20220701",
+        "reason": "已下載的官方 DTM 中，此圖幅為 2022 年 7 月版本，與相鄰圖幅的重疊點高差在 2 cm 容差內"
+      },
+      {
+        "sheet": "96202086",
+        "date": "20220701",
+        "reason": "已下載的官方 DTM 中，此圖幅為 2022 年 7 月版本，與相鄰圖幅的重疊點高差在 2 cm 容差內"
+      }
+    ]
+  },
+  "road": {
+    "title": "國道及省道（含快速公路以上等級）道路中線",
+    "url": "https://data.gov.tw/dataset/73232",
+    "license": "政府資料開放授權條款第 1 版",
+    "attribution": "內政部國土測繪中心 2026",
+    "sha256": "3ef1ce96d3fe1bfa75d343c4b5bc0ae3a47ccc14b7a969f8555be192436f29b9",
+    "number": "台9",
+    "heading": "north",
+    "width_m": 7.0,
+    "speed_mps": 13.889,
+    "spacing_m": 1,
+    "smooth_half_window_m": 10,
+    "max_offset_m": 1,
+    "profile_half_window_m": 50
+  },
+  "network": {
+    "snap_m": 60,
+    "bridge_anchor_m": 30,
+    "deck_thickness_m": 1.5,
+    "routes": [
+      {
+        "id": "main",
+        "from": [
+          288502,
+          2601900
+        ],
+        "to": [
+          288568,
+          2605100
+        ],
+        "via": []
+      }
+    ],
+    "joins": [
+      {
+        "tile": "tw121_288_2601",
+        "version": "0.2.0",
+        "sha256": "34520b6ae9f2136a5d849b5f99c7fbb30cccc8cff03031304e73166f08549a07"
+      }
+    ]
+  }
+}

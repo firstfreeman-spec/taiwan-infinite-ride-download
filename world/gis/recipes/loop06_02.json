@@ -1,0 +1,108 @@
+{
+ "release": "loop06-02",
+ "version": "0.1.0",
+ "source_year": 2025,
+ "tiles": [
+  "tw121_189_2593",
+  "tw121_189_2594",
+  "tw121_190_2594",
+  "tw121_190_2595",
+  "tw121_191_2595"
+ ],
+ "buffer_m": 140,
+ "unverified": [
+  {
+   "from_m": 0,
+   "to_m": 3811,
+   "reason": "中線更新於 201408 至 202410，地形日期 20250819 至 20250819，未逐段核對是否相符"
+  },
+  {
+   "from_m": 0,
+   "to_m": 3811,
+   "reason": "每向路寬 7 m 為估計值，慢車道、分隔島、路口與號誌未製作"
+  },
+  {
+   "from_m": 0,
+   "to_m": 3811,
+   "reason": "官方里程與機車通行規定未逐段核對，里程由套件邊界起算"
+  }
+ ],
+ "dtm": {
+  "title": "2026 年版全臺灣 20 公尺網格數值地形模型 DTM 資料",
+  "url": "https://data.gov.tw/dataset/178729",
+  "license": "政府資料開放授權條款第 1 版",
+  "attribution": "內政部 2026",
+  "sheets": [
+   "94191016",
+   "94191017",
+   "94191018",
+   "94191026",
+   "94191027",
+   "94191028"
+  ],
+  "sha256": {
+   "94191016dem.hdr": "05a6c880ffcea3268c3f76e9c816b1dcf9a5c88987ac284733870d3a979d65c0",
+   "94191016dem.grd": "53bf89ec43979f060f02e9bd3242329e0853fa90a3a5074af74f419fbcd08511",
+   "94191017dem.hdr": "67b7181b29a0b4206feae5d795be9ac0f050d3ca5df74ec911c038e6a4f4f6af",
+   "94191017dem.grd": "0e23b1405f034a282951f49d0c8fd4130b9e9cce010cd9f01645e407a47be078",
+   "94191018dem.hdr": "ea4d754adb807bb311ca592f63aad9b482c8d7723a418a9cbdd90d81bd8fcba7",
+   "94191018dem.grd": "28102a074e7ee025ee00b6d4e7fb1ebb5d18c498baf912a448dcec75d57b5093",
+   "94191026dem.hdr": "45536fb16287a9f8cf75dd058a81afd38c0eca27f3ca86ef95c268e2a86f646d",
+   "94191026dem.grd": "70b4e3c1091ecbc22fe0a8e8e75a5bd8a63a497df1e5c31e9cc840379159dd28",
+   "94191027dem.hdr": "18e35f2ff8f47c0d2317827383e9ed90c6723f05cc1e791eb4a0ac8bc9b73bcd",
+   "94191027dem.grd": "30312775a5e8e3c4940a3b67ba1499e78e0c402e8de6375e1dfe6facb58c94e1",
+   "94191028dem.hdr": "fea2bf849c4d46dde091b476c3511705b3fc1fe9ea83c1b11c9c53b2a732abc6",
+   "94191028dem.grd": "6ab35a144beb7bf52842b5ac327e8fbfdee1781d93ec10382126fb3fa423e534"
+  },
+  "other_years": []
+ },
+ "road": {
+  "title": "國道及省道（含快速公路以上等級）道路中線",
+  "url": "https://data.gov.tw/dataset/73232",
+  "license": "政府資料開放授權條款第 1 版",
+  "attribution": "內政部國土測繪中心 2026",
+  "sha256": "3ef1ce96d3fe1bfa75d343c4b5bc0ae3a47ccc14b7a969f8555be192436f29b9",
+  "number": "台1",
+  "heading": "north",
+  "width_m": 7.0,
+  "speed_mps": 13.889,
+  "spacing_m": 0.4,
+  "smooth_half_window_m": 10,
+  "max_offset_m": 4.5,
+  "profile_half_window_m": 50
+ },
+ "network": {
+  "snap_m": 20,
+  "bridge_anchor_m": 30,
+  "deck_thickness_m": 1.0,
+  "routes": [
+   {
+    "id": "main",
+    "from": [
+     188901.4,
+     2592910.5
+    ],
+    "to": [
+     191453.9,
+     2596099.6
+    ],
+    "via": []
+   }
+  ],
+  "joins": [
+   {
+    "tile": "tw121_188_2592",
+    "version": "0.1.0",
+    "sha256": "5c4afef04b2de5bb523fb4f2fb67d3a7973a99b74457ba5239753b177bb692c9",
+    "terrain_only": true
+   },
+   {
+    "tile": "tw121_188_2593",
+    "version": "0.1.0",
+    "sha256": "fe3140990936c089997a914666d80ebfc626a87db2dc203729f257c88d576e36",
+    "terrain_only": true
+   }
+  ],
+  "level_decks": []
+ }
+}

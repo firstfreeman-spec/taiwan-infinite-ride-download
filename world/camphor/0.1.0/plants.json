@@ -1,0 +1,105 @@
+{
+ "version": "0.1.0",
+ "license": "project-internal",
+ "source": "專案自製，程式產生，未使用外部模型或照片",
+ "species": {
+  "name": "樟樹",
+  "scientific": "Cinnamomum camphora",
+  "basis": "QA-015 報告引用公路局路樹清冊，舞鶴段樟樹多為 7–10 m，未經獨立檢驗"
+ },
+ "dimensions": "高度參考路樹清冊，其餘為估計值，未經現場量測",
+ "blender": "5.3.1",
+ "units": "m",
+ "up": "+Y",
+ "north": "-Z",
+ "origin": "地面中心",
+ "assets": [
+  {
+   "asset": "camphor_a",
+   "label": "樟樹，大株",
+   "lods": [
+    {
+     "path": "camphor_a_lod0.glb",
+     "triangles": 11270,
+     "bytes": 2184084,
+     "sha256": "9d45843463a19a14010b1f008897f2434c408338fd89891a1461f9b5ec6b9cff"
+    },
+    {
+     "path": "camphor_a_lod1.glb",
+     "triangles": 3098,
+     "bytes": 1813864,
+     "sha256": "2f85e8762c5ead1d776efb469f640b5bcbddf9044ca1452e2bcb39f31fde2411"
+    },
+    {
+     "path": "camphor_a_lod2.glb",
+     "triangles": 1352,
+     "bytes": 1725132,
+     "sha256": "746e631e460c43709f206168759928060dd7f92caa9fe668ed0d52326b63cb5f"
+    }
+   ],
+   "collision": {
+    "shape": "capsule",
+    "radius_m": 0.19,
+    "height_m": 2.6
+   }
+  },
+  {
+   "asset": "camphor_b",
+   "label": "樟樹，中株",
+   "lods": [
+    {
+     "path": "camphor_b_lod0.glb",
+     "triangles": 8640,
+     "bytes": 2058096,
+     "sha256": "180db559f9a8e33279747293d3f3245f78aa2b465ca640043705b6f8d6fe1fbd"
+    },
+    {
+     "path": "camphor_b_lod1.glb",
+     "triangles": 2448,
+     "bytes": 1781208,
+     "sha256": "a32e34e6eaac36629a45f42de60017ca081a6ea30c4e8ad8d2af4dc842d1519a"
+    },
+    {
+     "path": "camphor_b_lod2.glb",
+     "triangles": 1072,
+     "bytes": 1712572,
+     "sha256": "cc25f2ef8b29c001aad1f953115836abfe2ecccc6f6af81e41fd1f0bb55a8f82"
+    }
+   ],
+   "collision": {
+    "shape": "capsule",
+    "radius_m": 0.13,
+    "height_m": 2.2
+   }
+  },
+  {
+   "asset": "camphor_c",
+   "label": "樟樹，幼株",
+   "lods": [
+    {
+     "path": "camphor_c_lod0.glb",
+     "triangles": 4360,
+     "bytes": 1851344,
+     "sha256": "dca9ced10fe0ed80f6a63c98d936c17a4c1c2488e2b180bbf3619fdc828a3ccf"
+    },
+    {
+     "path": "camphor_c_lod1.glb",
+     "triangles": 1372,
+     "bytes": 1726052,
+     "sha256": "fc1967883015ee6d257f4a8d52b60857b4ca1ad7d68f79bed74c330b8a06b33c"
+    },
+    {
+     "path": "camphor_c_lod2.glb",
+     "triangles": 624,
+     "bytes": 1692476,
+     "sha256": "ac1aba50bb800429526870f98d5980d6bd845784abeca3664ff99132a1e8f3f2"
+    }
+   ],
+   "collision": {
+    "shape": "capsule",
+    "radius_m": 0.07,
+    "height_m": 1.7
+   }
+  }
+ ]
+}

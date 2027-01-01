@@ -1,0 +1,90 @@
+{
+  "release": "north-02",
+  "version": "0.1.0",
+  "source_year": 2023,
+  "tiles": [
+    "tw121_287_2597",
+    "tw121_287_2598",
+    "tw121_287_2599"
+  ],
+  "buffer_m": 140,
+  "unverified": [
+    {
+      "from_m": 0,
+      "to_m": 2310,
+      "reason": "雙中線多為 2024 年更新，2023 年是否已為分隔道路未核對"
+    },
+    {
+      "from_m": 0,
+      "to_m": 2310,
+      "reason": "現場機車通行未獲官方確認"
+    },
+    {
+      "from_m": 0,
+      "to_m": 2310,
+      "reason": "官方里程坐標未取得，里程由 E287000 起算投影距離"
+    },
+    {
+      "from_m": 0,
+      "to_m": 2310,
+      "reason": "路口、迴轉道與匝道未製作，中央分隔開口位置未查證"
+    }
+  ],
+  "dtm": {
+    "title": "2025 年版全臺灣 20 公尺網格數值地形模型 DTM 資料",
+    "url": "https://data.gov.tw/dataset/176927",
+    "license": "政府資料開放授權條款第 1 版",
+    "attribution": "內政部 2025",
+    "sheets": [
+      "96191005",
+      "96202095"
+    ],
+    "sha256": {
+      "96191005dem.hdr": "1acebbbda723f5d55f52fa933c6ffe6447a22fb538df1177d5bfedf21224c7d6",
+      "96191005dem.grd": "5dc96d33894e96f86af98bdaa3596e180c4569e786c6d3666f6d7f67c9c91276",
+      "96202095dem.hdr": "227626d4a6882ef89509262b7e74911066ad63cb73dca2053930549977d3851a",
+      "96202095dem.grd": "7c80e6fe84172f97c2d4880cdcab1bd202f1ad598de7cb2315950a8d89566d9a"
+    }
+  },
+  "road": {
+    "title": "國道及省道（含快速公路以上等級）道路中線",
+    "url": "https://data.gov.tw/dataset/73232",
+    "license": "政府資料開放授權條款第 1 版",
+    "attribution": "內政部國土測繪中心 2026",
+    "sha256": "3ef1ce96d3fe1bfa75d343c4b5bc0ae3a47ccc14b7a969f8555be192436f29b9",
+    "number": "台9",
+    "heading": "north",
+    "width_m": 7.0,
+    "speed_mps": 13.889,
+    "spacing_m": 1,
+    "smooth_half_window_m": 10,
+    "max_offset_m": 1,
+    "profile_half_window_m": 50
+  },
+  "network": {
+    "snap_m": 60,
+    "bridge_anchor_m": 30,
+    "deck_thickness_m": 1.5,
+    "routes": [
+      {
+        "id": "main",
+        "from": [
+          286900,
+          2597659
+        ],
+        "to": [
+          287866,
+          2600100
+        ],
+        "via": []
+      }
+    ],
+    "joins": [
+      {
+        "tile": "tw121_286_2597",
+        "version": "0.2.0",
+        "sha256": "6aa0c4a94d05e78aae7c504269137ed7e125580dc25ae31b4a712a154f1c2ad8"
+      }
+    ]
+  }
+}

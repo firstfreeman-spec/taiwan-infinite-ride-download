@@ -1,0 +1,603 @@
+{
+ "release": "wuhe",
+ "base": "0.1.0",
+ "version": "0.2.0",
+ "origin": [286000, 2594000],
+ "reference": {
+  "title": "國土測繪圖資服務雲 正射影像（PHOTO2）",
+  "url": "https://maps.nlsc.gov.tw/",
+  "attribution": "內政部國土測繪中心",
+  "image_year": 2025,
+  "viewed": "2026-12-25",
+  "use": "目視判讀位置，未收錄影像"
+ },
+ "reach_m": 150,
+ "tea": [
+  {
+   "group": "tea-01",
+   "outline": [
+    [2, 302],
+    [108, 302],
+    [118, 264],
+    [100, 240],
+    [2, 240]
+   ]
+  },
+  {
+   "group": "tea-02",
+   "outline": [
+    [2, 308],
+    [105, 308],
+    [84, 395],
+    [2, 398]
+   ]
+  },
+  {
+   "group": "tea-03",
+   "outline": [
+    [103, 440],
+    [103, 552],
+    [140, 541],
+    [136, 440]
+   ]
+  },
+  {
+   "group": "tea-04",
+   "outline": [
+    [227, 753],
+    [318, 731],
+    [309, 690],
+    [221, 720]
+   ]
+  },
+  {
+   "group": "tea-05",
+   "outline": [
+    [335, 780],
+    [310, 690],
+    [418, 655],
+    [432, 695],
+    [390, 740],
+    [378, 765]
+   ]
+  },
+  {
+   "group": "tea-06",
+   "outline": [
+    [213, 812],
+    [200, 765],
+    [318, 732],
+    [332, 780]
+   ]
+  },
+  {
+   "group": "tea-07",
+   "outline": [
+    [146, 1068],
+    [212, 1047],
+    [212, 1115],
+    [150, 1130]
+   ]
+  },
+  {
+   "group": "tea-08",
+   "outline": [
+    [252, 1095],
+    [330, 1075],
+    [322, 1040],
+    [250, 1065]
+   ]
+  },
+  {
+   "group": "tea-09",
+   "outline": [
+    [340, 985],
+    [425, 972],
+    [428, 920],
+    [342, 942]
+   ]
+  },
+  {
+   "group": "tea-10",
+   "outline": [
+    [2, 1497],
+    [82, 1477],
+    [62, 1410],
+    [2, 1425]
+   ]
+  },
+  {
+   "group": "tea-11",
+   "outline": [
+    [85, 1476],
+    [142, 1456],
+    [120, 1390],
+    [65, 1408]
+   ]
+  },
+  {
+   "group": "tea-12",
+   "outline": [
+    [145, 1455],
+    [178, 1444],
+    [166, 1412],
+    [164, 1382],
+    [124, 1389]
+   ]
+  },
+  {
+   "group": "tea-13",
+   "outline": [
+    [300, 1613],
+    [590, 1530],
+    [585, 1465],
+    [312, 1540],
+    [292, 1562]
+   ]
+  },
+  {
+   "group": "tea-14",
+   "outline": [
+    [196, 1708],
+    [262, 1690],
+    [258, 1655],
+    [195, 1680]
+   ]
+  },
+  {
+   "group": "tea-15",
+   "outline": [
+    [445, 1912],
+    [530, 1997],
+    [400, 1997],
+    [368, 1925],
+    [425, 1908]
+   ]
+  }
+ ],
+ "areca": [
+  {
+   "group": "areca-01",
+   "outline": [
+    [103, 557],
+    [150, 548],
+    [180, 600],
+    [160, 640],
+    [170, 680],
+    [180, 735],
+    [125, 745],
+    [108, 735]
+   ]
+  },
+  {
+   "group": "areca-02",
+   "outline": [
+    [10, 913],
+    [45, 908],
+    [96, 878],
+    [92, 802],
+    [10, 802]
+   ]
+  },
+  {
+   "group": "areca-03",
+   "outline": [
+    [160, 1262],
+    [285, 1268],
+    [278, 1210],
+    [258, 1180],
+    [154, 1168]
+   ]
+  }
+ ],
+ "houses": [
+  {
+   "group": "house-01",
+   "asset": "townhouse_a",
+   "at": [11.49, 1375.01],
+   "yaw_deg": 194.5
+  },
+  {
+   "group": "house-02",
+   "asset": "townhouse_a",
+   "at": [15.85, 1368.88],
+   "yaw_deg": 194.5
+  },
+  {
+   "group": "house-03",
+   "asset": "townhouse_a",
+   "at": [21.21, 1368.75],
+   "yaw_deg": 194.5
+  },
+  {
+   "group": "house-04",
+   "asset": "townhouse_b",
+   "at": [28.53, 1367.57],
+   "yaw_deg": 194.5
+  },
+  {
+   "group": "house-05",
+   "asset": "metal_a",
+   "at": [40.62, 1365.99],
+   "yaw_deg": 194.5
+  },
+  {
+   "group": "house-06",
+   "asset": "townhouse_a",
+   "at": [49.9, 1361.82],
+   "yaw_deg": 194.5
+  },
+  {
+   "group": "house-07",
+   "asset": "townhouse_a",
+   "at": [55.26, 1358.69],
+   "yaw_deg": 194.5
+  },
+  {
+   "group": "house-08",
+   "asset": "townhouse_a",
+   "at": [59.61, 1357.56],
+   "yaw_deg": 194.5
+  },
+  {
+   "group": "house-09",
+   "asset": "townhouse_a",
+   "at": [64.97, 1357.44],
+   "yaw_deg": 194.5
+  },
+  {
+   "group": "house-10",
+   "asset": "townhouse_b",
+   "at": [72.29, 1356.25],
+   "yaw_deg": 194.5
+  },
+  {
+   "group": "house-11",
+   "asset": "metal_a",
+   "at": [83.41, 1354.92],
+   "yaw_deg": 194.5
+  },
+  {
+   "group": "house-12",
+   "asset": "townhouse_a",
+   "at": [93.69, 1351.75],
+   "yaw_deg": 194.5
+  },
+  {
+   "group": "house-13",
+   "asset": "townhouse_a",
+   "at": [98.05, 1350.62],
+   "yaw_deg": 194.5
+  },
+  {
+   "group": "house-14",
+   "asset": "townhouse_a",
+   "at": [102.4, 1349.5],
+   "yaw_deg": 194.5
+  },
+  {
+   "group": "house-15",
+   "asset": "metal_a",
+   "at": [109.97, 1344.54],
+   "yaw_deg": 194.5
+  },
+  {
+   "group": "house-16",
+   "asset": "townhouse_b",
+   "at": [122.31, 1340.06],
+   "yaw_deg": 194.5
+  },
+  {
+   "group": "house-17",
+   "asset": "townhouse_a",
+   "at": [132.13, 1337.81],
+   "yaw_deg": 194.5
+  },
+  {
+   "group": "house-18",
+   "asset": "townhouse_a",
+   "at": [137.48, 1337.68],
+   "yaw_deg": 194.5
+  },
+  {
+   "group": "house-19",
+   "asset": "townhouse_a",
+   "at": [109.05, 1319.89],
+   "yaw_deg": 14.5
+  },
+  {
+   "group": "house-20",
+   "asset": "townhouse_a",
+   "at": [113.41, 1318.76],
+   "yaw_deg": 14.5
+  },
+  {
+   "group": "house-21",
+   "asset": "townhouse_a",
+   "at": [117.77, 1317.63],
+   "yaw_deg": 14.5
+  },
+  {
+   "group": "house-22",
+   "asset": "metal_a",
+   "at": [190.0, 1326.0],
+   "yaw_deg": 290
+  },
+  {
+   "group": "house-23",
+   "asset": "metal_a",
+   "at": [185.0, 1304.0],
+   "yaw_deg": 290
+  },
+  {
+   "group": "house-24",
+   "asset": "townhouse_b",
+   "at": [209.0, 1314.0],
+   "yaw_deg": 290
+  },
+  {
+   "group": "house-25",
+   "asset": "townhouse_b",
+   "at": [177.0, 1409.0],
+   "yaw_deg": 112
+  },
+  {
+   "group": "house-26",
+   "asset": "metal_a",
+   "at": [203.0, 1484.0],
+   "yaw_deg": 112
+  },
+  {
+   "group": "house-27",
+   "asset": "metal_a",
+   "at": [186.0, 1489.0],
+   "yaw_deg": 112
+  },
+  {
+   "group": "house-28",
+   "asset": "metal_a",
+   "at": [169.0, 1494.0],
+   "yaw_deg": 112
+  },
+  {
+   "group": "house-29",
+   "asset": "townhouse_b",
+   "at": [231.0, 1575.0],
+   "yaw_deg": 112
+  },
+  {
+   "group": "house-30",
+   "asset": "townhouse_b",
+   "at": [277.0, 1516.0],
+   "yaw_deg": 292
+  },
+  {
+   "group": "house-31",
+   "asset": "metal_a",
+   "at": [297.0, 1529.0],
+   "yaw_deg": 292
+  },
+  {
+   "group": "house-32",
+   "asset": "metal_a",
+   "at": [252.0, 1617.0],
+   "yaw_deg": 114
+  },
+  {
+   "group": "house-33",
+   "asset": "townhouse_b",
+   "at": [272.0, 1637.0],
+   "yaw_deg": 114
+  },
+  {
+   "group": "house-34",
+   "asset": "townhouse_b",
+   "at": [280.0, 1655.0],
+   "yaw_deg": 114
+  },
+  {
+   "group": "house-35",
+   "asset": "townhouse_b",
+   "at": [328.0, 1755.0],
+   "yaw_deg": 128
+  },
+  {
+   "group": "house-36",
+   "asset": "metal_a",
+   "at": [338.0, 1777.0],
+   "yaw_deg": 128
+  },
+  {
+   "group": "house-37",
+   "asset": "metal_a",
+   "at": [308.0, 1870.0],
+   "yaw_deg": 125
+  },
+  {
+   "group": "house-38",
+   "asset": "metal_a",
+   "at": [321.0, 1632.0],
+   "yaw_deg": 294
+  },
+  {
+   "group": "house-39",
+   "asset": "metal_a",
+   "at": [338.0, 1655.0],
+   "yaw_deg": 294
+  },
+  {
+   "group": "house-40",
+   "asset": "metal_a",
+   "at": [362.0, 1674.0],
+   "yaw_deg": 294
+  },
+  {
+   "group": "house-41",
+   "asset": "metal_a",
+   "at": [361.0, 1648.0],
+   "yaw_deg": 204
+  },
+  {
+   "group": "house-42",
+   "asset": "townhouse_b",
+   "at": [355.0, 1694.0],
+   "yaw_deg": 294
+  },
+  {
+   "group": "house-43",
+   "asset": "townhouse_b",
+   "at": [368.0, 1702.0],
+   "yaw_deg": 294
+  },
+  {
+   "group": "house-44",
+   "asset": "metal_a",
+   "at": [388.0, 1714.0],
+   "yaw_deg": 204
+  },
+  {
+   "group": "house-45",
+   "asset": "metal_a",
+   "at": [412.0, 1709.0],
+   "yaw_deg": 204
+  },
+  {
+   "group": "house-46",
+   "asset": "metal_b",
+   "at": [489.0, 1871.0],
+   "yaw_deg": 310
+  },
+  {
+   "group": "house-47",
+   "asset": "metal_b",
+   "at": [470.0, 1855.0],
+   "yaw_deg": 310
+  },
+  {
+   "group": "house-48",
+   "asset": "townhouse_b",
+   "at": [537.0, 1938.0],
+   "yaw_deg": 310
+  },
+  {
+   "group": "house-49",
+   "asset": "townhouse_b",
+   "at": [56.0, 418.0],
+   "yaw_deg": 95
+  },
+  {
+   "group": "house-50",
+   "asset": "metal_b",
+   "at": [28.0, 787.0],
+   "yaw_deg": 95
+  },
+  {
+   "group": "house-51",
+   "asset": "metal_a",
+   "at": [127.0, 252.0],
+   "yaw_deg": 60
+  },
+  {
+   "group": "house-52",
+   "asset": "metal_a",
+   "at": [127.0, 233.0],
+   "yaw_deg": 60
+  },
+  {
+   "group": "house-53",
+   "asset": "townhouse_b",
+   "at": [192.0, 57.0],
+   "yaw_deg": 85
+  },
+  {
+   "group": "house-54",
+   "asset": "townhouse_b",
+   "at": [287.0, 94.0],
+   "yaw_deg": 250
+  },
+  {
+   "group": "house-55",
+   "asset": "metal_a",
+   "at": [291.0, 70.0],
+   "yaw_deg": 250
+  },
+  {
+   "group": "house-56",
+   "asset": "metal_b",
+   "at": [206.0, 251.0],
+   "yaw_deg": 250
+  },
+  {
+   "group": "house-57",
+   "asset": "metal_b",
+   "at": [215.0, 212.0],
+   "yaw_deg": 250
+  },
+  {
+   "group": "house-58",
+   "asset": "townhouse_b",
+   "at": [157.0, 906.0],
+   "yaw_deg": 277
+  },
+  {
+   "group": "house-59",
+   "asset": "metal_a",
+   "at": [171.0, 888.0],
+   "yaw_deg": 277
+  },
+  {
+   "group": "house-60",
+   "asset": "metal_a",
+   "at": [225.0, 845.0],
+   "yaw_deg": 277
+  },
+  {
+   "group": "house-61",
+   "asset": "metal_a",
+   "at": [36.0, 1101.0],
+   "yaw_deg": 95
+  },
+  {
+   "group": "house-62",
+   "asset": "metal_b",
+   "at": [73.0, 1168.0],
+   "yaw_deg": 95
+  },
+  {
+   "group": "house-63",
+   "asset": "townhouse_b",
+   "at": [112.0, 1200.0],
+   "yaw_deg": 100
+  }
+ ],
+ "trees": {
+  "offset_m": 8.4,
+  "spacing_m": 12,
+  "gaps": [
+   [-20, 14],
+   [1290, 1400]
+  ]
+ },
+ "signals": [
+  {
+   "group": "signal-a",
+   "asset": "signal_a",
+   "at": [159.5, 1276.0]
+  },
+  {
+   "group": "signal-b",
+   "asset": "signal_b",
+   "at": [145.8, 1294.9]
+  },
+  {
+   "group": "signal-c",
+   "asset": "signal_c",
+   "at": [154.4, 1320.6]
+  },
+  {
+   "group": "signal-d",
+   "asset": "signal_d",
+   "at": [132.8, 1248.8]
+  }
+ ]
+}

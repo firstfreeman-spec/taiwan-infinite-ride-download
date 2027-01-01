@@ -1,0 +1,19 @@
+{
+ "release": "wuhe-ruisui",
+ "version": "0.1.0",
+ "max_gap_m": 12,
+ "parts": [
+  {
+   "release": "wuhe-north",
+   "version": "0.1.0",
+   "sha256": "28dda0d1a645f896e3cc2b274d738d3fd5d9ea2af88818bb473940674fd70083",
+   "tile_version": "0.4.0"
+  },
+  {
+   "release": "north-02",
+   "version": "0.1.0",
+   "sha256": "748d82b25e5a31a9f656a1bc9dfdc3cf7e225b178c117ddbcea1fe03f786ad84",
+   "tile_version": "0.2.0"
+  }
+ ]
+}

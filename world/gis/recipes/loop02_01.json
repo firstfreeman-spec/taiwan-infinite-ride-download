@@ -1,0 +1,96 @@
+{
+ "release": "loop02-01",
+ "version": "0.1.0",
+ "source_year": 2024,
+ "tiles": [
+  "tw121_207_2477",
+  "tw121_207_2478",
+  "tw121_207_2479",
+  "tw121_208_2476",
+  "tw121_208_2477"
+ ],
+ "buffer_m": 140,
+ "unverified": [
+  {
+   "from_m": 0,
+   "to_m": 4190,
+   "reason": "中線更新於 201412 至 202509，地形日期 20240828 至 20240828，未逐段核對是否相符"
+  },
+  {
+   "from_m": 0,
+   "to_m": 4190,
+   "reason": "每向路寬 7 m 為估計值，慢車道、分隔島、路口與號誌未製作"
+  },
+  {
+   "from_m": 0,
+   "to_m": 4190,
+   "reason": "官方里程與機車通行規定未逐段核對，里程由套件邊界起算"
+  },
+  {
+   "from_m": 0,
+   "to_m": 4190,
+   "reason": "橋梁為簡化橋面，橋寬、厚度、護欄與高程為估計，橋墩未製作"
+  }
+ ],
+ "dtm": {
+  "title": "2026 年版全臺灣 20 公尺網格數值地形模型 DTM 資料",
+  "url": "https://data.gov.tw/dataset/178729",
+  "license": "政府資料開放授權條款第 1 版",
+  "attribution": "內政部 2026",
+  "sheets": [
+   "95174033",
+   "95174034",
+   "95174043",
+   "95174044"
+  ],
+  "sha256": {
+   "95174033dem.hdr": "7428a1e04431706ba9deb69a064e90da3756bd523679e6a096c6c7e4c9c30d14",
+   "95174033dem.grd": "19343351df82286c45a6532179a874713aeab698f4258362dcdb018ad9488beb",
+   "95174034dem.hdr": "9e3dfa99b2c0a7e9c3594e43323b7dec339c9a1b4208b07e1c7862f1752e60f0",
+   "95174034dem.grd": "76b3f5c428d574234f3177f9771b04bcc867c577c40c59404bc68dcd0879d10b",
+   "95174043dem.hdr": "545e81e41fffe70a607d82d8c8cad6bdf22ba3d010cad581fcc38edfdd866a6f",
+   "95174043dem.grd": "0a5f6d55bcfeeb052d9bc759700f81333b11cdf9fc5da8f9537ec2de67ea03d0",
+   "95174044dem.hdr": "a0b92e63e4ff786a4ffead59bab965b0b8f242c0619f4834b60c85d3080554fb",
+   "95174044dem.grd": "fc91c6475bc4956192b64c92da8fc2b889637b9b94019fab484d9b93990e0c82"
+  },
+  "other_years": []
+ },
+ "road": {
+  "title": "國道及省道（含快速公路以上等級）道路中線",
+  "url": "https://data.gov.tw/dataset/73232",
+  "license": "政府資料開放授權條款第 1 版",
+  "attribution": "內政部國土測繪中心 2026",
+  "sha256": "3ef1ce96d3fe1bfa75d343c4b5bc0ae3a47ccc14b7a969f8555be192436f29b9",
+  "number": "台1",
+  "heading": "north",
+  "width_m": 7.0,
+  "speed_mps": 13.889,
+  "spacing_m": 0.4,
+  "smooth_half_window_m": 10,
+  "max_offset_m": 4.5,
+  "profile_half_window_m": 50
+ },
+ "network": {
+  "snap_m": 20,
+  "bridge_anchor_m": 30,
+  "deck_thickness_m": 1.0,
+  "routes": [
+   {
+    "id": "main",
+    "from": [
+     208429.8,
+     2475900.3
+    ],
+    "to": [
+     207092.3,
+     2480099.6
+    ],
+    "via": []
+   }
+  ],
+  "joins": [],
+  "level_decks": [
+   "三五八號橋"
+  ]
+ }
+}

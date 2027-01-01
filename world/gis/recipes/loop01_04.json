@@ -1,0 +1,133 @@
+{
+ "release": "loop01-04",
+ "version": "0.1.0",
+ "source_year": 2023,
+ "tiles": [
+  "tw121_216_2457",
+  "tw121_217_2456",
+  "tw121_217_2457",
+  "tw121_218_2456",
+  "tw121_219_2456"
+ ],
+ "buffer_m": 140,
+ "unverified": [
+  {
+   "from_m": 0,
+   "to_m": 4199,
+   "reason": "中線更新於 201412 至 202509，地形日期 20230517 至 20230919，未逐段核對是否相符"
+  },
+  {
+   "from_m": 0,
+   "to_m": 4199,
+   "reason": "每向路寬 7 m 為估計值，慢車道、分隔島、路口與號誌未製作"
+  },
+  {
+   "from_m": 0,
+   "to_m": 4199,
+   "reason": "官方里程與機車通行規定未逐段核對，里程由套件邊界起算"
+  },
+  {
+   "from_m": 0,
+   "to_m": 4199,
+   "reason": "橋梁為簡化橋面，橋寬、厚度、護欄與高程為估計，橋墩未製作"
+  },
+  {
+   "from_m": 0,
+   "to_m": 4199,
+   "reason": "地形沒有海面資料，缺值一律設為 0 m，海岸線與海堤未核對"
+  }
+ ],
+ "dtm": {
+  "title": "2026 年版全臺灣 20 公尺網格數值地形模型 DTM 資料",
+  "url": "https://data.gov.tw/dataset/178729",
+  "license": "政府資料開放授權條款第 1 版",
+  "attribution": "內政部 2026",
+  "sheets": [
+   "95173017",
+   "95173018",
+   "95173019"
+  ],
+  "sha256": {
+   "95173017dem.hdr": "db18ffc244586ef49507c255fe20c152c8ac5c052ce5a0421cd95e9673405661",
+   "95173017dem.grd": "37e40cc3702ab9228a445c65e93780dc69687b88a4af240653ca6fc49c6e0822",
+   "95173018dem.hdr": "b5401e1321cba0e8839217e4a63e5bc9cd7dd15fe461fadc5e82afab2b545fb8",
+   "95173018dem.grd": "ee30bab4ba103f49c53cd39a6de55d456f80cb2fd2b07415508f20ccb28d9f56",
+   "95173019dem.hdr": "edca8418af6b1d0d0cf3981e5e6fa294d86250c74edb50f5f36ce660d7ea4230",
+   "95173019dem.grd": "a584a45b2602511c39ae32adac845358d0099f3727e3fb69e0171694ba626ce5"
+  },
+  "other_years": [],
+  "sea_edge_m": 15
+ },
+ "road": {
+  "title": "國道及省道（含快速公路以上等級）道路中線",
+  "url": "https://data.gov.tw/dataset/73232",
+  "license": "政府資料開放授權條款第 1 版",
+  "attribution": "內政部國土測繪中心 2026",
+  "sha256": "3ef1ce96d3fe1bfa75d343c4b5bc0ae3a47ccc14b7a969f8555be192436f29b9",
+  "number": "台1+台9",
+  "heading": "west",
+  "width_m": 7.0,
+  "speed_mps": 13.889,
+  "spacing_m": 0.15,
+  "smooth_half_window_m": 10,
+  "max_offset_m": 9,
+  "profile_half_window_m": 50
+ },
+ "network": {
+  "snap_m": 3.0,
+  "bridge_anchor_m": 30,
+  "deck_thickness_m": 1.0,
+  "routes": [
+   {
+    "id": "main",
+    "from": [
+     220099.4,
+     2456547.4
+    ],
+    "to": [
+     216823.6,
+     2458099.3
+    ],
+    "via": []
+   }
+  ],
+  "joins": [
+   {
+    "tile": "tw121_220_2456",
+    "version": "0.1.0",
+    "sha256": "3b9b648c87d541089b51ec5e1ef297fe3593abd0dc8db8efb90b4cb499ab8d54",
+    "terrain_only": true
+   }
+  ],
+  "level_decks": [
+   "海濱橋",
+   "石壁流橋"
+  ],
+  "reverse_ends": [
+   [
+    216808.6,
+    2458099.5
+   ],
+   [
+    220099.7,
+    2456539.3
+   ]
+  ],
+  "links": [
+   {
+    "from": [
+     217813.7,
+     2456258.7
+    ],
+    "to": [
+     217823.7,
+     2456269.4
+    ],
+    "reason": "楓港路口南下左轉台 9 線的轉彎動線，中線資料沒有畫出"
+   }
+  ],
+  "exact_merge": true,
+  "fine_nodes": true,
+  "min_radius_m": 10
+ }
+}

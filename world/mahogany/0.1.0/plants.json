@@ -1,0 +1,106 @@
+{
+ "version": "0.1.0",
+ "license": "project-internal",
+ "source": "專案自製，程式產生，未使用外部模型或照片",
+ "species": {
+  "name": "大葉桃花心木",
+  "scientific": "Swietenia macrophylla",
+  "confirmed": false,
+  "basis": "舞鶴段路樹的影像研判與鄰近路段資料，沒有官方樹種清冊"
+ },
+ "dimensions": "估計值，未經現場量測",
+ "blender": "5.3.1",
+ "units": "m",
+ "up": "+Y",
+ "north": "-Z",
+ "origin": "地面中心",
+ "assets": [
+  {
+   "asset": "mahogany_a",
+   "label": "大葉桃花心木（樹種未確認），成株",
+   "lods": [
+    {
+     "path": "mahogany_a_lod0.glb",
+     "triangles": 10520,
+     "bytes": 2047908,
+     "sha256": "4f68e6538a4b0a5a2d4580cbf5a78e98fb09e3fe3084d996238fd75bd1bbdb77"
+    },
+    {
+     "path": "mahogany_a_lod1.glb",
+     "triangles": 2708,
+     "bytes": 1689100,
+     "sha256": "4dad029855c3426626700902bad1a45edd2f80b52c98d7a92117974660adb1c6"
+    },
+    {
+     "path": "mahogany_a_lod2.glb",
+     "triangles": 1132,
+     "bytes": 1607164,
+     "sha256": "b0de72c560aa5ee0dfd7c29f044bd046191814e6f189acaed04fd0c59ae1fc2b"
+    }
+   ],
+   "collision": {
+    "shape": "capsule",
+    "radius_m": 0.21,
+    "height_m": 3.8
+   }
+  },
+  {
+   "asset": "mahogany_b",
+   "label": "大葉桃花心木（樹種未確認），中株，樹冠較窄",
+   "lods": [
+    {
+     "path": "mahogany_b_lod0.glb",
+     "triangles": 8000,
+     "bytes": 1925056,
+     "sha256": "b4d28f60275724cf9dc230abe27435154a1560cb57ed14b4392cb21697612ca1"
+    },
+    {
+     "path": "mahogany_b_lod1.glb",
+     "triangles": 2120,
+     "bytes": 1658376,
+     "sha256": "1e9810f8bcb5f371e5aa28915c9a5e0dca7cd5d4f1cba2b4f91f6f7aa82cdf95"
+    },
+    {
+     "path": "mahogany_b_lod2.glb",
+     "triangles": 898,
+     "bytes": 1596420,
+     "sha256": "4cfd516cd9733cafd7ad0045507454b298d4dce675537f1ee6ba982fa57de786"
+    }
+   ],
+   "collision": {
+    "shape": "capsule",
+    "radius_m": 0.16,
+    "height_m": 3.3
+   }
+  },
+  {
+   "asset": "mahogany_c",
+   "label": "大葉桃花心木（樹種未確認），幼株",
+   "lods": [
+    {
+     "path": "mahogany_c_lod0.glb",
+     "triangles": 4060,
+     "bytes": 1731104,
+     "sha256": "0e32a7049a24cfd29fbaae790805cc78423a53dd763696f7c8d8a0c9409a321c"
+    },
+    {
+     "path": "mahogany_c_lod1.glb",
+     "triangles": 1228,
+     "bytes": 1611232,
+     "sha256": "9e5df7772e2ac1664a01a46bf2887cd4b3071c8bb7cccde7da01e31d40e1c364"
+    },
+    {
+     "path": "mahogany_c_lod2.glb",
+     "triangles": 542,
+     "bytes": 1579948,
+     "sha256": "90827ccc4cfb55dd053d576f27341c9df6e924754d1f7c2c83f142f425bb921d"
+    }
+   ],
+   "collision": {
+    "shape": "capsule",
+    "radius_m": 0.075,
+    "height_m": 2.2
+   }
+  }
+ ]
+}

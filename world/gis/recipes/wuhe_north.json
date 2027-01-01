@@ -1,0 +1,19 @@
+{
+ "release": "wuhe-north",
+ "version": "0.1.0",
+ "max_gap_m": 10,
+ "parts": [
+  {
+   "release": "wuhe",
+   "version": "0.2.0",
+   "sha256": "ffdb713c0f722ae0e95e70a555e934f657d8dd2f885fb81d16b7828b9e1a4c11",
+   "tile_version": "0.3.0"
+  },
+  {
+   "release": "north-01",
+   "version": "0.1.0",
+   "sha256": "c9250c6c78162aa2ea0b34506c6730a84af4db51c8e3410bdeb9e65ed09b0703",
+   "tile_version": "0.2.0"
+  }
+ ]
+}

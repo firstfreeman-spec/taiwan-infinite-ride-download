@@ -1,0 +1,44 @@
+[
+ {
+  "name": "樣本A-0.1.0",
+  "version": "0.1.0",
+  "pr": 3,
+  "commit": "5ffbe5c093d4bce838b32b0de1ae5072bd9de755",
+  "release": "world/tiles/sample-a-0.1.0.json"
+ },
+ {
+  "name": "樣本A-0.2.0",
+  "version": "0.2.0",
+  "pr": 8,
+  "commit": "641fd815149917ee4934d90bf2d3156010bb2570",
+  "release": "world/tiles/sample-a-0.2.0.json"
+ },
+ {
+  "name": "樣本A-0.3.0",
+  "version": "0.3.0",
+  "pr": 10,
+  "commit": "b2ca9097a15f9e041813757db95a656433942988",
+  "release": "world/tiles/sample-a-0.3.0.json"
+ },
+ {
+  "name": "檳榔與茶樹",
+  "version": "0.1.0",
+  "pr": 6,
+  "commit": "395312f465188f13c1ba4b488294fba52f300f7e",
+  "pack": "world/plants/0.1.0/plants.json"
+ },
+ {
+  "name": "草木",
+  "version": "0.1.0",
+  "pr": 10,
+  "commit": "b2ca9097a15f9e041813757db95a656433942988",
+  "pack": "world/landscape/0.1.0/plants.json"
+ },
+ {
+  "name": "紅綠燈",
+  "version": "0.1.0",
+  "pr": 7,
+  "commit": "068585209e95f7bc0f04cc12a95f66b324637486",
+  "pack": "world/signals/0.1.0/signals.json"
+ }
+]

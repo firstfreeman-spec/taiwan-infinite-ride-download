@@ -1,0 +1,37 @@
+{
+ "release": "wuhe-ruibei",
+ "version": "0.2.0",
+ "max_gap_m": 12,
+ "parts": [
+  {
+   "release": "wuhe",
+   "version": "0.7.0",
+   "sha256": "aa3a2aa00658d5022fa550b931943eafded989cff17b23156bf3e47b2fdae179",
+   "tile_version": "0.8.0"
+  },
+  {
+   "release": "north-01",
+   "version": "0.7.0",
+   "sha256": "c6cd013c5908fa7243efe93104d6f56cfd2cc5431cb054be60773bddbe8ebbdb",
+   "tile_version": "0.8.0"
+  },
+  {
+   "release": "north-02",
+   "version": "0.1.0",
+   "sha256": "748d82b25e5a31a9f656a1bc9dfdc3cf7e225b178c117ddbcea1fe03f786ad84",
+   "tile_version": "0.8.0"
+  },
+  {
+   "release": "north-03",
+   "version": "0.1.0",
+   "sha256": "ec7f2f09bbe8aba9c196099b30f4a87a84530955e390045e23f03b0d07883b97",
+   "tile_version": "0.8.0"
+  },
+  {
+   "release": "north-04",
+   "version": "0.1.0",
+   "sha256": "4264cb0ac6efa9bb2a54e7afc337af974ead3f9d25c2a3d4662a4371ab186362",
+   "tile_version": "0.8.0"
+  }
+ ]
+}

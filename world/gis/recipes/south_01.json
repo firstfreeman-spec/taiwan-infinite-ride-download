@@ -1,0 +1,108 @@
+{
+ "release": "south-01",
+ "version": "0.1.0",
+ "source_year": 2023,
+ "tiles": [
+  "tw121_286_2592",
+  "tw121_285_2593",
+  "tw121_286_2593"
+ ],
+ "buffer_m": 140,
+ "unverified": [
+  {
+   "from_m": 0,
+   "to_m": 1040,
+   "reason": "中線更新於 2023 年 6 月，未核對是否為拓寬前線形"
+  },
+  {
+   "from_m": 1040,
+   "to_m": 3020,
+   "reason": "中線更新於 2018 年 10 月，與 2023 年線形未逐段核對"
+  },
+  {
+   "from_m": 0,
+   "to_m": 3020,
+   "reason": "依公路局工程界線與 2024 年 5 月開工日期，2023 年應為未分隔舊路。路寬 7 m 為估計值，車道數與路肩未查得"
+  },
+  {
+   "from_m": 0,
+   "to_m": 3020,
+   "reason": "箱涵、擋土牆與護欄未查證，本版未製作"
+  },
+  {
+   "from_m": 0,
+   "to_m": 3020,
+   "reason": "現場機車通行未獲官方確認"
+  },
+  {
+   "from_m": 0,
+   "to_m": 3020,
+   "reason": "官方里程坐標未取得，里程由 E286000 起算投影距離"
+  }
+ ],
+ "dtm": {
+  "title": "2025 年版全臺灣 20 公尺網格數值地形模型 DTM 資料",
+  "url": "https://data.gov.tw/dataset/176927",
+  "license": "政府資料開放授權條款第 1 版",
+  "attribution": "內政部 2025",
+  "sheets": [
+   "96191014",
+   "96191015",
+   "96191024",
+   "96191025"
+  ],
+  "sha256": {
+   "96191014dem.hdr": "1e6570cb52ee2b65eafb349d689a08399187c7025884781fbe77e919f798d487",
+   "96191014dem.grd": "dc1947645151a0779c6a3aa26a90e62dd4f4fdd99499f0dec1216562e45a8f55",
+   "96191015dem.hdr": "5785723d1ff62b2da0e1af43529292f283b1d8df55a49c14841aa47dceb32ea2",
+   "96191015dem.grd": "70efcb355831aeb5d37efff44a1235892640cea83f900853dafea3365f4cedd2",
+   "96191024dem.hdr": "5efbca2773d2f6bb62e66a79feb66accc86f930d9f261e50e13ebb0d1080e710",
+   "96191024dem.grd": "6c5376736f5dc138ab8e8345eba21178383dc94970aef82dbb8a45840d440a00",
+   "96191025dem.hdr": "17c48031de20d06c19b12759f5740686efe872611d03216c9d352c68d23fad2f",
+   "96191025dem.grd": "b46c969312b01f61c140e6116b2f32b6a73f46960983389911aaf737991d8d33"
+  }
+ },
+ "road": {
+  "title": "國道及省道（含快速公路以上等級）道路中線",
+  "url": "https://data.gov.tw/dataset/73232",
+  "license": "政府資料開放授權條款第 1 版",
+  "attribution": "內政部國土測繪中心 2026",
+  "sha256": "3ef1ce96d3fe1bfa75d343c4b5bc0ae3a47ccc14b7a969f8555be192436f29b9",
+  "number": "台9",
+  "heading": "north",
+  "width_m": 7.0,
+  "speed_mps": 13.889,
+  "spacing_m": 0.4,
+  "smooth_half_window_m": 10,
+  "max_offset_m": 4.5,
+  "profile_half_window_m": 50
+ },
+ "network": {
+  "snap_m": 40,
+  "bridge_anchor_m": 30,
+  "deck_thickness_m": 1.5,
+  "routes": [
+   {
+    "id": "main",
+    "from": [
+     285631,
+     2591900
+    ],
+    "to": [
+     286226,
+     2594100
+    ],
+    "via": []
+   }
+  ],
+  "joins": [
+   {
+    "tile": "tw121_286_2594",
+    "version": "0.8.0",
+    "sha256": "6a216caf5ed70bd07f6c6817d9bc59d69de73e5a3f2d8708f953611dec1ed792",
+    "terrain_only": true
+   }
+  ],
+  "ease": []
+ }
+}

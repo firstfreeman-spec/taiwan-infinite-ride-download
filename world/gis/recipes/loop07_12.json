@@ -1,0 +1,101 @@
+{
+ "release": "loop07-12",
+ "version": "0.1.0",
+ "source_year": 2017,
+ "tiles": [
+  "tw121_202_2661",
+  "tw121_202_2662",
+  "tw121_203_2662"
+ ],
+ "buffer_m": 140,
+ "unverified": [
+  {
+   "from_m": 0,
+   "to_m": 2265,
+   "reason": "中線更新於 201002 至 202609，地形日期 20170817 至 20170817，未逐段核對是否相符"
+  },
+  {
+   "from_m": 0,
+   "to_m": 2265,
+   "reason": "每向路寬 7 m 為估計值，慢車道、分隔島、路口與號誌未製作"
+  },
+  {
+   "from_m": 0,
+   "to_m": 2265,
+   "reason": "官方里程與機車通行規定未逐段核對，里程由套件邊界起算"
+  },
+  {
+   "from_m": 0,
+   "to_m": 2265,
+   "reason": "橋梁為簡化橋面，橋寬、厚度、護欄與高程為估計，橋墩未製作"
+  }
+ ],
+ "dtm": {
+  "title": "2026 年版全臺灣 20 公尺網格數值地形模型 DTM 資料",
+  "url": "https://data.gov.tw/dataset/178729",
+  "license": "政府資料開放授權條款第 1 版",
+  "attribution": "內政部 2026",
+  "sheets": [
+   "95213071",
+   "95213072"
+  ],
+  "sha256": {
+   "95213071dem.hdr": "ea0c5f7d574a5199a444c6250e09a7f66ae1e1c6ffcf0f0ff7b5df7b00749445",
+   "95213071dem.grd": "4301ce8bcf69eb525f9157a1b6315ff1c917ace7890c99d578cdbe79ef038c86",
+   "95213072dem.hdr": "6ba54c2eb7b56365d59e58a3be29a7da156b92e8e286420b8ce0b25f17e6ac9e",
+   "95213072dem.grd": "ece0f757a3646b25b05149e79bd319798b18a00440cc1a38b283bc7336c7fee5"
+  },
+  "other_years": []
+ },
+ "road": {
+  "title": "國道及省道（含快速公路以上等級）道路中線",
+  "url": "https://data.gov.tw/dataset/73232",
+  "license": "政府資料開放授權條款第 1 版",
+  "attribution": "內政部國土測繪中心 2026",
+  "sha256": "3ef1ce96d3fe1bfa75d343c4b5bc0ae3a47ccc14b7a969f8555be192436f29b9",
+  "number": "台1",
+  "heading": "north",
+  "width_m": 7.0,
+  "speed_mps": 13.889,
+  "spacing_m": 0.4,
+  "smooth_half_window_m": 10,
+  "max_offset_m": 4.5,
+  "profile_half_window_m": 50
+ },
+ "network": {
+  "snap_m": 20,
+  "bridge_anchor_m": 30,
+  "deck_thickness_m": 1.0,
+  "routes": [
+   {
+    "id": "main",
+    "from": [
+     202575.1,
+     2660900.1
+    ],
+    "to": [
+     203522.7,
+     2663099.6
+    ],
+    "via": []
+   }
+  ],
+  "joins": [
+   {
+    "tile": "tw121_202_2660",
+    "version": "0.1.0",
+    "sha256": "5676c4eb25bd9589ce322845d1a3029571d10103aef56fa6b093865b808daa9c",
+    "terrain_only": true
+   },
+   {
+    "tile": "tw121_203_2663",
+    "version": "0.1.0",
+    "sha256": "45b4624612a85f0f5be8393db17ba968f0e8e506d1b97cc0f393ad51a46b31b3",
+    "terrain_only": true
+   }
+  ],
+  "level_decks": [
+   "南興橋"
+  ]
+ }
+}

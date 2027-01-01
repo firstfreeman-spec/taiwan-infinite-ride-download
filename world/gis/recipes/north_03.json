@@ -1,0 +1,115 @@
+{
+  "release": "north-03",
+  "version": "0.1.0",
+  "source_year": 2023,
+  "tiles": [
+    "tw121_287_2600",
+    "tw121_288_2600",
+    "tw121_288_2601"
+  ],
+  "buffer_m": 140,
+  "unverified": [
+    {
+      "from_m": 0,
+      "to_m": 1700,
+      "reason": "來源雙中線更新於 2022 年 11 月以前，據此推定 2023 年已分隔，未另以現場資料核對"
+    },
+    {
+      "from_m": 1700,
+      "to_m": 2145,
+      "reason": "來源雙中線為 2024 年更新，2023 年是否已為分隔道路未核對"
+    },
+    {
+      "from_m": 0,
+      "to_m": 2145,
+      "reason": "現場機車通行未獲官方確認"
+    },
+    {
+      "from_m": 0,
+      "to_m": 2145,
+      "reason": "官方里程坐標未取得，里程由 N2600000 起算投影距離"
+    },
+    {
+      "from_m": 0,
+      "to_m": 2145,
+      "reason": "路口、迴轉道與匝道未製作，中央分隔開口位置未查證"
+    },
+    {
+      "from_m": 1255,
+      "to_m": 1315,
+      "reason": "未命名橋的橋名、實際橋長與橋面高程未查證"
+    },
+    {
+      "from_m": 1365,
+      "to_m": 1400,
+      "reason": "航照可見鐵路由道路上方跨過，鐵路橋未製作，淨高未查證"
+    }
+  ],
+  "dtm": {
+    "title": "2025 年版全臺灣 20 公尺網格數值地形模型 DTM 資料",
+    "url": "https://data.gov.tw/dataset/176927",
+    "license": "政府資料開放授權條款第 1 版",
+    "attribution": "內政部 2025",
+    "sheets": [
+      "96202095",
+      "96202096"
+    ],
+    "sha256": {
+      "96202095dem.hdr": "227626d4a6882ef89509262b7e74911066ad63cb73dca2053930549977d3851a",
+      "96202095dem.grd": "7c80e6fe84172f97c2d4880cdcab1bd202f1ad598de7cb2315950a8d89566d9a",
+      "96202096dem.hdr": "02fabc754c42f855d01715e697ff59d19172202be64cd8aa8b52c56d6d77e1d9",
+      "96202096dem.grd": "aade01d3643f5e7bf0039c04a9bc1433adabc9d8279011d79b42f47c5b1fdf61"
+    }
+  },
+  "road": {
+    "title": "國道及省道（含快速公路以上等級）道路中線",
+    "url": "https://data.gov.tw/dataset/73232",
+    "license": "政府資料開放授權條款第 1 版",
+    "attribution": "內政部國土測繪中心 2026",
+    "sha256": "3ef1ce96d3fe1bfa75d343c4b5bc0ae3a47ccc14b7a969f8555be192436f29b9",
+    "number": "台9",
+    "heading": "north",
+    "width_m": 7.0,
+    "speed_mps": 13.889,
+    "spacing_m": 1,
+    "smooth_half_window_m": 10,
+    "max_offset_m": 3.3,
+    "profile_half_window_m": 50
+  },
+  "network": {
+    "snap_m": 60,
+    "bridge_anchor_m": 30,
+    "deck_thickness_m": 1.5,
+    "routes": [
+      {
+        "id": "main",
+        "from": [
+          287783,
+          2599900
+        ],
+        "to": [
+          288540,
+          2602100
+        ],
+        "via": []
+      }
+    ],
+    "joins": [
+      {
+        "tile": "tw121_287_2599",
+        "version": "0.2.0",
+        "sha256": "5d75261901d804724dc9b5a1e787f3b7436bce871b65e792836368027483ee93"
+      }
+    ],
+    "ease": [
+      {
+        "at": [
+          288419,
+          2601288
+        ],
+        "radius_m": 90,
+        "half_m": 18
+      }
+    ]
+  }
+}

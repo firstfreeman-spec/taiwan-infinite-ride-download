@@ -1,0 +1,170 @@
+{
+ "version": "0.1.0",
+ "license": "project-internal",
+ "source": "專案自製，程式產生，未使用外部模型或照片",
+ "blender": "5.3.1",
+ "units": "m",
+ "up": "+Y",
+ "north": "-Z",
+ "origin": "地面中心",
+ "assets": [
+  {
+   "asset": "grass_low",
+   "label": "低矮雜草，約 1.2 m 寬一叢",
+   "lods": [
+    {
+     "path": "grass_low_lod0.glb",
+     "triangles": 2080,
+     "bytes": 103064,
+     "sha256": "99d5ca5e870aa2e81e5b6e06b4b207d442dcfcd15b0e2556eda64006763671e2"
+    },
+    {
+     "path": "grass_low_lod1.glb",
+     "triangles": 400,
+     "bytes": 28976,
+     "sha256": "9ca0f68b1f0dafabc14d8a061a501111e022b26318431eb4c2f838aedc816b73"
+    },
+    {
+     "path": "grass_low_lod2.glb",
+     "triangles": 68,
+     "bytes": 12132,
+     "sha256": "dcd268d059dc7d8569e08be8a5a101101be56e0c015d2574371658a791e47da4"
+    }
+   ],
+   "collision": null
+  },
+  {
+   "asset": "grass_tall",
+   "label": "高草叢，帶穗",
+   "lods": [
+    {
+     "path": "grass_tall_lod0.glb",
+     "triangles": 1188,
+     "bytes": 64048,
+     "sha256": "3433a1ebeab536b05a41488b4c008fbea1c79516d2b7e1eee734d0a42f61ada6"
+    },
+    {
+     "path": "grass_tall_lod1.glb",
+     "triangles": 244,
+     "bytes": 21448,
+     "sha256": "b811400d4bbd51e034c7028fe519ae3a305c3a365ea247e5c42fefbdd995b91c"
+    },
+    {
+     "path": "grass_tall_lod2.glb",
+     "triangles": 46,
+     "bytes": 10588,
+     "sha256": "de07fdf1e395f28419d9af476f6395e4041cd4fb8f868ac621ce124474f67d00"
+    }
+   ],
+   "collision": null
+  },
+  {
+   "asset": "shrub_a",
+   "label": "雜木灌叢，矮",
+   "lods": [
+    {
+     "path": "shrub_a_lod0.glb",
+     "triangles": 2040,
+     "bytes": 802012,
+     "sha256": "1ae1b6fbf664799906f9d2275ee1e31b754152f791a26206df928bc59aa76f02"
+    },
+    {
+     "path": "shrub_a_lod1.glb",
+     "triangles": 788,
+     "bytes": 744948,
+     "sha256": "80bb49c32f8435c4891c3184fd261581ce6caf078ae49436ee750a4a31d81c11"
+    },
+    {
+     "path": "shrub_a_lod2.glb",
+     "triangles": 358,
+     "bytes": 727192,
+     "sha256": "be5d6728c7951a38b627df7b8b0889be2d8bb186d69dd5b484e18c6486359ea8"
+    }
+   ],
+   "collision": null
+  },
+  {
+   "asset": "shrub_b",
+   "label": "雜木灌叢，高",
+   "lods": [
+    {
+     "path": "shrub_b_lod0.glb",
+     "triangles": 2560,
+     "bytes": 833192,
+     "sha256": "ad710c473b8834a425f2a46517e2960cab6ef144b927ee9d43667e1a0cdf43b8"
+    },
+    {
+     "path": "shrub_b_lod1.glb",
+     "triangles": 952,
+     "bytes": 753776,
+     "sha256": "c0ed094852416c1be2b44f3d6d8c7e3b26ae9cfae4f465156b5c3ebc5c16d36c"
+    },
+    {
+     "path": "shrub_b_lod2.glb",
+     "triangles": 424,
+     "bytes": 730396,
+     "sha256": "c05ae223ebfcad3ac4fd5715b08c5915688fba567fe6dc360476e67648e8affd"
+    }
+   ],
+   "collision": null
+  },
+  {
+   "asset": "tree_a",
+   "label": "闊葉樹，中株",
+   "lods": [
+    {
+     "path": "tree_a_lod0.glb",
+     "triangles": 3332,
+     "bytes": 784304,
+     "sha256": "aa7387656dd35f491224984ae04e327290035c7ae436e17bd61bc453bd4a5ab7"
+    },
+    {
+     "path": "tree_a_lod1.glb",
+     "triangles": 1260,
+     "bytes": 669592,
+     "sha256": "1c63016990cfbb14928f5eacae3d3e5df467240199ee6dd879627cfb18a472c8"
+    },
+    {
+     "path": "tree_a_lod2.glb",
+     "triangles": 496,
+     "bytes": 631108,
+     "sha256": "94fafa2499e26a27227a1e044c415b80a9a9e2ade3f22df3e99e206ae425de33"
+    }
+   ],
+   "collision": {
+    "shape": "capsule",
+    "radius_m": 0.16,
+    "height_m": 2.6
+   }
+  },
+  {
+   "asset": "tree_b",
+   "label": "闊葉樹，高株",
+   "lods": [
+    {
+     "path": "tree_b_lod0.glb",
+     "triangles": 4488,
+     "bytes": 858584,
+     "sha256": "3da71ecafdadf2a5b26a4b90f28a358126a90dbf3f1fb022c86726a77d9a11ae"
+    },
+    {
+     "path": "tree_b_lod1.glb",
+     "triangles": 1580,
+     "bytes": 688780,
+     "sha256": "a9a239d55be1d7f3ddbc73eca1876b722b9c62fcb8be02e5be843ae96563b493"
+    },
+    {
+     "path": "tree_b_lod2.glb",
+     "triangles": 572,
+     "bytes": 635012,
+     "sha256": "3ea2d628d1ecbb3876f064f511d741726c843c5470916d9a04f93dba75d0549d"
+    }
+   ],
+   "collision": {
+    "shape": "capsule",
+    "radius_m": 0.22,
+    "height_m": 4.2
+   }
+  }
+ ]
+}

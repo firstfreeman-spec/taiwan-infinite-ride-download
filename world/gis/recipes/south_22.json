@@ -1,0 +1,118 @@
+{
+ "release": "south-22",
+ "version": "0.1.0",
+ "source_year": 2023,
+ "tiles": [
+  "tw121_259_2533",
+  "tw121_260_2533",
+  "tw121_261_2532",
+  "tw121_261_2533",
+  "tw121_262_2532"
+ ],
+ "buffer_m": 140,
+ "unverified": [
+  {
+   "from_m": 0,
+   "to_m": 3294,
+   "reason": "中線更新於 201006 至 202607，地形日期 20231204 至 20231204，未逐段核對是否相符"
+  },
+  {
+   "from_m": 0,
+   "to_m": 3294,
+   "reason": "每向路寬 7 m 為估計值，慢車道、分隔島、路口與號誌未製作"
+  },
+  {
+   "from_m": 0,
+   "to_m": 3294,
+   "reason": "官方里程與機車通行規定未逐段核對，里程由套件邊界起算"
+  },
+  {
+   "from_m": 0,
+   "to_m": 3294,
+   "reason": "橋梁為簡化橋面，橋寬、厚度、護欄與高程為估計，橋墩未製作"
+  },
+  {
+   "from_m": 0,
+   "to_m": 3294,
+   "reason": "大溪明隧道若在本批範圍內，以平面道路處理，未製作棚架"
+  }
+ ],
+ "dtm": {
+  "title": "2025 年版全臺灣 20 公尺網格數值地形模型 DTM 資料",
+  "url": "https://data.gov.tw/dataset/176927",
+  "license": "政府資料開放授權條款第 1 版",
+  "attribution": "內政部 2025",
+  "sheets": [
+   "96184034",
+   "96184035",
+   "96184044",
+   "96184045"
+  ],
+  "sha256": {
+   "96184034dem.hdr": "551e8e50d92f6f4da4d8486712ee224003b73801098d0e78de3d5099f5cde54c",
+   "96184034dem.grd": "ef3596bdfd1fa295851741116793b6d4803262cfc0527ab8352b8f99c3b203c3",
+   "96184035dem.hdr": "18e385127a42946813cd45ce4989db7e450b18d5254d5b37b579ebb5a18fb533",
+   "96184035dem.grd": "893e3b9ba6e68c5f1d7ef3d981d0a11b302122f9754d5e8ac8b7cd4849e947f0",
+   "96184044dem.hdr": "7093a8f26f7fc5591d076a7bfb37c0a6c3dd16a338863d6fc898ecfc167799f3",
+   "96184044dem.grd": "07162af5b26435d01bdac1b96587ce223a1a318cf4c2869fd71ff045df13147c",
+   "96184045dem.hdr": "ec32467ab925b16c530aff998abf0a2291695e73d4994a5ca52806eaf8ec0ce9",
+   "96184045dem.grd": "2d28bf0af6525a226f14a76d32b63cec4124c8f344f0141077da3085b896358d"
+  },
+  "other_years": []
+ },
+ "road": {
+  "title": "國道及省道（含快速公路以上等級）道路中線",
+  "url": "https://data.gov.tw/dataset/73232",
+  "license": "政府資料開放授權條款第 1 版",
+  "attribution": "內政部國土測繪中心 2026",
+  "sha256": "3ef1ce96d3fe1bfa75d343c4b5bc0ae3a47ccc14b7a969f8555be192436f29b9",
+  "number": "台9+台9戊",
+  "heading": "west",
+  "width_m": 7.0,
+  "speed_mps": 13.889,
+  "spacing_m": 0.4,
+  "smooth_half_window_m": 10,
+  "max_offset_m": 4.5,
+  "profile_half_window_m": 50
+ },
+ "network": {
+  "snap_m": 20,
+  "bridge_anchor_m": 30,
+  "deck_thickness_m": 1.0,
+  "routes": [
+   {
+    "id": "main",
+    "from": [
+     263099.5,
+     2532535.8
+    ],
+    "to": [
+     259632.8,
+     2531900.3
+    ],
+    "via": []
+   }
+  ],
+  "joins": [
+   {
+    "tile": "tw121_263_2532",
+    "version": "0.1.0",
+    "sha256": "9466616b3775e2568bd8d3403a2269797dc29a1de9458ccc7a33c24da322ee60",
+    "terrain_only": true
+   },
+   {
+    "tile": "tw121_263_2533",
+    "version": "0.1.0",
+    "sha256": "df8f031133d0c4e90049066a3f48a2b9a4b5b58d04c4cfe8b28ad9dc94fafdb3",
+    "terrain_only": true
+   }
+  ],
+  "level_decks": [],
+  "surface_tunnels": [
+   "大溪明隧道"
+  ],
+  "skip_tunnels": [
+   "草埔森永隧道"
+  ]
+ }
+}

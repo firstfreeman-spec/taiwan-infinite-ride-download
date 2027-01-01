@@ -1,0 +1,95 @@
+{
+ "release": "loop09-01",
+ "version": "0.1.0",
+ "source_year": 2022,
+ "tiles": [
+  "tw121_213_2699",
+  "tw121_213_2700",
+  "tw121_213_2701",
+  "tw121_213_2702",
+  "tw121_214_2699",
+  "tw121_214_2702"
+ ],
+ "buffer_m": 140,
+ "unverified": [
+  {
+   "from_m": 0,
+   "to_m": 4340,
+   "reason": "中線更新於 201308 至 202509，地形日期 20220111 至 20220111，未逐段核對是否相符"
+  },
+  {
+   "from_m": 0,
+   "to_m": 4340,
+   "reason": "每向路寬 7 m 為估計值，慢車道、分隔島、路口與號誌未製作"
+  },
+  {
+   "from_m": 0,
+   "to_m": 4340,
+   "reason": "官方里程與機車通行規定未逐段核對，里程由套件邊界起算"
+  },
+  {
+   "from_m": 0,
+   "to_m": 4340,
+   "reason": "橋梁為簡化橋面，橋寬、厚度、護欄與高程為估計，橋墩未製作"
+  }
+ ],
+ "dtm": {
+  "title": "2026 年版全臺灣 20 公尺網格數值地形模型 DTM 資料",
+  "url": "https://data.gov.tw/dataset/178729",
+  "license": "政府資料開放授權條款第 1 版",
+  "attribution": "內政部 2026",
+  "sheets": [
+   "95214026",
+   "95214036",
+   "95214046"
+  ],
+  "sha256": {
+   "95214026dem.hdr": "d205f1a1dfefcebb49f8d1e154077345edd99fc5222ab07c2e718c336d4ad69d",
+   "95214026dem.grd": "c8576e4e808a5da6651a8418134f6278106b83490097b10ad3b40c94105dfec1",
+   "95214036dem.hdr": "3411d51647a2a7b8edef00921a39ebef72800943b79b530de844bad5f0d80c9b",
+   "95214036dem.grd": "9bc1d7adeb8403e00bd40c166c422e9973d23ccd74d7afc2a901d576b0374e03",
+   "95214046dem.hdr": "c42f730f6677cd5c226154cf8ecafce1bec3aa91a1b0771a792cd5c5103a686c",
+   "95214046dem.grd": "0bfb591f7ee3a394c209b69020f07af17eaab783b4b8ef597ce7494251a08509"
+  },
+  "other_years": []
+ },
+ "road": {
+  "title": "國道及省道（含快速公路以上等級）道路中線",
+  "url": "https://data.gov.tw/dataset/73232",
+  "license": "政府資料開放授權條款第 1 版",
+  "attribution": "內政部國土測繪中心 2026",
+  "sha256": "3ef1ce96d3fe1bfa75d343c4b5bc0ae3a47ccc14b7a969f8555be192436f29b9",
+  "number": "台1",
+  "heading": "north",
+  "width_m": 7.0,
+  "speed_mps": 13.889,
+  "spacing_m": 0.4,
+  "smooth_half_window_m": 10,
+  "max_offset_m": 4.5,
+  "profile_half_window_m": 50
+ },
+ "network": {
+  "snap_m": 20,
+  "bridge_anchor_m": 30,
+  "deck_thickness_m": 1.0,
+  "routes": [
+   {
+    "id": "main",
+    "from": [
+     214307.6,
+     2698900.2
+    ],
+    "to": [
+     214040.5,
+     2703099.7
+    ],
+    "via": []
+   }
+  ],
+  "joins": [],
+  "level_decks": [
+   "山柑尾橋",
+   "房裡橋"
+  ]
+ }
+}

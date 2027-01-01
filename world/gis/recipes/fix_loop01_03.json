@@ -1,0 +1,149 @@
+{
+ "release": "loop01-03",
+ "version": "0.3.0",
+ "source_year": 2023,
+ "tiles": [
+  "tw121_220_2456",
+  "tw121_221_2456",
+  "tw121_222_2456",
+  "tw121_223_2456",
+  "tw121_224_2456"
+ ],
+ "buffer_m": 140,
+ "unverified": [
+  {
+   "from_m": 0,
+   "to_m": 6040,
+   "reason": "中線更新於 201910 至 202509，地形日期 20230517 至 20230919，未逐段核對是否相符"
+  },
+  {
+   "from_m": 0,
+   "to_m": 6040,
+   "reason": "每向路寬 7 m 為估計值，慢車道、分隔島、路口與號誌未製作"
+  },
+  {
+   "from_m": 0,
+   "to_m": 6040,
+   "reason": "官方里程未逐段核對，里程由套件邊界起算"
+  },
+  {
+   "from_m": 0,
+   "to_m": 6040,
+   "reason": "橋梁為簡化橋面，橋寬、厚度、護欄與高程為估計，橋墩未製作"
+  },
+  {
+   "from_m": 0,
+   "to_m": 6040,
+   "reason": "沙布鐵橋以一條雙向中線製作，路寬沿用 7 m。實際為 4 車道，車道配置未製作"
+  }
+ ],
+ "dtm": {
+  "title": "2026 年版全臺灣 20 公尺網格數值地形模型 DTM 資料",
+  "url": "https://data.gov.tw/dataset/178729",
+  "license": "政府資料開放授權條款第 1 版",
+  "attribution": "內政部 2026",
+  "sheets": [
+   "95172011",
+   "95173018",
+   "95173019",
+   "95173020"
+  ],
+  "sha256": {
+   "95172011dem.hdr": "49cd558888839582e9bc05e3803af045f371cd2adb1738fb50e42592bc5f3c4d",
+   "95172011dem.grd": "5b103b766a5198edbfe01033d4bb28a9f08a91f134c1f69d195dbed7635d020d",
+   "95173018dem.hdr": "b5401e1321cba0e8839217e4a63e5bc9cd7dd15fe461fadc5e82afab2b545fb8",
+   "95173018dem.grd": "ee30bab4ba103f49c53cd39a6de55d456f80cb2fd2b07415508f20ccb28d9f56",
+   "95173019dem.hdr": "edca8418af6b1d0d0cf3981e5e6fa294d86250c74edb50f5f36ce660d7ea4230",
+   "95173019dem.grd": "a584a45b2602511c39ae32adac845358d0099f3727e3fb69e0171694ba626ce5",
+   "95173020dem.hdr": "2abbacbe3cad812c23b037cf37b2c673a9c791bec95cfd01d0481e8eaf562c6f",
+   "95173020dem.grd": "788d1e5d0d0aaff6f6d536d99cccf5146268d94c8c84488a5542b9fc3253b205"
+  },
+  "other_years": []
+ },
+ "road": {
+  "title": "國道及省道（含快速公路以上等級）道路中線",
+  "url": "https://data.gov.tw/dataset/73232",
+  "license": "政府資料開放授權條款第 1 版",
+  "attribution": "內政部國土測繪中心 2026",
+  "sha256": "3ef1ce96d3fe1bfa75d343c4b5bc0ae3a47ccc14b7a969f8555be192436f29b9",
+  "number": "台9",
+  "heading": "west",
+  "width_m": 7.0,
+  "speed_mps": 13.889,
+  "spacing_m": 0.2,
+  "smooth_half_window_m": 10,
+  "max_offset_m": 9,
+  "profile_half_window_m": 50
+ },
+ "network": {
+  "snap_m": 20,
+  "bridge_anchor_m": 30,
+  "deck_thickness_m": 1.0,
+  "routes": [
+   {
+    "id": "main",
+    "from": [
+     225099.2,
+     2456787.2
+    ],
+    "to": [
+     219900.6,
+     2456507.0
+    ],
+    "via": [
+     [
+      223946.8,
+      2456283.3
+     ]
+    ]
+   }
+  ],
+  "joins": [
+   {
+    "tile": "tw121_225_2456",
+    "version": "0.1.0",
+    "sha256": "054ec28cd2164cd0034f9118696fa55a148aa5f5b7b2d5f83298afe118a0983f",
+    "terrain_only": true
+   },
+   {
+    "tile": "tw121_225_2457",
+    "version": "0.1.0",
+    "sha256": "835ba25672e019812d7414aef8deee313ce7373f61ba0f7838ae44857e2dc550",
+    "terrain_only": true
+   },
+   {
+    "tile": "tw121_219_2456",
+    "version": "0.1.0",
+    "sha256": "44132221e751b49240e84411d624d41243656216760507cddb97832f0df5dc09",
+    "terrain_only": true
+   }
+  ],
+  "level_decks": [],
+  "two_way_areas": [
+   [
+    223000,
+    2456100,
+    224900,
+    2456800
+   ]
+  ],
+  "exact_merge": true,
+  "fine_nodes": true,
+  "keep_lanes": true,
+  "min_radius_m": 25,
+  "spans": [
+   {
+    "name": "未命名橋",
+    "from": [
+     224506.6,
+     2456701.2
+    ],
+    "to": [
+     224550,
+     2456717.8
+    ],
+    "reason": "往東車道與引道橋在 10 m 內分岔，橋面須延伸到兩路分開後才落地，長度為估計"
+   }
+  ]
+ }
+}

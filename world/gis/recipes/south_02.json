@@ -1,0 +1,107 @@
+{
+ "release": "south-02",
+ "version": "0.1.0",
+ "source_year": 2023,
+ "tiles": [
+  "tw121_285_2590",
+  "tw121_285_2591",
+  "tw121_285_2592"
+ ],
+ "buffer_m": 140,
+ "unverified": [
+  {
+   "from_m": 0,
+   "to_m": 1360,
+   "reason": "三民至三軒段採最新中線的分隔道路。竣工依 2026 年 2 月報導，確切竣工日未查得"
+  },
+  {
+   "from_m": 1360,
+   "to_m": 2521,
+   "reason": "三民聚落段拓寬施工中，最新中線仍為單一道路。完工後線形與橋梁會改變"
+  },
+  {
+   "from_m": 0,
+   "to_m": 2521,
+   "reason": "中線分段更新於 2010 至 2025 年，地形為 2023 年 10 月，未逐段核對是否相符"
+  },
+  {
+   "from_m": 0,
+   "to_m": 2521,
+   "reason": "路寬 7 m 為估計值，車道數、機慢車道與路肩未製作"
+  },
+  {
+   "from_m": 0,
+   "to_m": 2521,
+   "reason": "三福橋、三民橋與三笠橋的橋面厚度與護欄為簡化外形，橋寬與橋型未查得"
+  },
+  {
+   "from_m": 0,
+   "to_m": 2521,
+   "reason": "現場機車通行未獲官方確認，官方里程坐標未取得"
+  }
+ ],
+ "dtm": {
+  "title": "2025 年版全臺灣 20 公尺網格數值地形模型 DTM 資料",
+  "url": "https://data.gov.tw/dataset/176927",
+  "license": "政府資料開放授權條款第 1 版",
+  "attribution": "內政部 2025",
+  "sheets": [
+   "96191024",
+   "96191034"
+  ],
+  "sha256": {
+   "96191024dem.hdr": "5efbca2773d2f6bb62e66a79feb66accc86f930d9f261e50e13ebb0d1080e710",
+   "96191024dem.grd": "6c5376736f5dc138ab8e8345eba21178383dc94970aef82dbb8a45840d440a00",
+   "96191034dem.hdr": "cb4ed6b0ad6a5fa0bd88337633dfb8a9acc0a25bb0030ee2b2a7896fd836655c",
+   "96191034dem.grd": "42ff46bfbc00298a1ec8c0b45ddb29805a3892080298a97bde7778bf8b1ca427"
+  }
+ },
+ "road": {
+  "title": "國道及省道（含快速公路以上等級）道路中線",
+  "url": "https://data.gov.tw/dataset/73232",
+  "license": "政府資料開放授權條款第 1 版",
+  "attribution": "內政部國土測繪中心 2026",
+  "sha256": "3ef1ce96d3fe1bfa75d343c4b5bc0ae3a47ccc14b7a969f8555be192436f29b9",
+  "number": "台9",
+  "heading": "north",
+  "width_m": 7.0,
+  "speed_mps": 13.889,
+  "spacing_m": 0.4,
+  "smooth_half_window_m": 10,
+  "max_offset_m": 4.5,
+  "profile_half_window_m": 50
+ },
+ "network": {
+  "snap_m": 20,
+  "bridge_anchor_m": 30,
+  "deck_thickness_m": 1.0,
+  "routes": [
+   {
+    "id": "main",
+    "from": [
+     284900.0,
+     2589974.8
+    ],
+    "to": [
+     286100.0,
+     2592714.8
+    ],
+    "via": []
+   }
+  ],
+  "joins": [
+   {
+    "tile": "tw121_286_2592",
+    "version": "0.1.0",
+    "sha256": "bc4d829c10be08d139ef7655762828dc2a6371ce43e45dcfa224339996b5571b",
+    "terrain_only": true
+   },
+   {
+    "tile": "tw121_285_2593",
+    "version": "0.1.0",
+    "sha256": "6c1a989f79f3d1307c70adf9c8282e58096e7fa36807343244da62a27ed11531",
+    "terrain_only": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,29 @@
+[project]
+name = "tir-gis"
+version = "0.1.0"
+description = "無限環島地圖管線的 GIS 環境"
+requires-python = "==3.13.*"
+dependencies = [
+    "numpy>=2.1",
+    "pyproj>=3.7",
+    "pyshp>=2.3",
+    "rasterio>=1.4",
+    "scipy>=1.15",
+]
+
+[project.scripts]
+tir-gis = "tir_gis.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["uv_build>=0.14,<0.15"]
+build-backend = "uv_build"
+
+[tool.uv]
+required-version = ">=0.14,<0.15"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["error"]

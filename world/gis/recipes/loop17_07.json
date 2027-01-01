@@ -1,0 +1,143 @@
+{
+ "release": "loop17-07",
+ "version": "0.1.0",
+ "source_year": 2022,
+ "tiles": [
+  "tw121_328_2692",
+  "tw121_328_2693",
+  "tw121_328_2694"
+ ],
+ "buffer_m": 80,
+ "unverified": [
+  {
+   "from_m": 0,
+   "to_m": 2926,
+   "reason": "中線更新於 202408 至 202609，地形日期 20220712 至 20221229，未逐段核對是否相符"
+  },
+  {
+   "from_m": 0,
+   "to_m": 2926,
+   "reason": "每向路寬 7 m 為估計值，慢車道、分隔島、路口與號誌未製作"
+  },
+  {
+   "from_m": 0,
+   "to_m": 2926,
+   "reason": "官方里程與機車通行規定未逐段核對，里程由套件邊界起算"
+  },
+  {
+   "from_m": 0,
+   "to_m": 2926,
+   "reason": "橋梁為簡化橋面，橋寬、厚度、護欄與高程為估計，橋墩未製作"
+  },
+  {
+   "from_m": 0,
+   "to_m": 2926,
+   "reason": "地形沒有海面資料，缺值一律設為 0 m，海岸線與海堤未核對"
+  }
+ ],
+ "dtm": {
+  "title": "2026 年版全臺灣 20 公尺網格數值地形模型 DTM 資料",
+  "url": "https://data.gov.tw/dataset/178729",
+  "license": "政府資料開放授權條款第 1 版",
+  "attribution": "內政部 2026",
+  "sheets": [
+   "97211051",
+   "97211061"
+  ],
+  "sha256": {
+   "97211051dem.hdr": "5ed87284546745ccc724dbfc7cfc372dc952aad46526c164a63558897ea773f8",
+   "97211051dem.grd": "342befd4559c8f82dd7568c1e55e7dcfc0f63273190d484e0e95c6c1d4fe9a0c",
+   "97211061dem.hdr": "f2e20331743429d54e28dad9a1398aa75439a40adbc29dd3972b827b0ace0652",
+   "97211061dem.grd": "0f8fc0e5cd5dfd5cb45fbe650cc963e773ec685576cc5fb806a8e776873bd8c3"
+  },
+  "other_years": [],
+  "sea_edge_m": 50
+ },
+ "road": {
+  "title": "國道及省道（含快速公路以上等級）道路中線",
+  "url": "https://data.gov.tw/dataset/73232",
+  "license": "政府資料開放授權條款第 1 版",
+  "attribution": "內政部國土測繪中心 2026",
+  "sha256": "3ef1ce96d3fe1bfa75d343c4b5bc0ae3a47ccc14b7a969f8555be192436f29b9",
+  "number": "台9丁",
+  "heading": "south",
+  "width_m": 7.0,
+  "speed_mps": 13.889,
+  "spacing_m": 0.15,
+  "smooth_half_window_m": 10,
+  "max_offset_m": 4.5,
+  "profile_half_window_m": 50
+ },
+ "network": {
+  "snap_m": 3.0,
+  "bridge_anchor_m": 30,
+  "deck_thickness_m": 1.0,
+  "routes": [
+   {
+    "id": "main",
+    "from": [
+     329008.9,
+     2695039.6
+    ],
+    "to": [
+     327960.3,
+     2692462.8
+    ],
+    "via": []
+   }
+  ],
+  "joins": [
+   {
+    "tile": "tw121_327_2691",
+    "version": "0.1.0",
+    "sha256": "50c7776560d685b325adf3a89a656111a427faf303fe5339a1f0a6099b190055",
+    "terrain_only": true
+   },
+   {
+    "tile": "tw121_327_2692",
+    "version": "0.1.0",
+    "sha256": "123faa1a90c0ee9b9fc3286b031e11da3ccde54c57eb955e686dbe1597a9c217",
+    "terrain_only": true
+   },
+   {
+    "tile": "tw121_328_2695",
+    "version": "0.1.0",
+    "sha256": "12bed49a713f42a9bdd18ff62adcc163f1c6ea34c81e2a489bf5afc54d8da196",
+    "terrain_only": true
+   },
+   {
+    "tile": "tw121_329_2694",
+    "version": "0.1.0",
+    "sha256": "9c1b99d70558c87006f86b8ad2144c5b1bdcbcb5b8eb34a933bb8e3325e15a39",
+    "terrain_only": true
+   },
+   {
+    "tile": "tw121_329_2695",
+    "version": "0.1.0",
+    "sha256": "9ee0d558578e5d50c28d3de3727fedabea2c3520c57919cdd2af8cffce36e1d1",
+    "terrain_only": true
+   }
+  ],
+  "level_decks": [],
+  "reverse_ends": [
+   [
+    327960.2,
+    2692462.6
+   ],
+   [
+    329008.9,
+    2695039.4
+   ]
+  ],
+  "skip_tunnels": [
+   "谷風隧道"
+  ],
+  "tunnels": true,
+  "surface_tunnels": [
+   "未命名"
+  ],
+  "exact_merge": true,
+  "fine_nodes": true,
+  "min_radius_m": 10
+ }
+}

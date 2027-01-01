@@ -1,0 +1,149 @@
+{
+ "version": "0.1.0",
+ "license": "project-internal",
+ "source": "專案自製，程式產生，未使用外部模型或照片",
+ "blender": "5.3.1",
+ "units": "m",
+ "up": "+Y",
+ "north": "-Z",
+ "origin": "地面中心",
+ "assets": [
+  {
+   "asset": "areca_a",
+   "label": "檳榔，高株",
+   "lods": [
+    {
+     "path": "areca_a_lod0.glb",
+     "triangles": 15288,
+     "bytes": 986080,
+     "sha256": "e1ce5f1983f575b63285bec13b5d1c0f837263e26b0135a4358b6ccadb8f513d"
+    },
+    {
+     "path": "areca_a_lod1.glb",
+     "triangles": 2380,
+     "bytes": 575080,
+     "sha256": "8e563c75a07444cb62a5cbed8379b8f95d9b08bd9c9d2101c37f8a9407901deb"
+    },
+    {
+     "path": "areca_a_lod2.glb",
+     "triangles": 216,
+     "bytes": 820380,
+     "sha256": "fb379d011e8452c7887f496f82f80d77bc650082c386a0c9353dee6b766d4388"
+    }
+   ],
+   "collision": {
+    "shape": "capsule",
+    "radius_m": 0.09,
+    "height_m": 11.2
+   }
+  },
+  {
+   "asset": "areca_b",
+   "label": "檳榔，中株",
+   "lods": [
+    {
+     "path": "areca_b_lod0.glb",
+     "triangles": 14160,
+     "bytes": 948400,
+     "sha256": "78e262c807d6ee255b433fca71287d4918d9a0bc91dc62c97664ae0e4f8deb9f"
+    },
+    {
+     "path": "areca_b_lod1.glb",
+     "triangles": 2212,
+     "bytes": 567672,
+     "sha256": "eb1adcb3c3403b4addc79b33d524ed0e98fb470e67998ab41db10501c36b595f"
+    },
+    {
+     "path": "areca_b_lod2.glb",
+     "triangles": 200,
+     "bytes": 819800,
+     "sha256": "620438266b3477d456e5c4989ad4702bcc149193373c5e0057b829a1dd966f47"
+    }
+   ],
+   "collision": {
+    "shape": "capsule",
+    "radius_m": 0.09,
+    "height_m": 8.6
+   }
+  },
+  {
+   "asset": "areca_c",
+   "label": "檳榔，幼株，無果",
+   "lods": [
+    {
+     "path": "areca_c_lod0.glb",
+     "triangles": 9288,
+     "bytes": 794840,
+     "sha256": "ed0188eb6d6164ce06427d9ea6482dd89aa930a53f0b90aa14fae011f8aec92f"
+    },
+    {
+     "path": "areca_c_lod1.glb",
+     "triangles": 1358,
+     "bytes": 538476,
+     "sha256": "24e469de4324349f44e95b011f597a26855323b0715ef9a3c24c9a82bc5d4ea9"
+    },
+    {
+     "path": "areca_c_lod2.glb",
+     "triangles": 184,
+     "bytes": 819224,
+     "sha256": "c5d16d9517ce28317b24f7ef768819caa932304efa8d94a23bee552b146cf0b1"
+    }
+   ],
+   "collision": {
+    "shape": "capsule",
+    "radius_m": 0.09,
+    "height_m": 5.0
+   }
+  },
+  {
+   "asset": "tea_row",
+   "label": "修剪茶行，沿南北向每 2 m 拼接",
+   "lods": [
+    {
+     "path": "tea_row_lod0.glb",
+     "triangles": 4824,
+     "bytes": 869832,
+     "sha256": "7c80c0858c9d4729fe0a849771ff1bbbc9776c8d360e7f4363731a468dad287a"
+    },
+    {
+     "path": "tea_row_lod1.glb",
+     "triangles": 860,
+     "bytes": 676436,
+     "sha256": "f1ad2d089fcbd48acc6c2af4b6d1f4cf97e35675f3c6fa0112cc9ab902f26bee"
+    },
+    {
+     "path": "tea_row_lod2.glb",
+     "triangles": 32,
+     "bytes": 209968,
+     "sha256": "cce4fc781af55538d30e8b21290eb4d943d191f9dfaecb0c3cb82ce4f2ee35f3"
+    }
+   ],
+   "collision": null
+  },
+  {
+   "asset": "tea_bush",
+   "label": "單株茶叢，可作茶行端點",
+   "lods": [
+    {
+     "path": "tea_bush_lod0.glb",
+     "triangles": 1996,
+     "bytes": 724156,
+     "sha256": "c70fc1736abe97653d026a65df43cd654891478c3d453f6379154c0fdd34cd4f"
+    },
+    {
+     "path": "tea_bush_lod1.glb",
+     "triangles": 404,
+     "bytes": 646688,
+     "sha256": "e40ba77e266bb5ff18815e4d0549c3ab508afc46744551fd544b192fdbbd1f72"
+    },
+    {
+     "path": "tea_bush_lod2.glb",
+     "triangles": 64,
+     "bytes": 210776,
+     "sha256": "c24a236c8302496a80ea194561edef93ed16fb6b4f0a56dc27c59fca8fc143da"
+    }
+   ],
+   "collision": null
+  }
+ ]
+}

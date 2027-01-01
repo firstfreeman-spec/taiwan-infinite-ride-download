@@ -1,0 +1,101 @@
+{
+  "version": "0.1.0",
+  "license": "政府資料開放授權條款第 1 版",
+  "crs": "EPSG:3826",
+  "vertical_datum": "TWVD2001",
+  "origin_enh": [
+    286000,
+    2594000,
+    0
+  ],
+  "hole": [
+    0,
+    0,
+    1000,
+    2000
+  ],
+  "rings": [
+    {
+      "mesh": "near",
+      "box": [
+        -400,
+        -400,
+        1400,
+        2400
+      ],
+      "step_m": 20
+    },
+    {
+      "mesh": "near",
+      "box": [
+        -2000,
+        -2000,
+        3040,
+        4000
+      ],
+      "step_m": 40
+    },
+    {
+      "mesh": "far",
+      "box": [
+        -6080,
+        -6080,
+        7040,
+        8000
+      ],
+      "step_m": 80
+    },
+    {
+      "mesh": "far",
+      "box": [
+        -48000,
+        -40000,
+        20000,
+        42080
+      ],
+      "step_m": 160
+    }
+  ],
+  "joins": [
+    {
+      "tile_id": "tw121_286_2594",
+      "version": "0.1.0"
+    },
+    {
+      "tile_id": "tw121_286_2595",
+      "version": "0.1.0"
+    }
+  ],
+  "source": {
+    "title": "2025 年版全臺灣 20 公尺網格數值地形模型 DTM 資料",
+    "url": "https://data.gov.tw/dataset/176927",
+    "license": "政府資料開放授權條款第 1 版",
+    "attribution": "內政部 2025",
+    "sheets": 603,
+    "sheets_digest": "0fc9a2b08c88da942321bacc77ce58cac2f811d8f2cb919aeef80e45e1428b50"
+  },
+  "notes": [
+    "只供遠景，沒有碰撞",
+    "顏色依坡度與高度推估，不是土地覆蓋資料",
+    "海域與花蓮、臺東以外縣市沒有資料，不建面也不填補",
+    "個別缺值點以鄰近有效點平均",
+    "混用 TWD97[2010] 與 TWD97[2020] 圖幅",
+    "未計地球曲率"
+  ],
+  "assets": [
+    {
+      "asset": "wuhe_near",
+      "path": "wuhe_near.glb",
+      "triangles": 52400,
+      "bytes": 5515272,
+      "sha256": "2f8524597d2af840b82ee8de8a5b1e7c84c5441ab1b5faf3db3744a8f28a9c59"
+    },
+    {
+      "asset": "wuhe_far",
+      "path": "wuhe_far.glb",
+      "triangles": 318070,
+      "bytes": 13455216,
+      "sha256": "b319c85409b537c9df10036fe1959e56eaa34b933f438f7fbe23480ef7fcacf6"
+    }
+  ]
+}

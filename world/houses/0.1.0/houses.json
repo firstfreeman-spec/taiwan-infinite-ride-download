@@ -1,0 +1,213 @@
+{
+ "version": "0.1.0",
+ "license": "project-internal",
+ "source": "專案自製，程式產生，未使用外部模型或照片",
+ "represents": "一般鄉間外形，不對應任何真實住戶或地址",
+ "dimensions": "估計值，未經現場量測",
+ "blender": "5.3.1",
+ "units": "m",
+ "up": "+Y",
+ "north": "-Z",
+ "origin": "建物地面中心",
+ "front": "yaw 0 時正面朝北",
+ "assets": [
+  {
+   "asset": "townhouse_a",
+   "label": "三層樓窄面透天厝，米色面磚",
+   "footprint_m": [
+    4.5,
+    12.0
+   ],
+   "lods": [
+    {
+     "path": "townhouse_a_lod0.glb",
+     "triangles": 3224,
+     "bytes": 965940,
+     "sha256": "085c333604cb085c063d220a46d1deee31a91b1ceee5b47558d9bf3d570010f3"
+    },
+    {
+     "path": "townhouse_a_lod1.glb",
+     "triangles": 1238,
+     "bytes": 828760,
+     "sha256": "d2d64049f8d149db0a18f72dea1d520b72e6a9712ff9221a53c5fa1f19a927b1"
+    },
+    {
+     "path": "townhouse_a_lod2.glb",
+     "triangles": 224,
+     "bytes": 759560,
+     "sha256": "9af5c475ba5cbdd4e45ed4acb90132fd7ca4961799ac55217156897e19b5f851"
+    }
+   ],
+   "collision": [
+    {
+     "shape": "box",
+     "center_enh": [
+      0.0,
+      0.0,
+      4.95
+     ],
+     "size_enh": [
+      4.5,
+      12.0,
+      9.9
+     ]
+    }
+   ]
+  },
+  {
+   "asset": "townhouse_b",
+   "label": "兩層樓獨棟透天厝，粉色面磚，頂樓鐵皮加蓋",
+   "footprint_m": [
+    7.2,
+    10.0
+   ],
+   "lods": [
+    {
+     "path": "townhouse_b_lod0.glb",
+     "triangles": 4040,
+     "bytes": 1164172,
+     "sha256": "c91c0a65ccce7aa72b60d4cdc3ee2fd214f66fbdf640843d6c3a2b79fb139e27"
+    },
+    {
+     "path": "townhouse_b_lod1.glb",
+     "triangles": 1364,
+     "bytes": 978532,
+     "sha256": "03d4653680cef0392d62b0c9d0500375e99cb1e5a7d7848637ec10b0368b550f"
+    },
+    {
+     "path": "townhouse_b_lod2.glb",
+     "triangles": 216,
+     "bytes": 899960,
+     "sha256": "8fad6ffea93b3af32d8de423e5860f3a7f4381fae0d3fe44829fed5c020f2a05"
+    }
+   ],
+   "collision": [
+    {
+     "shape": "box",
+     "center_enh": [
+      0.0,
+      0.0,
+      3.35
+     ],
+     "size_enh": [
+      7.2,
+      10.0,
+      6.7
+     ]
+    }
+   ]
+  },
+  {
+   "asset": "metal_a",
+   "label": "鐵皮廠房",
+   "footprint_m": [
+    9.0,
+    13.0
+   ],
+   "lods": [
+    {
+     "path": "metal_a_lod0.glb",
+     "triangles": 972,
+     "bytes": 816816,
+     "sha256": "5427c103bdb965b8fdb2e280c68724c892b764f6e77d77b6f2925761f64fdd47"
+    },
+    {
+     "path": "metal_a_lod1.glb",
+     "triangles": 676,
+     "bytes": 794376,
+     "sha256": "ea0eb51bdbc4da88ff153bc65e1a54b73d3ede231865da5aa4b2ab5fdda02e27"
+    },
+    {
+     "path": "metal_a_lod2.glb",
+     "triangles": 112,
+     "bytes": 753856,
+     "sha256": "8223516e242fcbba9d137163b609405a5b164127e14e101662f64b36af35ea01"
+    }
+   ],
+   "collision": [
+    {
+     "shape": "box",
+     "center_enh": [
+      0.0,
+      0.0,
+      2.2
+     ],
+     "size_enh": [
+      9.0,
+      13.0,
+      4.4
+     ]
+    }
+   ]
+  },
+  {
+   "asset": "metal_b",
+   "label": "農用鐵皮工寮，正面敞開",
+   "footprint_m": [
+    6.0,
+    5.0
+   ],
+   "lods": [
+    {
+     "path": "metal_b_lod0.glb",
+     "triangles": 272,
+     "bytes": 704176,
+     "sha256": "40a007ceb93421b1c70d9116c2b2581972375aa389925532cc365f9e3aec6b68"
+    },
+    {
+     "path": "metal_b_lod1.glb",
+     "triangles": 214,
+     "bytes": 699900,
+     "sha256": "605a75e8e5f47e03542170900fdb9ff5bef7b2fac1d28e2779af1a108c2971c3"
+    },
+    {
+     "path": "metal_b_lod2.glb",
+     "triangles": 110,
+     "bytes": 690684,
+     "sha256": "d01b66f5e71e15d05fde639f56bc3aeadf497d3dabaf26b2b101a3facd010c07"
+    }
+   ],
+   "collision": [
+    {
+     "shape": "box",
+     "center_enh": [
+      0.0,
+      -2.475,
+      1.35
+     ],
+     "size_enh": [
+      6.0,
+      0.05,
+      2.7
+     ]
+    },
+    {
+     "shape": "box",
+     "center_enh": [
+      -2.975,
+      0.0,
+      1.35
+     ],
+     "size_enh": [
+      0.05,
+      5.0,
+      2.7
+     ]
+    },
+    {
+     "shape": "box",
+     "center_enh": [
+      2.975,
+      0.0,
+      1.35
+     ],
+     "size_enh": [
+      0.05,
+      5.0,
+      2.7
+     ]
+    }
+   ]
+  }
+ ]
+}

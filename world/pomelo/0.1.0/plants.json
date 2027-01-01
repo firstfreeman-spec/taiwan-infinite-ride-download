@@ -1,0 +1,167 @@
+{
+ "version": "0.1.0",
+ "license": "project-internal",
+ "source": "專案自製，程式產生，未使用外部模型或照片",
+ "species": {
+  "name": "文旦柚",
+  "scientific": "Citrus maxima"
+ },
+ "dimensions": "估計值，未經現場量測",
+ "blender": "5.3.1",
+ "units": "m",
+ "up": "+Y",
+ "north": "-Z",
+ "origin": "地面中心",
+ "assets": [
+  {
+   "asset": "pomelo_a",
+   "label": "文旦樹，老欉",
+   "fruit": false,
+   "lods": [
+    {
+     "path": "pomelo_a_lod0.glb",
+     "triangles": 9936,
+     "bytes": 1360192,
+     "sha256": "fab8a17981b6b7ff1d6dbc985b2f4db01902fbaf1d60e6459f12fbe045ffd05a"
+    },
+    {
+     "path": "pomelo_a_lod1.glb",
+     "triangles": 3014,
+     "bytes": 1052148,
+     "sha256": "79fcc3452b79485d78a831dd091db5fac6de592d3527d969056adc62c7bcc2b9"
+    },
+    {
+     "path": "pomelo_a_lod2.glb",
+     "triangles": 1396,
+     "bytes": 969784,
+     "sha256": "85b88ed327ad0468fd506402c4a00d958470ff12f3b206c863a5774de7fd84b0"
+    }
+   ],
+   "collision": {
+    "shape": "capsule",
+    "radius_m": 0.15,
+    "height_m": 0.75
+   }
+  },
+  {
+   "asset": "pomelo_a_fruit",
+   "label": "文旦樹，老欉，結果期",
+   "fruit": true,
+   "lods": [
+    {
+     "path": "pomelo_a_fruit_lod0.glb",
+     "triangles": 13548,
+     "bytes": 1480736,
+     "sha256": "d58d9fd5377a02ac8e7c9d5aad3ba50ab8c3699e87cc35f20d9eee312036b9c9"
+    },
+    {
+     "path": "pomelo_a_fruit_lod1.glb",
+     "triangles": 4274,
+     "bytes": 1107496,
+     "sha256": "c7609da95681bed1ab92856e0c4d920313b9c33ed0a58ac7201466dc8d64da84"
+    },
+    {
+     "path": "pomelo_a_fruit_lod2.glb",
+     "triangles": 1732,
+     "bytes": 997396,
+     "sha256": "3d388d2a7bb3e4d1b237ba5829e40b0e861e9ac5fe6816570873ed12c0700876"
+    }
+   ],
+   "collision": {
+    "shape": "capsule",
+    "radius_m": 0.15,
+    "height_m": 0.75
+   }
+  },
+  {
+   "asset": "pomelo_b",
+   "label": "文旦樹，成株",
+   "fruit": false,
+   "lods": [
+    {
+     "path": "pomelo_b_lod0.glb",
+     "triangles": 6976,
+     "bytes": 1224728,
+     "sha256": "9b637dd87de661cfec43d3fed1696b053f801bb322ce442343f7f482aac3a7d6"
+    },
+    {
+     "path": "pomelo_b_lod1.glb",
+     "triangles": 2118,
+     "bytes": 1009588,
+     "sha256": "1c56228a36662e5d3c0f7ea8d526c0e3d0f4933a3a05c868f1ee745c0a185dad"
+    },
+    {
+     "path": "pomelo_b_lod2.glb",
+     "triangles": 998,
+     "bytes": 953184,
+     "sha256": "cf010d339833fed18342ae333eb1213ae2280d66a996857d24cb7f9de15a5394"
+    }
+   ],
+   "collision": {
+    "shape": "capsule",
+    "radius_m": 0.1,
+    "height_m": 0.6
+   }
+  },
+  {
+   "asset": "pomelo_b_fruit",
+   "label": "文旦樹，成株，結果期",
+   "fruit": true,
+   "lods": [
+    {
+     "path": "pomelo_b_fruit_lod0.glb",
+     "triangles": 9040,
+     "bytes": 1300268,
+     "sha256": "04f705493ae79cd378ad3d15d9dadb467fd7b320631917cb848bb751d1045793"
+    },
+    {
+     "path": "pomelo_b_fruit_lod1.glb",
+     "triangles": 2838,
+     "bytes": 1047872,
+     "sha256": "33c442956c2cec293a3e9188a14c2e6644fd41faf3ae8f5d40440ed19742b957"
+    },
+    {
+     "path": "pomelo_b_fruit_lod2.glb",
+     "triangles": 1190,
+     "bytes": 975624,
+     "sha256": "b801e4b1f39306a59f43c711fc2d2aa860ace408a84515c38e5b900b16902b05"
+    }
+   ],
+   "collision": {
+    "shape": "capsule",
+    "radius_m": 0.1,
+    "height_m": 0.6
+   }
+  },
+  {
+   "asset": "pomelo_c",
+   "label": "文旦樹，幼株",
+   "fruit": false,
+   "lods": [
+    {
+     "path": "pomelo_c_lod0.glb",
+     "triangles": 3286,
+     "bytes": 1044936,
+     "sha256": "5967bbceca23f58e4271375e123a01d68b08c0d96d6e0754103bec2879e99d10"
+    },
+    {
+     "path": "pomelo_c_lod1.glb",
+     "triangles": 1124,
+     "bytes": 957004,
+     "sha256": "b997d73b57efe9d3940149aa4ec544633d44933db93ef2f4ddbf637c5df65443"
+    },
+    {
+     "path": "pomelo_c_lod2.glb",
+     "triangles": 556,
+     "bytes": 932088,
+     "sha256": "a9fafb3a40bf260d580d020d4810acfac145ef308bc59e01034e5fde3eef80f2"
+    }
+   ],
+   "collision": {
+    "shape": "capsule",
+    "radius_m": 0.036,
+    "height_m": 0.42
+   }
+  }
+ ]
+}

@@ -1,0 +1,687 @@
+[
+  {
+    "name": "broadleaf",
+    "use": "mesh",
+    "title": "Broadleaf",
+    "author": "SCADL & Co",
+    "license": "CC BY 4.0",
+    "url": "https://sketchfab.com/3d-models/027107ab70c14708b10daf3f739f2a2f",
+    "files": {
+      "sketchfab_broadleaf/broadleaf.glb": "2f9feae4920dbd4709267be1b3c50eae642029a708de36d34cc250be05c7f5d6"
+    },
+    "lods": [
+      1,
+      0.4,
+      0.12
+    ],
+    "options": {
+      "tall": 13,
+      "tint": {
+        "ST_BroadLeaf3_Bark_Mat": [
+          0.5,
+          0.58,
+          0.62
+        ]
+      }
+    }
+  },
+  {
+    "name": "realistic_tree",
+    "use": "mesh",
+    "title": "Realistic Tree",
+    "author": "Daniel",
+    "license": "CC BY 4.0",
+    "url": "https://sketchfab.com/3d-models/d989c0f801d847b9a74992ec4ddcfdfc",
+    "files": {
+      "sketchfab_realistic_tree/realistic_tree.glb": "40fdbf7710f38f3415406010073cb5bfe2d4f60899d4477e8448092d28ff95eb"
+    },
+    "lods": [
+      1,
+      0.4,
+      0.12
+    ],
+    "options": {
+      "tall": 11
+    }
+  },
+  {
+    "name": "tropical_forest",
+    "use": "none",
+    "title": "Tropical Forest",
+    "author": "Aki",
+    "license": "CC BY 4.0",
+    "url": "https://sketchfab.com/3d-models/18c03d71230d47d8906fd907a352cac5",
+    "files": {
+      "sketchfab_tropical_forest/tropical_forest.glb": "dc687e388b6efc5e02586338975a9ed1569f7311969e3f35540feab00c90637e"
+    },
+    "reason": "卡通風格，顏色不全"
+  },
+  {
+    "name": "coconut",
+    "use": "mesh",
+    "title": "Coconut Palm",
+    "author": "evolveduk",
+    "license": "CC BY 4.0",
+    "url": "https://sketchfab.com/3d-models/26e787f2ff2e4c0fb004c3b0210805a3",
+    "files": {
+      "sketchfab_coconut/coconut.glb": "bf2efce12b8fb96e50aac9637e927aca2da21fccdacfb888449771a750470e8c"
+    },
+    "lods": [
+      1
+    ],
+    "options": {
+      "tall": 10
+    }
+  },
+  {
+    "name": "banana",
+    "use": "mesh",
+    "title": "Banana Plant",
+    "author": "evolveduk",
+    "license": "CC BY 4.0",
+    "url": "https://sketchfab.com/3d-models/85695b82c7ba4b3497a663616cc3bf25",
+    "files": {
+      "sketchfab_banana/banana.glb": "ccce648a517f678cd1f6e8c825a270f3a738c3873231e01fc9b5701b113ba759"
+    },
+    "lods": [
+      1
+    ],
+    "options": {
+      "tall": 3.2
+    }
+  },
+  {
+    "name": "bamboo",
+    "use": "mesh",
+    "title": "bamboo",
+    "author": "evolveduk",
+    "license": "CC BY 4.0",
+    "url": "https://sketchfab.com/3d-models/a02bf0e3ffe44617ad49daf3cd94fe59",
+    "files": {
+      "sketchfab_bamboo/bamboo.glb": "d3129580902fa5ca0b9c2b1513fe62694d037b828f1688517986382a3d63b2bf"
+    },
+    "lods": [
+      1,
+      0.6
+    ],
+    "options": {
+      "tall": 9
+    }
+  },
+  {
+    "name": "apartment",
+    "use": "mesh",
+    "title": "五層磁磚公寓 | Taiwan Building",
+    "author": "Max | MiniCity Taiwan",
+    "license": "CC BY 4.0",
+    "url": "https://sketchfab.com/3d-models/8b129fe6e306433ca49de2cef0d2c53b",
+    "files": {
+      "sketchfab_apartment/apartment.glb": "b5a1cdd2793f9899820e277d73e4924a600d0a78089ca6c3dd1434af56585ec6"
+    },
+    "lods": [
+      1
+    ]
+  },
+  {
+    "name": "cornershop",
+    "use": "mesh",
+    "title": "台灣轉角早餐住商樓 | Taiwan Building",
+    "author": "Max | MiniCity Taiwan",
+    "license": "CC BY 4.0",
+    "url": "https://sketchfab.com/3d-models/b3a4e841290f483c8449c628d1c69429",
+    "files": {
+      "sketchfab_cornershop/cornershop.glb": "37950673ca928f315e55b1a6ffc2f46dabb3b35708b938610e9f4d3945ffaa2b"
+    },
+    "lods": [
+      1
+    ]
+  },
+  {
+    "name": "shophouse",
+    "use": "mesh",
+    "title": "永順機車行 | Taiwan Building",
+    "author": "Max | MiniCity Taiwan",
+    "license": "CC BY 4.0",
+    "url": "https://sketchfab.com/3d-models/0d4dbc24073e4d76b6fcd3ea25eea68b",
+    "files": {
+      "sketchfab_shophouse/shophouse.glb": "5ee51ac70eaa42994892d721f1da38fe8015bb3f323b9f950e7a9ae2fc7cbc71"
+    },
+    "lods": [
+      1
+    ]
+  },
+  {
+    "name": "signal",
+    "use": "none",
+    "title": "3D Traffic Light Model",
+    "author": "1_floki_1",
+    "license": "CC BY 4.0",
+    "url": "https://sketchfab.com/3d-models/f45c848503fb404395988e6e9486a123",
+    "files": {
+      "sketchfab_signal/signal.glb": "2ec95d31c486c9d71e81a9a33805d835aa72ba44e6986bb3a7c8afb39811970c"
+    },
+    "reason": "四面一體的造型，不如專案自製號誌"
+  },
+  {
+    "name": "transformer",
+    "use": "mesh",
+    "title": "我家門前的變電箱(Transformer box in front of my house)",
+    "author": "yuga",
+    "license": "CC BY 4.0",
+    "url": "https://sketchfab.com/3d-models/21223213ac8044edaee5bb69fc868b9c",
+    "files": {
+      "sketchfab_transformer/transformer.glb": "c20542d98dd3f9687f8b693baae9ce880ee35f61304de6c26e2b672cc876ae81"
+    },
+    "lods": [
+      1
+    ],
+    "options": {
+      "tall": 1.6,
+      "drop": [
+        [
+          "Material.011",
+          18880
+        ],
+        [
+          "Material.010",
+          9792
+        ],
+        [
+          "Material.009",
+          5120
+        ],
+        [
+          "Material.008",
+          3840
+        ],
+        [
+          ".005",
+          12
+        ],
+        [
+          ".006",
+          12
+        ]
+      ]
+    }
+  },
+  {
+    "name": "rice",
+    "use": "none",
+    "title": "Rice Plant",
+    "author": "eskastefani",
+    "license": "CC BY 4.0",
+    "url": "https://sketchfab.com/3d-models/be6aa4ac9adc4f558cc789a0baed8ae3",
+    "files": {
+      "sketchfab_rice/rice.glb": "95b4e7237f6ac8f620a730bb4da08e60b223577031f62b667f1236a6c9e774b3"
+    },
+    "reason": "只有單株，做工粗糙"
+  },
+  {
+    "name": "rock_face_01",
+    "use": "none",
+    "title": "rock_face_01",
+    "author": "Poly Haven",
+    "license": "CC0",
+    "url": "https://polyhaven.com/a/rock_face_01",
+    "files": {
+      "polyhaven_rock_face_01/rock_face_01.gltf": "5ab7fa969b57de507db72627d41f1b901e11ae406e52024b1c267c7c1caad40a"
+    },
+    "reason": "單面岩壁，尚未找到合適的擺法"
+  },
+  {
+    "name": "coast_rocks_01",
+    "use": "none",
+    "title": "coast_rocks_01",
+    "author": "Poly Haven",
+    "license": "CC0",
+    "url": "https://polyhaven.com/a/coast_rocks_01",
+    "files": {
+      "polyhaven_coast_rocks_01/coast_rocks_01.gltf": "9e75ec94594ce0a2e7625ed4339e2f2b35da192eb41630c59aaa8ccaa9e49240"
+    },
+    "reason": "整塊 60 公尺的地面，不是單顆岩石"
+  },
+  {
+    "name": "asphalt",
+    "use": "texture",
+    "title": "asphalt_02",
+    "author": "Poly Haven",
+    "license": "CC0",
+    "url": "https://polyhaven.com/a/asphalt_02",
+    "files": {
+      "polyhaven_asphalt_02/textures/asphalt_02_diff_2k.jpg": "28f5ba8690553f192c0e5e1a5ff40f34765b4b93f4cc7059b1a3e9c795b6c28c",
+      "polyhaven_asphalt_02/textures/asphalt_02_nor_gl_2k.jpg": "ffe49db71a0fd34c1e259625df66a302a237597d6ef655307987ec4e45bc6f21"
+    }
+  },
+  {
+    "name": "grassland",
+    "use": "texture",
+    "title": "leafy_grass",
+    "author": "Poly Haven",
+    "license": "CC0",
+    "url": "https://polyhaven.com/a/leafy_grass",
+    "files": {
+      "polyhaven_leafy_grass/textures/leafy_grass_diff_2k.jpg": "8e1c6d21365d4b89bc5a35ab664da98a78dbc3ab9ba6100474881c8619a5b113",
+      "polyhaven_leafy_grass/textures/leafy_grass_nor_gl_2k.jpg": "df0cf0ce96e653f033e5b934d5b12995464bda027aa53bd12e329be889aa9f45"
+    }
+  },
+  {
+    "name": "gravel",
+    "use": "texture",
+    "title": "Gravel 011",
+    "author": "ambientCG",
+    "license": "CC0",
+    "url": "https://ambientcg.com/view?id=Gravel011",
+    "files": {
+      "ambientcg_Gravel011/Gravel011_2K-JPG_Color.jpg": "daaca420bd481d3beae3c4ed239503f4d2264b5c58dacd19d5192b8d9388d24e",
+      "ambientcg_Gravel011/Gravel011_2K-JPG_NormalGL.jpg": "7ad05207d081467a4844c1559d2d840e2ddfee094b848d97537dde4f23abe09a"
+    }
+  },
+  {
+    "name": "road",
+    "use": "texture",
+    "title": "worn_asphalt",
+    "author": "Poly Haven",
+    "license": "CC0",
+    "url": "https://polyhaven.com/a/worn_asphalt",
+    "kinds": [
+      "color",
+      "normal",
+      "rough"
+    ],
+    "files": {
+      "polyhaven_worn_asphalt/textures/worn_asphalt_diff_2k.jpg": "8313d3f8d25515d6ef0be59d461cdeb0feb484694eae385711ecf688c0afa4de",
+      "polyhaven_worn_asphalt/textures/worn_asphalt_nor_gl_2k.jpg": "114db3391e7d74c03758b06c8af2901a2c9392cf4cb37e7a8a3254a3235ce63e",
+      "polyhaven_worn_asphalt/textures/worn_asphalt_rough_2k.jpg": "71572c4d7f3b4f33bd45f2b25368b853101e58c85c826a7109bab851eb847a6a"
+    }
+  },
+  {
+    "name": "plaster",
+    "use": "texture",
+    "title": "painted_plaster_wall",
+    "author": "Poly Haven",
+    "license": "CC0",
+    "url": "https://polyhaven.com/a/painted_plaster_wall",
+    "kinds": [
+      "normal"
+    ],
+    "files": {
+      "polyhaven_painted_plaster_wall/textures/painted_plaster_wall_nor_gl_2k.jpg": "2d601a46ed5ce2af866741c53cafa3cba472620c272e633b6484d4de16a80eb1"
+    }
+  },
+  {
+    "name": "concrete",
+    "use": "texture",
+    "title": "concrete_wall_008",
+    "author": "Poly Haven",
+    "license": "CC0",
+    "url": "https://polyhaven.com/a/concrete_wall_008",
+    "kinds": [
+      "normal"
+    ],
+    "files": {
+      "polyhaven_concrete_wall_008/textures/concrete_wall_008_nor_gl_2k.jpg": "58ce9b818772d37fe16e1154ea0278f3ab423ed34073357e786ef44f9ceef052"
+    }
+  },
+  {
+    "name": "metal",
+    "use": "texture",
+    "title": "Metal 011",
+    "author": "ambientCG",
+    "license": "CC0",
+    "url": "https://ambientcg.com/view?id=Metal011",
+    "kinds": [
+      "normal"
+    ],
+    "files": {
+      "ambientcg_Metal011/Metal011_1K-JPG_NormalGL.jpg": "e9f4e6eae2c860538f1fdd0ed88d06b606deb13e0a342a392c914130bc138249"
+    }
+  },
+  {
+    "name": "plastic",
+    "use": "texture",
+    "title": "Plastic 012 A",
+    "author": "ambientCG",
+    "license": "CC0",
+    "url": "https://ambientcg.com/view?id=Plastic012A",
+    "kinds": [
+      "normal"
+    ],
+    "files": {
+      "ambientcg_Plastic012A/Plastic012A_1K-JPG_NormalGL.jpg": "a1ed32b21ff9ff7c6edb0d79d6b789ff2df3e29728dca78bc5e7e1e2f91b23fa"
+    }
+  },
+  {
+    "name": "town",
+    "use": "sound",
+    "title": "250822_2937_PH_Calm_morning_in_a_Filipino_suburb",
+    "author": "kevp888",
+    "license": "CC BY 4.0",
+    "url": "https://freesound.org/people/kevp888/sounds/838959/",
+    "files": {
+      "freesound/838959_9034501-hq.mp3": "126b2cebfffb0f6e3aa06ae69cc9c6a56746685b696146e09cf1694a8d2404a0"
+    },
+    "options": {
+      "start": 120,
+      "length": 210,
+      "low": 90,
+      "even": 0.4,
+      "air": 0.3
+    }
+  },
+  {
+    "name": "field",
+    "use": "sound",
+    "title": "BR_017_VN_QuietFields.mp3",
+    "author": "kevp888",
+    "license": "CC BY 4.0",
+    "url": "https://freesound.org/people/kevp888/sounds/578503/",
+    "files": {
+      "freesound/578503_9034501-hq.mp3": "4190c0937a09cc3ca3d6d34dca414cf64b9b1622ba2c9ec139e0abbe45a50c0c"
+    },
+    "options": {
+      "low": 1200,
+      "clean": true,
+      "even": 0.75,
+      "air": 0.55
+    }
+  },
+  {
+    "name": "wood",
+    "use": "sound",
+    "title": "Cicada's orchestra",
+    "author": "Jedo",
+    "license": "CC0",
+    "url": "https://freesound.org/people/Jedo/sounds/396810/",
+    "files": {
+      "freesound/396810_994215-hq.mp3": "f27c785a8a245e5f26f1ccdcb634754f2cdd305e57a9b10251b77c182b671625"
+    },
+    "options": {
+      "start": 40,
+      "length": 130,
+      "low": 150,
+      "even": 0.5,
+      "air": 0.5
+    }
+  },
+  {
+    "name": "sea",
+    "use": "sound",
+    "title": "Gentle Waves - Quiet Beach",
+    "author": "amholma",
+    "license": "CC0",
+    "url": "https://freesound.org/people/amholma/sounds/376795/",
+    "files": {
+      "freesound/376795_6128004-hq.mp3": "f77b81b66f3a5ea3dcd0ff502a3b0b76bea1b77833d47321220c15205dec2551"
+    },
+    "options": {
+      "low": 60,
+      "even": 0.4,
+      "rms": -28.5,
+      "over": 1
+    }
+  },
+  {
+    "name": "wind",
+    "use": "sound",
+    "title": "riding on triumph bonneville speedmaster motorcycle.wav",
+    "author": "fluctuating_frequency",
+    "license": "CC0",
+    "url": "https://freesound.org/people/fluctuating_frequency/sounds/622420/",
+    "files": {
+      "freesound/622420_2911101-hq.mp3": "a3bfe35cb12240240cc089de9038893b0fed6982d50a58ab8ff1dcc67970eb03"
+    },
+    "options": {
+      "start": 40,
+      "length": 85,
+      "low": 45,
+      "even": 0.8
+    }
+  },
+  {
+    "name": "engine",
+    "use": "sound",
+    "title": "Scooter engine loop",
+    "author": "Dmitry_mansurev64",
+    "license": "CC0",
+    "url": "https://freesound.org/people/Dmitry_mansurev64/sounds/747916/",
+    "files": {
+      "freesound/747916_16197341-hq.mp3": "e85de21b96ae247928d0e1cb237713ed64513103690600c6ba6ba5b57139249d"
+    },
+    "options": {
+      "low": 35,
+      "fade": 0.4,
+      "engine": true
+    }
+  },
+  {
+    "name": "harbour",
+    "use": "sound",
+    "title": "海浪拍打著港口",
+    "author": "小森平",
+    "license": "小森平：可商用、可加工，不可重新配布",
+    "url": "https://taira-komori.net/enviroment01tw.html",
+    "files": {
+      "taira-komori/wave_at_port.mp3": "4415954c2ecf72eff2a859b1d573e731e9e4337ef164862de24300937c6d4a66"
+    },
+    "options": {
+      "start": 10,
+      "length": 150,
+      "low": 60,
+      "even": 0.3,
+      "rms": -28,
+      "over": 1
+    }
+  },
+  {
+    "name": "breeze",
+    "use": "sound",
+    "title": "Autumn woods soundscape Mix Two November 7 2025",
+    "author": "kvgarlic",
+    "license": "CC0",
+    "url": "https://freesound.org/people/kvgarlic/sounds/832629/",
+    "files": {
+      "freesound/832629_1050391-hq.mp3": "7e4a5da9a714b998b8645419f9b468fc1e12c7e1850da3bd85f103a85dddbff0"
+    },
+    "options": {
+      "start": 4,
+      "length": 76,
+      "low": 80,
+      "even": 0.4,
+      "air": 0.7
+    }
+  },
+  {
+    "name": "night",
+    "use": "sound",
+    "title": "Night Ambience",
+    "author": "parret",
+    "license": "CC0",
+    "url": "https://freesound.org/people/parret/sounds/481883/",
+    "files": {
+      "freesound/481883_8143650-hq.mp3": "3833d883d8bc6c98a33949c5f7d3e2bd938d6b888768de18e8c8197a4df7831a"
+    },
+    "options": {
+      "start": 20,
+      "length": 180,
+      "low": 300,
+      "clean": true,
+      "air": 0.6
+    }
+  },
+  {
+    "name": "once_sparrow",
+    "use": "sound",
+    "title": "麻雀",
+    "author": "小森平",
+    "license": "小森平：可商用、可加工，不可重新配布",
+    "url": "https://taira-komori.net/animals01tw.html",
+    "files": {
+      "taira-komori/sparrows.mp3": "90eefcb063803b0b1660a711f61f240bcbe0cd5ccee48adc2de2600aff4f6fc2"
+    },
+    "options": {
+      "low": 500,
+      "peak": 0.7
+    }
+  },
+  {
+    "name": "once_swallow",
+    "use": "sound",
+    "title": "燕子",
+    "author": "小森平",
+    "license": "小森平：可商用、可加工，不可重新配布",
+    "url": "https://taira-komori.net/animals01tw.html",
+    "files": {
+      "taira-komori/swallows.mp3": "7fe017d85977f238c290c8cc7a2d8357a63aae99fb6cd89ad99dc369c3eab2f4"
+    },
+    "options": {
+      "length": 9,
+      "low": 500,
+      "peak": 0.45
+    }
+  },
+  {
+    "name": "once_horn",
+    "use": "sound",
+    "title": "喇叭4",
+    "author": "小森平",
+    "license": "小森平：可商用、可加工，不可重新配布",
+    "url": "https://taira-komori.net/car01tw.html",
+    "files": {
+      "taira-komori/horn4.mp3": "88f9fd08f4b8d2ee187a2be724c28a835b88fd848fdcb20ddb7a7b2832407d50"
+    },
+    "options": {
+      "peak": 0.8
+    }
+  },
+  {
+    "name": "once_horn_long",
+    "use": "sound",
+    "title": "喇叭5",
+    "author": "小森平",
+    "license": "小森平：可商用、可加工，不可重新配布",
+    "url": "https://taira-komori.net/car01tw.html",
+    "files": {
+      "taira-komori/horn5.mp3": "dfb50b5c737c355cf9a321e0e5de29816fe348541d7b95e52e195f77a4578616"
+    },
+    "options": {
+      "peak": 0.8
+    }
+  },
+  {
+    "name": "once_hit",
+    "use": "sound",
+    "title": "Car Crash",
+    "author": "squareal",
+    "license": "CC0",
+    "url": "https://freesound.org/people/squareal/sounds/237375/",
+    "files": {
+      "freesound/237375_1502374-hq.mp3": "6587ffc83281ecea17bf41a37e461c93d73424b478759e78dad35d71310823da"
+    },
+    "options": {
+      "start": 0.38,
+      "length": 2.6,
+      "peak": 0.95
+    }
+  },
+  {
+    "name": "once_scrape",
+    "use": "sound",
+    "title": "Bike Crash MEDLEY",
+    "author": "bouncyballblue",
+    "license": "CC0",
+    "url": "https://freesound.org/people/bouncyballblue/sounds/533914/",
+    "files": {
+      "freesound/533914_11531251-hq.mp3": "1e3a77798431c08aed6394c0b68eae31e39398d1297735589e12d79c7d8a9a36"
+    },
+    "options": {
+      "start": 28.3,
+      "length": 4,
+      "peak": 0.8
+    }
+  },
+  {
+    "name": "once_wail_a",
+    "use": "sound",
+    "title": "Medium Male Pain Grunts",
+    "author": "unfa",
+    "license": "CC0",
+    "url": "https://freesound.org/people/unfa/sounds/610998/",
+    "files": {
+      "freesound/610998_1038806-hq.mp3": "26b00b3722ac581979d595f43a67933e95d7d56f55f0450e1d17fdd6552476b4"
+    },
+    "options": {
+      "start": 12.5,
+      "length": 1.55,
+      "peak": 0.9
+    }
+  },
+  {
+    "name": "once_wail_b",
+    "use": "sound",
+    "title": "Medium Male Pain Grunts",
+    "author": "unfa",
+    "license": "CC0",
+    "url": "https://freesound.org/people/unfa/sounds/610998/",
+    "files": {
+      "freesound/610998_1038806-hq.mp3": "26b00b3722ac581979d595f43a67933e95d7d56f55f0450e1d17fdd6552476b4"
+    },
+    "options": {
+      "start": 16.0,
+      "length": 1.6,
+      "peak": 0.9
+    }
+  },
+  {
+    "name": "once_land",
+    "use": "sound",
+    "title": "Oof (original)",
+    "author": "unfa",
+    "license": "CC0",
+    "url": "https://freesound.org/people/unfa/sounds/719053/",
+    "files": {
+      "freesound/719053_1038806-hq.mp3": "c7c6a093f0a8fe10729ad3b565baea77b67621df2a79224462336aad30e008a9"
+    },
+    "options": {
+      "peak": 0.95
+    }
+  },
+  {
+    "name": "once_groan_a",
+    "use": "sound",
+    "title": "Medium Male Pain Grunts",
+    "author": "unfa",
+    "license": "CC0",
+    "url": "https://freesound.org/people/unfa/sounds/610998/",
+    "files": {
+      "freesound/610998_1038806-hq.mp3": "26b00b3722ac581979d595f43a67933e95d7d56f55f0450e1d17fdd6552476b4"
+    },
+    "options": {
+      "start": 19.56,
+      "length": 0.65,
+      "slow": 0.75,
+      "high": 3500,
+      "peak": 0.9,
+      "soft": 0.08
+    }
+  },
+  {
+    "name": "once_groan_b",
+    "use": "sound",
+    "title": "Medium Male Pain Grunts",
+    "author": "unfa",
+    "license": "CC0",
+    "url": "https://freesound.org/people/unfa/sounds/610998/",
+    "files": {
+      "freesound/610998_1038806-hq.mp3": "26b00b3722ac581979d595f43a67933e95d7d56f55f0450e1d17fdd6552476b4"
+    },
+    "options": {
+      "start": 5.15,
+      "length": 0.75,
+      "slow": 0.75,
+      "high": 3500,
+      "peak": 0.9,
+      "soft": 0.08
+    }
+  }
+]

@@ -1,0 +1,1384 @@
+{
+ "note": "草稿，未核准發布",
+ "unique_files": 72,
+ "unique_bytes": 32172645,
+ "packages": [
+  {
+   "name": "樣本A-0.1.0",
+   "version": "0.1.0",
+   "pr": 3,
+   "commit": "5ffbe5c093d4bce838b32b0de1ae5072bd9de755",
+   "file_count": 16,
+   "bytes": 6315319,
+   "status": "candidate",
+   "release": [
+    "sample-a-0.1.0.json",
+    "52171abb0dac508a422ac0dbaaf406360202baa682af9869942fb9bb6a060b2f"
+   ],
+   "parts": [
+    {
+     "folder": "tw121_250_2650/0.1.0",
+     "manifest": "manifest.json",
+     "manifest_sha256": "4d5d1ccd540d458dba6fe02e3e468efd758e6f9e26b818f9fb68f91f7fbb0904",
+     "synthetic": true,
+     "engine_build": "unverified",
+     "files": [
+      {
+       "path": "axis_marker.glb",
+       "bytes": 4152,
+       "sha256": "dedb131da7f92280d9d8c8842567b3e6add70a2b07b033f9c898bc28997041ff",
+       "license": "project-internal"
+      },
+      {
+       "path": "instances.json",
+       "bytes": 233,
+       "sha256": "25477c3a76cd61cb658f7ffcfb42c46f3b9fd4165efeb823e69356067732b43d",
+       "license": "project-internal"
+      },
+      {
+       "path": "probes.json",
+       "bytes": 760,
+       "sha256": "1e42e368df1de9bbe4e3419d10fa747f7be3fcf385152919a0d8dacb00b2ea2c",
+       "license": "project-internal"
+      },
+      {
+       "path": "roads.json",
+       "bytes": 199523,
+       "sha256": "891795dfaf608530f19f4ff3e58231b08bacd77cc270034ea9f0a591012c15d9",
+       "license": "project-internal"
+      },
+      {
+       "path": "route.json",
+       "bytes": 25258,
+       "sha256": "11603e18a03bc32d4b95ddade71e9962c58db59b0ff49118e13717450d618b2c",
+       "license": "project-internal"
+      },
+      {
+       "path": "route_reverse.json",
+       "bytes": 25266,
+       "sha256": "a912cc58a64e3c785d169e51d7b5690801e3c80cd2283a779cdfd80aff9e2468",
+       "license": "project-internal"
+      },
+      {
+       "path": "terrain.tif",
+       "bytes": 1442704,
+       "sha256": "c68c84da12603f30e9c8b37b2622ce479c6259ced977c5fa44c8bbdc82f3b8b2",
+       "license": "project-internal"
+      },
+      {
+       "path": "terrain_ring.tif",
+       "bytes": 1447900,
+       "sha256": "21f1a9a1d3c152647465763936bfa74a95bb20c7eef98f9270f911930669a5d6",
+       "license": "project-internal"
+      }
+     ]
+    },
+    {
+     "folder": "tw121_251_2650/0.1.0",
+     "manifest": "manifest.json",
+     "manifest_sha256": "d15c8a5b5eae5ec76afb1ee155806aef94ead9bd5eff6b69e1ec1b17bbfe021c",
+     "synthetic": true,
+     "engine_build": "unverified",
+     "files": [
+      {
+       "path": "axis_marker.glb",
+       "bytes": 4152,
+       "sha256": "dedb131da7f92280d9d8c8842567b3e6add70a2b07b033f9c898bc28997041ff",
+       "license": "project-internal"
+      },
+      {
+       "path": "instances.json",
+       "bytes": 234,
+       "sha256": "304f835f4ffe925bd03867d66fd82599559fd297b47c707d15732a4e9c49e5e6",
+       "license": "project-internal"
+      },
+      {
+       "path": "probes.json",
+       "bytes": 756,
+       "sha256": "000f34789136595cb6ff50ecc83588d7372d45169be4c4bba918525f7eca9d5e",
+       "license": "project-internal"
+      },
+      {
+       "path": "roads.json",
+       "bytes": 200331,
+       "sha256": "3173eabc3b772bf40d5e61f5c94494add59bd40244124f54e6e5319e124e2495",
+       "license": "project-internal"
+      },
+      {
+       "path": "route.json",
+       "bytes": 25258,
+       "sha256": "11603e18a03bc32d4b95ddade71e9962c58db59b0ff49118e13717450d618b2c",
+       "license": "project-internal"
+      },
+      {
+       "path": "route_reverse.json",
+       "bytes": 25266,
+       "sha256": "a912cc58a64e3c785d169e51d7b5690801e3c80cd2283a779cdfd80aff9e2468",
+       "license": "project-internal"
+      },
+      {
+       "path": "terrain.tif",
+       "bytes": 1454034,
+       "sha256": "55ed686ac7a9a088391eed70f0ea27ecdfff7354484ce61276807819c750d931",
+       "license": "project-internal"
+      },
+      {
+       "path": "terrain_ring.tif",
+       "bytes": 1459492,
+       "sha256": "15d64fc3a54b4396f64041296e0b653a1e27012bee31bc83c51d63ea8bb2d79c",
+       "license": "project-internal"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "樣本A-0.2.0",
+   "version": "0.2.0",
+   "pr": 8,
+   "commit": "641fd815149917ee4934d90bf2d3156010bb2570",
+   "file_count": 52,
+   "bytes": 28515778,
+   "status": "candidate",
+   "release": [
+    "sample-a-0.2.0.json",
+    "c2f7f1c309579c57dc7a21acff2459e19ff84e347fbbb763498d5b75b26e4034"
+   ],
+   "parts": [
+    {
+     "folder": "tw121_250_2650/0.2.0",
+     "manifest": "manifest.json",
+     "manifest_sha256": "e2f94d19feb0678f44c21cc2fae96f58658b1dfe580634e8a912da01a7b844f2",
+     "synthetic": true,
+     "engine_build": "unverified",
+     "files": [
+      {
+       "path": "areca_a_lod0.glb",
+       "bytes": 986080,
+       "sha256": "e1ce5f1983f575b63285bec13b5d1c0f837263e26b0135a4358b6ccadb8f513d",
+       "license": "project-internal"
+      },
+      {
+       "path": "areca_a_lod1.glb",
+       "bytes": 575080,
+       "sha256": "8e563c75a07444cb62a5cbed8379b8f95d9b08bd9c9d2101c37f8a9407901deb",
+       "license": "project-internal"
+      },
+      {
+       "path": "areca_a_lod2.glb",
+       "bytes": 820380,
+       "sha256": "fb379d011e8452c7887f496f82f80d77bc650082c386a0c9353dee6b766d4388",
+       "license": "project-internal"
+      },
+      {
+       "path": "areca_b_lod0.glb",
+       "bytes": 948400,
+       "sha256": "78e262c807d6ee255b433fca71287d4918d9a0bc91dc62c97664ae0e4f8deb9f",
+       "license": "project-internal"
+      },
+      {
+       "path": "areca_b_lod1.glb",
+       "bytes": 567672,
+       "sha256": "eb1adcb3c3403b4addc79b33d524ed0e98fb470e67998ab41db10501c36b595f",
+       "license": "project-internal"
+      },
+      {
+       "path": "areca_b_lod2.glb",
+       "bytes": 819800,
+       "sha256": "620438266b3477d456e5c4989ad4702bcc149193373c5e0057b829a1dd966f47",
+       "license": "project-internal"
+      },
+      {
+       "path": "areca_c_lod0.glb",
+       "bytes": 794840,
+       "sha256": "ed0188eb6d6164ce06427d9ea6482dd89aa930a53f0b90aa14fae011f8aec92f",
+       "license": "project-internal"
+      },
+      {
+       "path": "areca_c_lod1.glb",
+       "bytes": 538476,
+       "sha256": "24e469de4324349f44e95b011f597a26855323b0715ef9a3c24c9a82bc5d4ea9",
+       "license": "project-internal"
+      },
+      {
+       "path": "areca_c_lod2.glb",
+       "bytes": 819224,
+       "sha256": "c5d16d9517ce28317b24f7ef768819caa932304efa8d94a23bee552b146cf0b1",
+       "license": "project-internal"
+      },
+      {
+       "path": "assets.json",
+       "bytes": 1606,
+       "sha256": "d5fc1180c49c8a2640ce2a8ff7565717a94fdcbd7611110bfe79449e6501bdaa",
+       "license": "project-internal"
+      },
+      {
+       "path": "axis_marker.glb",
+       "bytes": 4152,
+       "sha256": "dedb131da7f92280d9d8c8842567b3e6add70a2b07b033f9c898bc28997041ff",
+       "license": "project-internal"
+      },
+      {
+       "path": "instances.json",
+       "bytes": 354703,
+       "sha256": "4e60aae21cf5baa9026b21436e5c92c5288769f29878cf6eee4665eaa0f6062d",
+       "license": "project-internal"
+      },
+      {
+       "path": "landcover.tif",
+       "bytes": 9074,
+       "sha256": "7986ef31dc8bbaa72afd7f58dbd4e4cdd114bdd9a3283530ffb5243fe5d63532",
+       "license": "project-internal"
+      },
+      {
+       "path": "probes.json",
+       "bytes": 760,
+       "sha256": "1e42e368df1de9bbe4e3419d10fa747f7be3fcf385152919a0d8dacb00b2ea2c",
+       "license": "project-internal"
+      },
+      {
+       "path": "road.glb",
+       "bytes": 484152,
+       "sha256": "1a5de72e5d5b09e4a6f0b64d384d78fe4ad0caaf5fce267f425dae3026011c1b",
+       "license": "project-internal"
+      },
+      {
+       "path": "roads.json",
+       "bytes": 199523,
+       "sha256": "891795dfaf608530f19f4ff3e58231b08bacd77cc270034ea9f0a591012c15d9",
+       "license": "project-internal"
+      },
+      {
+       "path": "route.json",
+       "bytes": 25258,
+       "sha256": "11603e18a03bc32d4b95ddade71e9962c58db59b0ff49118e13717450d618b2c",
+       "license": "project-internal"
+      },
+      {
+       "path": "route_reverse.json",
+       "bytes": 25266,
+       "sha256": "a912cc58a64e3c785d169e51d7b5690801e3c80cd2283a779cdfd80aff9e2468",
+       "license": "project-internal"
+      },
+      {
+       "path": "tea_bush_lod0.glb",
+       "bytes": 724156,
+       "sha256": "c70fc1736abe97653d026a65df43cd654891478c3d453f6379154c0fdd34cd4f",
+       "license": "project-internal"
+      },
+      {
+       "path": "tea_bush_lod1.glb",
+       "bytes": 646688,
+       "sha256": "e40ba77e266bb5ff18815e4d0549c3ab508afc46744551fd544b192fdbbd1f72",
+       "license": "project-internal"
+      },
+      {
+       "path": "tea_bush_lod2.glb",
+       "bytes": 210776,
+       "sha256": "c24a236c8302496a80ea194561edef93ed16fb6b4f0a56dc27c59fca8fc143da",
+       "license": "project-internal"
+      },
+      {
+       "path": "tea_row_lod0.glb",
+       "bytes": 869832,
+       "sha256": "7c80c0858c9d4729fe0a849771ff1bbbc9776c8d360e7f4363731a468dad287a",
+       "license": "project-internal"
+      },
+      {
+       "path": "tea_row_lod1.glb",
+       "bytes": 676436,
+       "sha256": "f1ad2d089fcbd48acc6c2af4b6d1f4cf97e35675f3c6fa0112cc9ab902f26bee",
+       "license": "project-internal"
+      },
+      {
+       "path": "tea_row_lod2.glb",
+       "bytes": 209968,
+       "sha256": "cce4fc781af55538d30e8b21290eb4d943d191f9dfaecb0c3cb82ce4f2ee35f3",
+       "license": "project-internal"
+      },
+      {
+       "path": "terrain.tif",
+       "bytes": 1442704,
+       "sha256": "c68c84da12603f30e9c8b37b2622ce479c6259ced977c5fa44c8bbdc82f3b8b2",
+       "license": "project-internal"
+      },
+      {
+       "path": "terrain_ring.tif",
+       "bytes": 1447900,
+       "sha256": "21f1a9a1d3c152647465763936bfa74a95bb20c7eef98f9270f911930669a5d6",
+       "license": "project-internal"
+      }
+     ]
+    },
+    {
+     "folder": "tw121_251_2650/0.2.0",
+     "manifest": "manifest.json",
+     "manifest_sha256": "78b8fd5a4d439aeda79ca4a5604369c66ef218c386041dc142af45b9b83a14a4",
+     "synthetic": true,
+     "engine_build": "unverified",
+     "files": [
+      {
+       "path": "areca_a_lod0.glb",
+       "bytes": 986080,
+       "sha256": "e1ce5f1983f575b63285bec13b5d1c0f837263e26b0135a4358b6ccadb8f513d",
+       "license": "project-internal"
+      },
+      {
+       "path": "areca_a_lod1.glb",
+       "bytes": 575080,
+       "sha256": "8e563c75a07444cb62a5cbed8379b8f95d9b08bd9c9d2101c37f8a9407901deb",
+       "license": "project-internal"
+      },
+      {
+       "path": "areca_a_lod2.glb",
+       "bytes": 820380,
+       "sha256": "fb379d011e8452c7887f496f82f80d77bc650082c386a0c9353dee6b766d4388",
+       "license": "project-internal"
+      },
+      {
+       "path": "areca_b_lod0.glb",
+       "bytes": 948400,
+       "sha256": "78e262c807d6ee255b433fca71287d4918d9a0bc91dc62c97664ae0e4f8deb9f",
+       "license": "project-internal"
+      },
+      {
+       "path": "areca_b_lod1.glb",
+       "bytes": 567672,
+       "sha256": "eb1adcb3c3403b4addc79b33d524ed0e98fb470e67998ab41db10501c36b595f",
+       "license": "project-internal"
+      },
+      {
+       "path": "areca_b_lod2.glb",
+       "bytes": 819800,
+       "sha256": "620438266b3477d456e5c4989ad4702bcc149193373c5e0057b829a1dd966f47",
+       "license": "project-internal"
+      },
+      {
+       "path": "areca_c_lod0.glb",
+       "bytes": 794840,
+       "sha256": "ed0188eb6d6164ce06427d9ea6482dd89aa930a53f0b90aa14fae011f8aec92f",
+       "license": "project-internal"
+      },
+      {
+       "path": "areca_c_lod1.glb",
+       "bytes": 538476,
+       "sha256": "24e469de4324349f44e95b011f597a26855323b0715ef9a3c24c9a82bc5d4ea9",
+       "license": "project-internal"
+      },
+      {
+       "path": "areca_c_lod2.glb",
+       "bytes": 819224,
+       "sha256": "c5d16d9517ce28317b24f7ef768819caa932304efa8d94a23bee552b146cf0b1",
+       "license": "project-internal"
+      },
+      {
+       "path": "assets.json",
+       "bytes": 1606,
+       "sha256": "d5fc1180c49c8a2640ce2a8ff7565717a94fdcbd7611110bfe79449e6501bdaa",
+       "license": "project-internal"
+      },
+      {
+       "path": "axis_marker.glb",
+       "bytes": 4152,
+       "sha256": "dedb131da7f92280d9d8c8842567b3e6add70a2b07b033f9c898bc28997041ff",
+       "license": "project-internal"
+      },
+      {
+       "path": "instances.json",
+       "bytes": 426497,
+       "sha256": "6daf2262274aa360f9ab32a351fe66a29a9a0b419e1d8f7a7d7c6847055b0082",
+       "license": "project-internal"
+      },
+      {
+       "path": "landcover.tif",
+       "bytes": 9140,
+       "sha256": "17b1eb07880dc68c98cce0e798f1bee8e9706d79355e8e8edf7a396c8e0f1516",
+       "license": "project-internal"
+      },
+      {
+       "path": "probes.json",
+       "bytes": 756,
+       "sha256": "000f34789136595cb6ff50ecc83588d7372d45169be4c4bba918525f7eca9d5e",
+       "license": "project-internal"
+      },
+      {
+       "path": "road.glb",
+       "bytes": 498532,
+       "sha256": "6c4734e6ad58ead1a31af84ca53a4bbf681eacaf0439c3095d45290dd523585b",
+       "license": "project-internal"
+      },
+      {
+       "path": "roads.json",
+       "bytes": 200331,
+       "sha256": "3173eabc3b772bf40d5e61f5c94494add59bd40244124f54e6e5319e124e2495",
+       "license": "project-internal"
+      },
+      {
+       "path": "route.json",
+       "bytes": 25258,
+       "sha256": "11603e18a03bc32d4b95ddade71e9962c58db59b0ff49118e13717450d618b2c",
+       "license": "project-internal"
+      },
+      {
+       "path": "route_reverse.json",
+       "bytes": 25266,
+       "sha256": "a912cc58a64e3c785d169e51d7b5690801e3c80cd2283a779cdfd80aff9e2468",
+       "license": "project-internal"
+      },
+      {
+       "path": "tea_bush_lod0.glb",
+       "bytes": 724156,
+       "sha256": "c70fc1736abe97653d026a65df43cd654891478c3d453f6379154c0fdd34cd4f",
+       "license": "project-internal"
+      },
+      {
+       "path": "tea_bush_lod1.glb",
+       "bytes": 646688,
+       "sha256": "e40ba77e266bb5ff18815e4d0549c3ab508afc46744551fd544b192fdbbd1f72",
+       "license": "project-internal"
+      },
+      {
+       "path": "tea_bush_lod2.glb",
+       "bytes": 210776,
+       "sha256": "c24a236c8302496a80ea194561edef93ed16fb6b4f0a56dc27c59fca8fc143da",
+       "license": "project-internal"
+      },
+      {
+       "path": "tea_row_lod0.glb",
+       "bytes": 869832,
+       "sha256": "7c80c0858c9d4729fe0a849771ff1bbbc9776c8d360e7f4363731a468dad287a",
+       "license": "project-internal"
+      },
+      {
+       "path": "tea_row_lod1.glb",
+       "bytes": 676436,
+       "sha256": "f1ad2d089fcbd48acc6c2af4b6d1f4cf97e35675f3c6fa0112cc9ab902f26bee",
+       "license": "project-internal"
+      },
+      {
+       "path": "tea_row_lod2.glb",
+       "bytes": 209968,
+       "sha256": "cce4fc781af55538d30e8b21290eb4d943d191f9dfaecb0c3cb82ce4f2ee35f3",
+       "license": "project-internal"
+      },
+      {
+       "path": "terrain.tif",
+       "bytes": 1454034,
+       "sha256": "55ed686ac7a9a088391eed70f0ea27ecdfff7354484ce61276807819c750d931",
+       "license": "project-internal"
+      },
+      {
+       "path": "terrain_ring.tif",
+       "bytes": 1459492,
+       "sha256": "15d64fc3a54b4396f64041296e0b653a1e27012bee31bc83c51d63ea8bb2d79c",
+       "license": "project-internal"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "樣本A-0.3.0",
+   "version": "0.3.0",
+   "pr": 10,
+   "commit": "b2ca9097a15f9e041813757db95a656433942988",
+   "file_count": 90,
+   "bytes": 49385452,
+   "status": "candidate",
+   "release": [
+    "sample-a-0.3.0.json",
+    "e5c73651d29d43f16cdf4aa4250c8b00384278bb4be234f85a6c3ff355c183da"
+   ],
+   "parts": [
+    {
+     "folder": "tw121_250_2650/0.3.0",
+     "manifest": "manifest.json",
+     "manifest_sha256": "b30d5480837059df67ecec2704bb97d58dcccc1ccc6ccd5e5e6f2c052a1dd1db",
+     "synthetic": true,
+     "engine_build": "unverified",
+     "files": [
+      {
+       "path": "areca_a_lod0.glb",
+       "bytes": 986080,
+       "sha256": "e1ce5f1983f575b63285bec13b5d1c0f837263e26b0135a4358b6ccadb8f513d",
+       "license": "project-internal"
+      },
+      {
+       "path": "areca_a_lod1.glb",
+       "bytes": 575080,
+       "sha256": "8e563c75a07444cb62a5cbed8379b8f95d9b08bd9c9d2101c37f8a9407901deb",
+       "license": "project-internal"
+      },
+      {
+       "path": "areca_a_lod2.glb",
+       "bytes": 820380,
+       "sha256": "fb379d011e8452c7887f496f82f80d77bc650082c386a0c9353dee6b766d4388",
+       "license": "project-internal"
+      },
+      {
+       "path": "areca_b_lod0.glb",
+       "bytes": 948400,
+       "sha256": "78e262c807d6ee255b433fca71287d4918d9a0bc91dc62c97664ae0e4f8deb9f",
+       "license": "project-internal"
+      },
+      {
+       "path": "areca_b_lod1.glb",
+       "bytes": 567672,
+       "sha256": "eb1adcb3c3403b4addc79b33d524ed0e98fb470e67998ab41db10501c36b595f",
+       "license": "project-internal"
+      },
+      {
+       "path": "areca_b_lod2.glb",
+       "bytes": 819800,
+       "sha256": "620438266b3477d456e5c4989ad4702bcc149193373c5e0057b829a1dd966f47",
+       "license": "project-internal"
+      },
+      {
+       "path": "areca_c_lod0.glb",
+       "bytes": 794840,
+       "sha256": "ed0188eb6d6164ce06427d9ea6482dd89aa930a53f0b90aa14fae011f8aec92f",
+       "license": "project-internal"
+      },
+      {
+       "path": "areca_c_lod1.glb",
+       "bytes": 538476,
+       "sha256": "24e469de4324349f44e95b011f597a26855323b0715ef9a3c24c9a82bc5d4ea9",
+       "license": "project-internal"
+      },
+      {
+       "path": "areca_c_lod2.glb",
+       "bytes": 819224,
+       "sha256": "c5d16d9517ce28317b24f7ef768819caa932304efa8d94a23bee552b146cf0b1",
+       "license": "project-internal"
+      },
+      {
+       "path": "assets.json",
+       "bytes": 3010,
+       "sha256": "e1baa090a71770d541c6950e2f6e91b8525c098f4a621753d9ad42f16a756cf4",
+       "license": "project-internal"
+      },
+      {
+       "path": "axis_marker.glb",
+       "bytes": 4152,
+       "sha256": "dedb131da7f92280d9d8c8842567b3e6add70a2b07b033f9c898bc28997041ff",
+       "license": "project-internal"
+      },
+      {
+       "path": "grass_low_lod0.glb",
+       "bytes": 103064,
+       "sha256": "99d5ca5e870aa2e81e5b6e06b4b207d442dcfcd15b0e2556eda64006763671e2",
+       "license": "project-internal"
+      },
+      {
+       "path": "grass_low_lod1.glb",
+       "bytes": 28976,
+       "sha256": "9ca0f68b1f0dafabc14d8a061a501111e022b26318431eb4c2f838aedc816b73",
+       "license": "project-internal"
+      },
+      {
+       "path": "grass_low_lod2.glb",
+       "bytes": 12132,
+       "sha256": "dcd268d059dc7d8569e08be8a5a101101be56e0c015d2574371658a791e47da4",
+       "license": "project-internal"
+      },
+      {
+       "path": "grass_tall_lod0.glb",
+       "bytes": 64048,
+       "sha256": "3433a1ebeab536b05a41488b4c008fbea1c79516d2b7e1eee734d0a42f61ada6",
+       "license": "project-internal"
+      },
+      {
+       "path": "grass_tall_lod1.glb",
+       "bytes": 21448,
+       "sha256": "b811400d4bbd51e034c7028fe519ae3a305c3a365ea247e5c42fefbdd995b91c",
+       "license": "project-internal"
+      },
+      {
+       "path": "grass_tall_lod2.glb",
+       "bytes": 10588,
+       "sha256": "de07fdf1e395f28419d9af476f6395e4041cd4fb8f868ac621ce124474f67d00",
+       "license": "project-internal"
+      },
+      {
+       "path": "guardrail.glb",
+       "bytes": 195608,
+       "sha256": "e10ca21c2db7917b0f5af02721492a787707ac7192233328d3100d2db0227cdd",
+       "license": "project-internal"
+      },
+      {
+       "path": "instances.json",
+       "bytes": 1552012,
+       "sha256": "61d2cc9f99ade1ead5c7cbcc040b9fe135bade22d758645a61f6a9637e2ca35f",
+       "license": "project-internal"
+      },
+      {
+       "path": "landcover.tif",
+       "bytes": 11690,
+       "sha256": "a59b1ca3a93433bfa0a7ca49d2ebed6b069348c254ba7eb42529050efba67174",
+       "license": "project-internal"
+      },
+      {
+       "path": "probes.json",
+       "bytes": 760,
+       "sha256": "1e42e368df1de9bbe4e3419d10fa747f7be3fcf385152919a0d8dacb00b2ea2c",
+       "license": "project-internal"
+      },
+      {
+       "path": "road.glb",
+       "bytes": 484152,
+       "sha256": "1a5de72e5d5b09e4a6f0b64d384d78fe4ad0caaf5fce267f425dae3026011c1b",
+       "license": "project-internal"
+      },
+      {
+       "path": "roads.json",
+       "bytes": 199523,
+       "sha256": "891795dfaf608530f19f4ff3e58231b08bacd77cc270034ea9f0a591012c15d9",
+       "license": "project-internal"
+      },
+      {
+       "path": "route.json",
+       "bytes": 25258,
+       "sha256": "11603e18a03bc32d4b95ddade71e9962c58db59b0ff49118e13717450d618b2c",
+       "license": "project-internal"
+      },
+      {
+       "path": "route_reverse.json",
+       "bytes": 25266,
+       "sha256": "a912cc58a64e3c785d169e51d7b5690801e3c80cd2283a779cdfd80aff9e2468",
+       "license": "project-internal"
+      },
+      {
+       "path": "shrub_a_lod0.glb",
+       "bytes": 802012,
+       "sha256": "1ae1b6fbf664799906f9d2275ee1e31b754152f791a26206df928bc59aa76f02",
+       "license": "project-internal"
+      },
+      {
+       "path": "shrub_a_lod1.glb",
+       "bytes": 744948,
+       "sha256": "80bb49c32f8435c4891c3184fd261581ce6caf078ae49436ee750a4a31d81c11",
+       "license": "project-internal"
+      },
+      {
+       "path": "shrub_a_lod2.glb",
+       "bytes": 727192,
+       "sha256": "be5d6728c7951a38b627df7b8b0889be2d8bb186d69dd5b484e18c6486359ea8",
+       "license": "project-internal"
+      },
+      {
+       "path": "shrub_b_lod0.glb",
+       "bytes": 833192,
+       "sha256": "ad710c473b8834a425f2a46517e2960cab6ef144b927ee9d43667e1a0cdf43b8",
+       "license": "project-internal"
+      },
+      {
+       "path": "shrub_b_lod1.glb",
+       "bytes": 753776,
+       "sha256": "c0ed094852416c1be2b44f3d6d8c7e3b26ae9cfae4f465156b5c3ebc5c16d36c",
+       "license": "project-internal"
+      },
+      {
+       "path": "shrub_b_lod2.glb",
+       "bytes": 730396,
+       "sha256": "c05ae223ebfcad3ac4fd5715b08c5915688fba567fe6dc360476e67648e8affd",
+       "license": "project-internal"
+      },
+      {
+       "path": "tea_bush_lod0.glb",
+       "bytes": 724156,
+       "sha256": "c70fc1736abe97653d026a65df43cd654891478c3d453f6379154c0fdd34cd4f",
+       "license": "project-internal"
+      },
+      {
+       "path": "tea_bush_lod1.glb",
+       "bytes": 646688,
+       "sha256": "e40ba77e266bb5ff18815e4d0549c3ab508afc46744551fd544b192fdbbd1f72",
+       "license": "project-internal"
+      },
+      {
+       "path": "tea_bush_lod2.glb",
+       "bytes": 210776,
+       "sha256": "c24a236c8302496a80ea194561edef93ed16fb6b4f0a56dc27c59fca8fc143da",
+       "license": "project-internal"
+      },
+      {
+       "path": "tea_row_lod0.glb",
+       "bytes": 869832,
+       "sha256": "7c80c0858c9d4729fe0a849771ff1bbbc9776c8d360e7f4363731a468dad287a",
+       "license": "project-internal"
+      },
+      {
+       "path": "tea_row_lod1.glb",
+       "bytes": 676436,
+       "sha256": "f1ad2d089fcbd48acc6c2af4b6d1f4cf97e35675f3c6fa0112cc9ab902f26bee",
+       "license": "project-internal"
+      },
+      {
+       "path": "tea_row_lod2.glb",
+       "bytes": 209968,
+       "sha256": "cce4fc781af55538d30e8b21290eb4d943d191f9dfaecb0c3cb82ce4f2ee35f3",
+       "license": "project-internal"
+      },
+      {
+       "path": "terrain.tif",
+       "bytes": 1442704,
+       "sha256": "c68c84da12603f30e9c8b37b2622ce479c6259ced977c5fa44c8bbdc82f3b8b2",
+       "license": "project-internal"
+      },
+      {
+       "path": "terrain_ring.tif",
+       "bytes": 1447900,
+       "sha256": "21f1a9a1d3c152647465763936bfa74a95bb20c7eef98f9270f911930669a5d6",
+       "license": "project-internal"
+      },
+      {
+       "path": "tree_a_lod0.glb",
+       "bytes": 784304,
+       "sha256": "aa7387656dd35f491224984ae04e327290035c7ae436e17bd61bc453bd4a5ab7",
+       "license": "project-internal"
+      },
+      {
+       "path": "tree_a_lod1.glb",
+       "bytes": 669592,
+       "sha256": "1c63016990cfbb14928f5eacae3d3e5df467240199ee6dd879627cfb18a472c8",
+       "license": "project-internal"
+      },
+      {
+       "path": "tree_a_lod2.glb",
+       "bytes": 631108,
+       "sha256": "94fafa2499e26a27227a1e044c415b80a9a9e2ade3f22df3e99e206ae425de33",
+       "license": "project-internal"
+      },
+      {
+       "path": "tree_b_lod0.glb",
+       "bytes": 858584,
+       "sha256": "3da71ecafdadf2a5b26a4b90f28a358126a90dbf3f1fb022c86726a77d9a11ae",
+       "license": "project-internal"
+      },
+      {
+       "path": "tree_b_lod1.glb",
+       "bytes": 688780,
+       "sha256": "a9a239d55be1d7f3ddbc73eca1876b722b9c62fcb8be02e5be843ae96563b493",
+       "license": "project-internal"
+      },
+      {
+       "path": "tree_b_lod2.glb",
+       "bytes": 635012,
+       "sha256": "3ea2d628d1ecbb3876f064f511d741726c843c5470916d9a04f93dba75d0549d",
+       "license": "project-internal"
+      }
+     ]
+    },
+    {
+     "folder": "tw121_251_2650/0.3.0",
+     "manifest": "manifest.json",
+     "manifest_sha256": "9e0124f749aabb6f616923debccdc84c23f0b7bff47240dba6a2b73559a903c0",
+     "synthetic": true,
+     "engine_build": "unverified",
+     "files": [
+      {
+       "path": "areca_a_lod0.glb",
+       "bytes": 986080,
+       "sha256": "e1ce5f1983f575b63285bec13b5d1c0f837263e26b0135a4358b6ccadb8f513d",
+       "license": "project-internal"
+      },
+      {
+       "path": "areca_a_lod1.glb",
+       "bytes": 575080,
+       "sha256": "8e563c75a07444cb62a5cbed8379b8f95d9b08bd9c9d2101c37f8a9407901deb",
+       "license": "project-internal"
+      },
+      {
+       "path": "areca_a_lod2.glb",
+       "bytes": 820380,
+       "sha256": "fb379d011e8452c7887f496f82f80d77bc650082c386a0c9353dee6b766d4388",
+       "license": "project-internal"
+      },
+      {
+       "path": "areca_b_lod0.glb",
+       "bytes": 948400,
+       "sha256": "78e262c807d6ee255b433fca71287d4918d9a0bc91dc62c97664ae0e4f8deb9f",
+       "license": "project-internal"
+      },
+      {
+       "path": "areca_b_lod1.glb",
+       "bytes": 567672,
+       "sha256": "eb1adcb3c3403b4addc79b33d524ed0e98fb470e67998ab41db10501c36b595f",
+       "license": "project-internal"
+      },
+      {
+       "path": "areca_b_lod2.glb",
+       "bytes": 819800,
+       "sha256": "620438266b3477d456e5c4989ad4702bcc149193373c5e0057b829a1dd966f47",
+       "license": "project-internal"
+      },
+      {
+       "path": "areca_c_lod0.glb",
+       "bytes": 794840,
+       "sha256": "ed0188eb6d6164ce06427d9ea6482dd89aa930a53f0b90aa14fae011f8aec92f",
+       "license": "project-internal"
+      },
+      {
+       "path": "areca_c_lod1.glb",
+       "bytes": 538476,
+       "sha256": "24e469de4324349f44e95b011f597a26855323b0715ef9a3c24c9a82bc5d4ea9",
+       "license": "project-internal"
+      },
+      {
+       "path": "areca_c_lod2.glb",
+       "bytes": 819224,
+       "sha256": "c5d16d9517ce28317b24f7ef768819caa932304efa8d94a23bee552b146cf0b1",
+       "license": "project-internal"
+      },
+      {
+       "path": "assets.json",
+       "bytes": 3010,
+       "sha256": "e1baa090a71770d541c6950e2f6e91b8525c098f4a621753d9ad42f16a756cf4",
+       "license": "project-internal"
+      },
+      {
+       "path": "axis_marker.glb",
+       "bytes": 4152,
+       "sha256": "dedb131da7f92280d9d8c8842567b3e6add70a2b07b033f9c898bc28997041ff",
+       "license": "project-internal"
+      },
+      {
+       "path": "grass_low_lod0.glb",
+       "bytes": 103064,
+       "sha256": "99d5ca5e870aa2e81e5b6e06b4b207d442dcfcd15b0e2556eda64006763671e2",
+       "license": "project-internal"
+      },
+      {
+       "path": "grass_low_lod1.glb",
+       "bytes": 28976,
+       "sha256": "9ca0f68b1f0dafabc14d8a061a501111e022b26318431eb4c2f838aedc816b73",
+       "license": "project-internal"
+      },
+      {
+       "path": "grass_low_lod2.glb",
+       "bytes": 12132,
+       "sha256": "dcd268d059dc7d8569e08be8a5a101101be56e0c015d2574371658a791e47da4",
+       "license": "project-internal"
+      },
+      {
+       "path": "grass_tall_lod0.glb",
+       "bytes": 64048,
+       "sha256": "3433a1ebeab536b05a41488b4c008fbea1c79516d2b7e1eee734d0a42f61ada6",
+       "license": "project-internal"
+      },
+      {
+       "path": "grass_tall_lod1.glb",
+       "bytes": 21448,
+       "sha256": "b811400d4bbd51e034c7028fe519ae3a305c3a365ea247e5c42fefbdd995b91c",
+       "license": "project-internal"
+      },
+      {
+       "path": "grass_tall_lod2.glb",
+       "bytes": 10588,
+       "sha256": "de07fdf1e395f28419d9af476f6395e4041cd4fb8f868ac621ce124474f67d00",
+       "license": "project-internal"
+      },
+      {
+       "path": "guardrail.glb",
+       "bytes": 172264,
+       "sha256": "5d84ca361d829756d710306c04833a0c14c90b4c4adb2285ad55e8e9ff30ca51",
+       "license": "project-internal"
+      },
+      {
+       "path": "instances.json",
+       "bytes": 1524688,
+       "sha256": "9a47dcc53ec2e0c0f5f19a5ff9734d97ad9967c20a538b544f77329588588326",
+       "license": "project-internal"
+      },
+      {
+       "path": "landcover.tif",
+       "bytes": 11714,
+       "sha256": "697645cfbbdc28cc95445702b3fde09df4d70b82cba993599386643b176a7e1d",
+       "license": "project-internal"
+      },
+      {
+       "path": "probes.json",
+       "bytes": 756,
+       "sha256": "000f34789136595cb6ff50ecc83588d7372d45169be4c4bba918525f7eca9d5e",
+       "license": "project-internal"
+      },
+      {
+       "path": "road.glb",
+       "bytes": 498532,
+       "sha256": "6c4734e6ad58ead1a31af84ca53a4bbf681eacaf0439c3095d45290dd523585b",
+       "license": "project-internal"
+      },
+      {
+       "path": "roads.json",
+       "bytes": 200331,
+       "sha256": "3173eabc3b772bf40d5e61f5c94494add59bd40244124f54e6e5319e124e2495",
+       "license": "project-internal"
+      },
+      {
+       "path": "route.json",
+       "bytes": 25258,
+       "sha256": "11603e18a03bc32d4b95ddade71e9962c58db59b0ff49118e13717450d618b2c",
+       "license": "project-internal"
+      },
+      {
+       "path": "route_reverse.json",
+       "bytes": 25266,
+       "sha256": "a912cc58a64e3c785d169e51d7b5690801e3c80cd2283a779cdfd80aff9e2468",
+       "license": "project-internal"
+      },
+      {
+       "path": "shrub_a_lod0.glb",
+       "bytes": 802012,
+       "sha256": "1ae1b6fbf664799906f9d2275ee1e31b754152f791a26206df928bc59aa76f02",
+       "license": "project-internal"
+      },
+      {
+       "path": "shrub_a_lod1.glb",
+       "bytes": 744948,
+       "sha256": "80bb49c32f8435c4891c3184fd261581ce6caf078ae49436ee750a4a31d81c11",
+       "license": "project-internal"
+      },
+      {
+       "path": "shrub_a_lod2.glb",
+       "bytes": 727192,
+       "sha256": "be5d6728c7951a38b627df7b8b0889be2d8bb186d69dd5b484e18c6486359ea8",
+       "license": "project-internal"
+      },
+      {
+       "path": "shrub_b_lod0.glb",
+       "bytes": 833192,
+       "sha256": "ad710c473b8834a425f2a46517e2960cab6ef144b927ee9d43667e1a0cdf43b8",
+       "license": "project-internal"
+      },
+      {
+       "path": "shrub_b_lod1.glb",
+       "bytes": 753776,
+       "sha256": "c0ed094852416c1be2b44f3d6d8c7e3b26ae9cfae4f465156b5c3ebc5c16d36c",
+       "license": "project-internal"
+      },
+      {
+       "path": "shrub_b_lod2.glb",
+       "bytes": 730396,
+       "sha256": "c05ae223ebfcad3ac4fd5715b08c5915688fba567fe6dc360476e67648e8affd",
+       "license": "project-internal"
+      },
+      {
+       "path": "tea_bush_lod0.glb",
+       "bytes": 724156,
+       "sha256": "c70fc1736abe97653d026a65df43cd654891478c3d453f6379154c0fdd34cd4f",
+       "license": "project-internal"
+      },
+      {
+       "path": "tea_bush_lod1.glb",
+       "bytes": 646688,
+       "sha256": "e40ba77e266bb5ff18815e4d0549c3ab508afc46744551fd544b192fdbbd1f72",
+       "license": "project-internal"
+      },
+      {
+       "path": "tea_bush_lod2.glb",
+       "bytes": 210776,
+       "sha256": "c24a236c8302496a80ea194561edef93ed16fb6b4f0a56dc27c59fca8fc143da",
+       "license": "project-internal"
+      },
+      {
+       "path": "tea_row_lod0.glb",
+       "bytes": 869832,
+       "sha256": "7c80c0858c9d4729fe0a849771ff1bbbc9776c8d360e7f4363731a468dad287a",
+       "license": "project-internal"
+      },
+      {
+       "path": "tea_row_lod1.glb",
+       "bytes": 676436,
+       "sha256": "f1ad2d089fcbd48acc6c2af4b6d1f4cf97e35675f3c6fa0112cc9ab902f26bee",
+       "license": "project-internal"
+      },
+      {
+       "path": "tea_row_lod2.glb",
+       "bytes": 209968,
+       "sha256": "cce4fc781af55538d30e8b21290eb4d943d191f9dfaecb0c3cb82ce4f2ee35f3",
+       "license": "project-internal"
+      },
+      {
+       "path": "terrain.tif",
+       "bytes": 1454034,
+       "sha256": "55ed686ac7a9a088391eed70f0ea27ecdfff7354484ce61276807819c750d931",
+       "license": "project-internal"
+      },
+      {
+       "path": "terrain_ring.tif",
+       "bytes": 1459492,
+       "sha256": "15d64fc3a54b4396f64041296e0b653a1e27012bee31bc83c51d63ea8bb2d79c",
+       "license": "project-internal"
+      },
+      {
+       "path": "tree_a_lod0.glb",
+       "bytes": 784304,
+       "sha256": "aa7387656dd35f491224984ae04e327290035c7ae436e17bd61bc453bd4a5ab7",
+       "license": "project-internal"
+      },
+      {
+       "path": "tree_a_lod1.glb",
+       "bytes": 669592,
+       "sha256": "1c63016990cfbb14928f5eacae3d3e5df467240199ee6dd879627cfb18a472c8",
+       "license": "project-internal"
+      },
+      {
+       "path": "tree_a_lod2.glb",
+       "bytes": 631108,
+       "sha256": "94fafa2499e26a27227a1e044c415b80a9a9e2ade3f22df3e99e206ae425de33",
+       "license": "project-internal"
+      },
+      {
+       "path": "tree_b_lod0.glb",
+       "bytes": 858584,
+       "sha256": "3da71ecafdadf2a5b26a4b90f28a358126a90dbf3f1fb022c86726a77d9a11ae",
+       "license": "project-internal"
+      },
+      {
+       "path": "tree_b_lod1.glb",
+       "bytes": 688780,
+       "sha256": "a9a239d55be1d7f3ddbc73eca1876b722b9c62fcb8be02e5be843ae96563b493",
+       "license": "project-internal"
+      },
+      {
+       "path": "tree_b_lod2.glb",
+       "bytes": 635012,
+       "sha256": "3ea2d628d1ecbb3876f064f511d741726c843c5470916d9a04f93dba75d0549d",
+       "license": "project-internal"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "檳榔與茶樹",
+   "version": "0.1.0",
+   "pr": 6,
+   "commit": "395312f465188f13c1ba4b488294fba52f300f7e",
+   "file_count": 15,
+   "bytes": 10207808,
+   "status": "candidate",
+   "parts": [
+    {
+     "folder": "world/plants/0.1.0",
+     "manifest": "plants.json",
+     "manifest_sha256": "eb35a1a82e27042ed4b8daf2c10472ddfa4fee47153ec601adde9548e524f6d8",
+     "source": "專案自製，程式產生，未使用外部模型或照片",
+     "blender": "5.3.1",
+     "files": [
+      {
+       "path": "areca_a_lod0.glb",
+       "bytes": 986080,
+       "sha256": "e1ce5f1983f575b63285bec13b5d1c0f837263e26b0135a4358b6ccadb8f513d",
+       "license": "project-internal"
+      },
+      {
+       "path": "areca_a_lod1.glb",
+       "bytes": 575080,
+       "sha256": "8e563c75a07444cb62a5cbed8379b8f95d9b08bd9c9d2101c37f8a9407901deb",
+       "license": "project-internal"
+      },
+      {
+       "path": "areca_a_lod2.glb",
+       "bytes": 820380,
+       "sha256": "fb379d011e8452c7887f496f82f80d77bc650082c386a0c9353dee6b766d4388",
+       "license": "project-internal"
+      },
+      {
+       "path": "areca_b_lod0.glb",
+       "bytes": 948400,
+       "sha256": "78e262c807d6ee255b433fca71287d4918d9a0bc91dc62c97664ae0e4f8deb9f",
+       "license": "project-internal"
+      },
+      {
+       "path": "areca_b_lod1.glb",
+       "bytes": 567672,
+       "sha256": "eb1adcb3c3403b4addc79b33d524ed0e98fb470e67998ab41db10501c36b595f",
+       "license": "project-internal"
+      },
+      {
+       "path": "areca_b_lod2.glb",
+       "bytes": 819800,
+       "sha256": "620438266b3477d456e5c4989ad4702bcc149193373c5e0057b829a1dd966f47",
+       "license": "project-internal"
+      },
+      {
+       "path": "areca_c_lod0.glb",
+       "bytes": 794840,
+       "sha256": "ed0188eb6d6164ce06427d9ea6482dd89aa930a53f0b90aa14fae011f8aec92f",
+       "license": "project-internal"
+      },
+      {
+       "path": "areca_c_lod1.glb",
+       "bytes": 538476,
+       "sha256": "24e469de4324349f44e95b011f597a26855323b0715ef9a3c24c9a82bc5d4ea9",
+       "license": "project-internal"
+      },
+      {
+       "path": "areca_c_lod2.glb",
+       "bytes": 819224,
+       "sha256": "c5d16d9517ce28317b24f7ef768819caa932304efa8d94a23bee552b146cf0b1",
+       "license": "project-internal"
+      },
+      {
+       "path": "tea_bush_lod0.glb",
+       "bytes": 724156,
+       "sha256": "c70fc1736abe97653d026a65df43cd654891478c3d453f6379154c0fdd34cd4f",
+       "license": "project-internal"
+      },
+      {
+       "path": "tea_bush_lod1.glb",
+       "bytes": 646688,
+       "sha256": "e40ba77e266bb5ff18815e4d0549c3ab508afc46744551fd544b192fdbbd1f72",
+       "license": "project-internal"
+      },
+      {
+       "path": "tea_bush_lod2.glb",
+       "bytes": 210776,
+       "sha256": "c24a236c8302496a80ea194561edef93ed16fb6b4f0a56dc27c59fca8fc143da",
+       "license": "project-internal"
+      },
+      {
+       "path": "tea_row_lod0.glb",
+       "bytes": 869832,
+       "sha256": "7c80c0858c9d4729fe0a849771ff1bbbc9776c8d360e7f4363731a468dad287a",
+       "license": "project-internal"
+      },
+      {
+       "path": "tea_row_lod1.glb",
+       "bytes": 676436,
+       "sha256": "f1ad2d089fcbd48acc6c2af4b6d1f4cf97e35675f3c6fa0112cc9ab902f26bee",
+       "license": "project-internal"
+      },
+      {
+       "path": "tea_row_lod2.glb",
+       "bytes": 209968,
+       "sha256": "cce4fc781af55538d30e8b21290eb4d943d191f9dfaecb0c3cb82ce4f2ee35f3",
+       "license": "project-internal"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "草木",
+   "version": "0.1.0",
+   "pr": 10,
+   "commit": "b2ca9097a15f9e041813757db95a656433942988",
+   "file_count": 18,
+   "bytes": 9099152,
+   "status": "candidate",
+   "parts": [
+    {
+     "folder": "world/landscape/0.1.0",
+     "manifest": "plants.json",
+     "manifest_sha256": "9efcbb1921d736621678dd5296ffc523264c5b48c9ce9a34803fb435a1c5399d",
+     "source": "專案自製，程式產生，未使用外部模型或照片",
+     "blender": "5.3.1",
+     "files": [
+      {
+       "path": "grass_low_lod0.glb",
+       "bytes": 103064,
+       "sha256": "99d5ca5e870aa2e81e5b6e06b4b207d442dcfcd15b0e2556eda64006763671e2",
+       "license": "project-internal"
+      },
+      {
+       "path": "grass_low_lod1.glb",
+       "bytes": 28976,
+       "sha256": "9ca0f68b1f0dafabc14d8a061a501111e022b26318431eb4c2f838aedc816b73",
+       "license": "project-internal"
+      },
+      {
+       "path": "grass_low_lod2.glb",
+       "bytes": 12132,
+       "sha256": "dcd268d059dc7d8569e08be8a5a101101be56e0c015d2574371658a791e47da4",
+       "license": "project-internal"
+      },
+      {
+       "path": "grass_tall_lod0.glb",
+       "bytes": 64048,
+       "sha256": "3433a1ebeab536b05a41488b4c008fbea1c79516d2b7e1eee734d0a42f61ada6",
+       "license": "project-internal"
+      },
+      {
+       "path": "grass_tall_lod1.glb",
+       "bytes": 21448,
+       "sha256": "b811400d4bbd51e034c7028fe519ae3a305c3a365ea247e5c42fefbdd995b91c",
+       "license": "project-internal"
+      },
+      {
+       "path": "grass_tall_lod2.glb",
+       "bytes": 10588,
+       "sha256": "de07fdf1e395f28419d9af476f6395e4041cd4fb8f868ac621ce124474f67d00",
+       "license": "project-internal"
+      },
+      {
+       "path": "shrub_a_lod0.glb",
+       "bytes": 802012,
+       "sha256": "1ae1b6fbf664799906f9d2275ee1e31b754152f791a26206df928bc59aa76f02",
+       "license": "project-internal"
+      },
+      {
+       "path": "shrub_a_lod1.glb",
+       "bytes": 744948,
+       "sha256": "80bb49c32f8435c4891c3184fd261581ce6caf078ae49436ee750a4a31d81c11",
+       "license": "project-internal"
+      },
+      {
+       "path": "shrub_a_lod2.glb",
+       "bytes": 727192,
+       "sha256": "be5d6728c7951a38b627df7b8b0889be2d8bb186d69dd5b484e18c6486359ea8",
+       "license": "project-internal"
+      },
+      {
+       "path": "shrub_b_lod0.glb",
+       "bytes": 833192,
+       "sha256": "ad710c473b8834a425f2a46517e2960cab6ef144b927ee9d43667e1a0cdf43b8",
+       "license": "project-internal"
+      },
+      {
+       "path": "shrub_b_lod1.glb",
+       "bytes": 753776,
+       "sha256": "c0ed094852416c1be2b44f3d6d8c7e3b26ae9cfae4f465156b5c3ebc5c16d36c",
+       "license": "project-internal"
+      },
+      {
+       "path": "shrub_b_lod2.glb",
+       "bytes": 730396,
+       "sha256": "c05ae223ebfcad3ac4fd5715b08c5915688fba567fe6dc360476e67648e8affd",
+       "license": "project-internal"
+      },
+      {
+       "path": "tree_a_lod0.glb",
+       "bytes": 784304,
+       "sha256": "aa7387656dd35f491224984ae04e327290035c7ae436e17bd61bc453bd4a5ab7",
+       "license": "project-internal"
+      },
+      {
+       "path": "tree_a_lod1.glb",
+       "bytes": 669592,
+       "sha256": "1c63016990cfbb14928f5eacae3d3e5df467240199ee6dd879627cfb18a472c8",
+       "license": "project-internal"
+      },
+      {
+       "path": "tree_a_lod2.glb",
+       "bytes": 631108,
+       "sha256": "94fafa2499e26a27227a1e044c415b80a9a9e2ade3f22df3e99e206ae425de33",
+       "license": "project-internal"
+      },
+      {
+       "path": "tree_b_lod0.glb",
+       "bytes": 858584,
+       "sha256": "3da71ecafdadf2a5b26a4b90f28a358126a90dbf3f1fb022c86726a77d9a11ae",
+       "license": "project-internal"
+      },
+      {
+       "path": "tree_b_lod1.glb",
+       "bytes": 688780,
+       "sha256": "a9a239d55be1d7f3ddbc73eca1876b722b9c62fcb8be02e5be843ae96563b493",
+       "license": "project-internal"
+      },
+      {
+       "path": "tree_b_lod2.glb",
+       "bytes": 635012,
+       "sha256": "3ea2d628d1ecbb3876f064f511d741726c843c5470916d9a04f93dba75d0549d",
+       "license": "project-internal"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "紅綠燈",
+   "version": "0.1.0",
+   "pr": 7,
+   "commit": "068585209e95f7bc0f04cc12a95f66b324637486",
+   "file_count": 12,
+   "bytes": 1350352,
+   "status": "candidate",
+   "parts": [
+    {
+     "folder": "world/signals/0.1.0",
+     "manifest": "signals.json",
+     "manifest_sha256": "0cdfb7b412041acb1585512388e7652971c007fd8a04e9dcb8d92ff600c5b179",
+     "source": "專案自製，程式產生，未使用外部模型或照片",
+     "blender": "5.3.1",
+     "files": [
+      {
+       "path": "signal_a_lod0.glb",
+       "bytes": 160856,
+       "sha256": "2de34c01275f4e6505392e25ae578e12dc335d24fd2382bd31701990e5be69bb",
+       "license": "project-internal"
+      },
+      {
+       "path": "signal_a_lod1.glb",
+       "bytes": 104564,
+       "sha256": "01f24c793ce2477172bf3dd312025385c34b9f2680ed79a7c552a36a76b84842",
+       "license": "project-internal"
+      },
+      {
+       "path": "signal_a_lod2.glb",
+       "bytes": 83800,
+       "sha256": "43e08c637d36c70efc695008fe1e1a09290cc59b14f4fc49f4418b3d33de7a70",
+       "license": "project-internal"
+      },
+      {
+       "path": "signal_b_lod0.glb",
+       "bytes": 137124,
+       "sha256": "5527fa4b07efa48b44f3961512e0ec9683ef29c78def09a817d72dc683444c5e",
+       "license": "project-internal"
+      },
+      {
+       "path": "signal_b_lod1.glb",
+       "bytes": 95320,
+       "sha256": "a48e78349aff1f0ba5c342e92389b9b12884d199b96c018799c0c65106e01143",
+       "license": "project-internal"
+      },
+      {
+       "path": "signal_b_lod2.glb",
+       "bytes": 79876,
+       "sha256": "ac3f753a69aa2631dbb257c93f4f13113edcfca5eb681afd3c5ea62807b22825",
+       "license": "project-internal"
+      },
+      {
+       "path": "signal_c_lod0.glb",
+       "bytes": 203372,
+       "sha256": "15286f0b8044a133707f088594872159e0bae7eccb7d970fd9798fcfec9089fe",
+       "license": "project-internal"
+      },
+      {
+       "path": "signal_c_lod1.glb",
+       "bytes": 121956,
+       "sha256": "cd490a4ac77a7c12d9ebaccc1b3f468525eadd24d7a0bebaca00ca94de4d4ed0",
+       "license": "project-internal"
+      },
+      {
+       "path": "signal_c_lod2.glb",
+       "bytes": 91372,
+       "sha256": "27948b4194230922556b5590522a508fdc06b2bf9877c0bc97e55c30957c8400",
+       "license": "project-internal"
+      },
+      {
+       "path": "signal_d_lod0.glb",
+       "bytes": 111732,
+       "sha256": "f141555dfce4fdf3519f801c1b532cc1aade967cbad545a4239ff08ca51a2cf1",
+       "license": "project-internal"
+      },
+      {
+       "path": "signal_d_lod1.glb",
+       "bytes": 84412,
+       "sha256": "1d3a9b3014330fca4fa7ac586b715a4f9df4cdde014320bef6cba76f717890cc",
+       "license": "project-internal"
+      },
+      {
+       "path": "signal_d_lod2.glb",
+       "bytes": 75968,
+       "sha256": "f304e14cf725910dc5f5d0fafc7dfeb05ba6986ed98b1072cb5e91bef373687f",
+       "license": "project-internal"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

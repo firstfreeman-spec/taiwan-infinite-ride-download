@@ -1,0 +1,109 @@
+{
+ "release": "loop03-04",
+ "version": "0.1.0",
+ "source_year": 2024,
+ "tiles": [
+  "tw121_186_2503",
+  "tw121_186_2504",
+  "tw121_187_2503",
+  "tw121_187_2504",
+  "tw121_188_2504"
+ ],
+ "buffer_m": 80,
+ "unverified": [
+  {
+   "from_m": 0,
+   "to_m": 3234,
+   "reason": "中線更新於 201009 至 202606，地形日期 20240628 至 20240628，未逐段核對是否相符"
+  },
+  {
+   "from_m": 0,
+   "to_m": 3234,
+   "reason": "每向路寬 7 m 為估計值，慢車道、分隔島、路口與號誌未製作"
+  },
+  {
+   "from_m": 0,
+   "to_m": 3234,
+   "reason": "官方里程與機車通行規定未逐段核對，里程由套件邊界起算"
+  },
+  {
+   "from_m": 0,
+   "to_m": 3234,
+   "reason": "橋梁為簡化橋面，橋寬、厚度、護欄與高程為估計，橋墩未製作"
+  }
+ ],
+ "dtm": {
+  "title": "2026 年版全臺灣 20 公尺網格數值地形模型 DTM 資料",
+  "url": "https://data.gov.tw/dataset/178729",
+  "license": "政府資料開放授權條款第 1 版",
+  "attribution": "內政部 2026",
+  "sheets": [
+   "94182045",
+   "94182046"
+  ],
+  "sha256": {
+   "94182045dem.hdr": "2c9d8489a2a890bc65420c448f057bb48db52a7f6b1a52b589124dd2ab51f517",
+   "94182045dem.grd": "7d78d9d8120ba596950c879fdbc93323afff54d75c9494379a1eae8512530597",
+   "94182046dem.hdr": "31f38ca3399a46cf02e9f1015aa10d614b6277dc90b6f370d8a48bced7a6e781",
+   "94182046dem.grd": "b2fbf855fc6cdb270258399ae1b3b2a14f35e6b89ed37a2741cd67551020aec2"
+  },
+  "other_years": []
+ },
+ "road": {
+  "title": "國道及省道（含快速公路以上等級）道路中線",
+  "url": "https://data.gov.tw/dataset/73232",
+  "license": "政府資料開放授權條款第 1 版",
+  "attribution": "內政部國土測繪中心 2026",
+  "sha256": "3ef1ce96d3fe1bfa75d343c4b5bc0ae3a47ccc14b7a969f8555be192436f29b9",
+  "number": "台1",
+  "heading": "west",
+  "width_m": 7.0,
+  "speed_mps": 13.889,
+  "spacing_m": 0.2,
+  "smooth_half_window_m": 10,
+  "max_offset_m": 9,
+  "profile_half_window_m": 50
+ },
+ "network": {
+  "snap_m": 20,
+  "bridge_anchor_m": 30,
+  "deck_thickness_m": 1.0,
+  "routes": [
+   {
+    "id": "main",
+    "from": [
+     189039.4,
+     2504595.9
+    ],
+    "to": [
+     185960.6,
+     2504099.6
+    ],
+    "via": []
+   }
+  ],
+  "joins": [
+   {
+    "tile": "tw121_189_2504",
+    "version": "0.1.0",
+    "sha256": "729dbaca225da1240baca7a4287a524aa8fc91011e9f91da1d88f417add5a361",
+    "terrain_only": true
+   }
+  ],
+  "level_decks": [
+   "建國橋",
+   "高鳳橋"
+  ],
+  "ease": [
+   {
+    "at": [
+     187154.8,
+     2503842.6
+    ],
+    "radius_m": 60,
+    "half_m": 20
+   }
+  ],
+  "keep_lanes": true
+ }
+}

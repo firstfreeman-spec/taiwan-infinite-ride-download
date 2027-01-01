@@ -1,0 +1,5 @@
+# 只填等號後面。這個檔案只留在這台電腦，不要貼到對話、直播畫面或 GitHub。
+# NekoLive 後台「開發者」建立的 API 金鑰，權限只勾 orders:read
+NEKOLIVE_KEY=
+# Streamer.bot 的 WebSocket Server 密碼，沒有設定就留空白
+STREAMERBOT_PASSWORD=

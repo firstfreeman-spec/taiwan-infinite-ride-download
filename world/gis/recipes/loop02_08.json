@@ -1,0 +1,110 @@
+{
+ "release": "loop02-08",
+ "version": "0.1.0",
+ "source_year": 2024,
+ "tiles": [
+  "tw121_203_2502",
+  "tw121_203_2503",
+  "tw121_204_2500",
+  "tw121_204_2501",
+  "tw121_204_2502"
+ ],
+ "buffer_m": 140,
+ "unverified": [
+  {
+   "from_m": 0,
+   "to_m": 4493,
+   "reason": "中線更新於 201009 至 202511，地形日期 20240828 至 20240828，未逐段核對是否相符"
+  },
+  {
+   "from_m": 0,
+   "to_m": 4493,
+   "reason": "每向路寬 7 m 為估計值，慢車道、分隔島、路口與號誌未製作"
+  },
+  {
+   "from_m": 0,
+   "to_m": 4493,
+   "reason": "官方里程與機車通行規定未逐段核對，里程由套件邊界起算"
+  },
+  {
+   "from_m": 0,
+   "to_m": 4493,
+   "reason": "橋梁為簡化橋面，橋寬、厚度、護欄與高程為估計，橋墩未製作"
+  }
+ ],
+ "dtm": {
+  "title": "2026 年版全臺灣 20 公尺網格數值地形模型 DTM 資料",
+  "url": "https://data.gov.tw/dataset/178729",
+  "license": "政府資料開放授權條款第 1 版",
+  "attribution": "內政部 2026",
+  "sheets": [
+   "95183042",
+   "95183043",
+   "95183052",
+   "95183053",
+   "95183062",
+   "95183063"
+  ],
+  "sha256": {
+   "95183042dem.hdr": "a67d2641907f2491b8770bb3d27dd2afab4c2679be14cb3430ff5d6c242353fa",
+   "95183042dem.grd": "56799ef726e13be28fc4c392eea038c9f941a45474736206e9a63c453159abde",
+   "95183043dem.hdr": "1ab96a97fb6e7cdda7fe640fab99268fb8c7bdfa735b8ccfdac63f92bb0d783c",
+   "95183043dem.grd": "a1c88ab31a34b0baabdce3461d59bda67a217f155a0f005bbe110565c73fd7d3",
+   "95183052dem.hdr": "2ed66059d6ac64e84a83a1b6c237432bb7e3efdd20f5e3cf5bd989d736dcee64",
+   "95183052dem.grd": "1fdb3861d8f2ee77cc0bd150f1f4d895f0279288c8bf1dd49d0597da5c273527",
+   "95183053dem.hdr": "2d2b94f04ae10e3accd911a39a9e35c4f8343c04b3bf2090998d1024ccc14208",
+   "95183053dem.grd": "23e74c2de9beb70d3e84c99363a4ae1d53054c085ebadda9cfbf5e45abc622cf",
+   "95183062dem.hdr": "99bf5439d2db03d5a5096bc729beca1778c4d1f6ff75051a5749cf26fc86f946",
+   "95183062dem.grd": "cbe11bd010a6e95a09320fe3144c8074068ec5ad4eb62e3ded2c62ffbed57906",
+   "95183063dem.hdr": "7f3639d3484d202b19401a8bf18cfce347d48b9f31874e902a8bfb076f13aed4",
+   "95183063dem.grd": "f120599c70894d384fac527fc70059a66697cf893cff0bec0e0d38d47f02bddc"
+  },
+  "other_years": []
+ },
+ "road": {
+  "title": "國道及省道（含快速公路以上等級）道路中線",
+  "url": "https://data.gov.tw/dataset/73232",
+  "license": "政府資料開放授權條款第 1 版",
+  "attribution": "內政部國土測繪中心 2026",
+  "sha256": "3ef1ce96d3fe1bfa75d343c4b5bc0ae3a47ccc14b7a969f8555be192436f29b9",
+  "number": "台1",
+  "heading": "north",
+  "width_m": 7.0,
+  "speed_mps": 13.889,
+  "spacing_m": 0.4,
+  "smooth_half_window_m": 10,
+  "max_offset_m": 4.5,
+  "profile_half_window_m": 50
+ },
+ "network": {
+  "snap_m": 20,
+  "bridge_anchor_m": 30,
+  "deck_thickness_m": 1.0,
+  "routes": [
+   {
+    "id": "main",
+    "from": [
+     204682.1,
+     2499900.2
+    ],
+    "to": [
+     202900.6,
+     2503822.8
+    ],
+    "via": []
+   }
+  ],
+  "joins": [
+   {
+    "tile": "tw121_204_2499",
+    "version": "0.1.0",
+    "sha256": "ae96910683f516dfefdad1e78ba02e285b1a77a64f0194c251c0ca7ad664a7a6",
+    "terrain_only": true
+   }
+  ],
+  "level_decks": [
+   "內埔橋"
+  ],
+  "keep_lanes": true
+ }
+}

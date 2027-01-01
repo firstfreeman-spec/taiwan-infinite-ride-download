@@ -1,0 +1,211 @@
+{
+ "version": "0.1.0",
+ "license": "project-internal",
+ "source": "專案自製，程式產生，未使用外部模型或照片",
+ "dimensions": "估計值，未經現場量測",
+ "blender": "5.0.1",
+ "units": "m",
+ "up": "+Y",
+ "north": "-Z",
+ "origin": "地面中心",
+ "assets": [
+  {
+   "asset": "macaranga_a",
+   "label": "血桐，成株，樹冠低而開展",
+   "species": {
+    "name": "血桐",
+    "scientific": "Macaranga tanarius"
+   },
+   "lods": [
+    {
+     "path": "macaranga_a_lod0.glb",
+     "triangles": 7206,
+     "bytes": 1185032,
+     "sha256": "5a870a289d484578467dab3797aa140bef2054e3345b12b13589c2520d6262a3"
+    },
+    {
+     "path": "macaranga_a_lod1.glb",
+     "triangles": 2182,
+     "bytes": 962836,
+     "sha256": "d701c830cc11690f862f05d25906a56e17fd0d1f64001eb2430d9e8f29901ce9"
+    },
+    {
+     "path": "macaranga_a_lod2.glb",
+     "triangles": 1050,
+     "bytes": 907552,
+     "sha256": "b62280580b13b3494d7f991714330640d3eaa53aed01dacd7a42b83540407d11"
+    }
+   ],
+   "collision": {
+    "shape": "capsule",
+    "radius_m": 0.13,
+    "height_m": 1.2
+   }
+  },
+  {
+   "asset": "macaranga_b",
+   "label": "血桐，幼株，近地就有葉",
+   "species": {
+    "name": "血桐",
+    "scientific": "Macaranga tanarius"
+   },
+   "lods": [
+    {
+     "path": "macaranga_b_lod0.glb",
+     "triangles": 3336,
+     "bytes": 1000140,
+     "sha256": "51863d0cbf52cb692f16698c582ca9d692b9b45fb96aec674b1dc3294b775c2b"
+    },
+    {
+     "path": "macaranga_b_lod1.glb",
+     "triangles": 1170,
+     "bytes": 911996,
+     "sha256": "b035edf05bd8ee5d12976305b7f25a7f86e865f99e791ddeff3426a28cbb4d45"
+    },
+    {
+     "path": "macaranga_b_lod2.glb",
+     "triangles": 592,
+     "bytes": 886760,
+     "sha256": "405c93c3c3fb11b83fefa5d589c4bcb4d75697f399146362c05ce8b5d4f6a120"
+    }
+   ],
+   "collision": {
+    "shape": "capsule",
+    "radius_m": 0.055,
+    "height_m": 0.5
+   }
+  },
+  {
+   "asset": "mulberry_a",
+   "label": "構樹，成株",
+   "species": {
+    "name": "構樹",
+    "scientific": "Broussonetia papyrifera"
+   },
+   "lods": [
+    {
+     "path": "mulberry_a_lod0.glb",
+     "triangles": 8606,
+     "bytes": 1175260,
+     "sha256": "6be45b6c24bd14b8fd6532020ce0e1d38a13d4a426ec37ec52368c0adf18aff6"
+    },
+    {
+     "path": "mulberry_a_lod1.glb",
+     "triangles": 2382,
+     "bytes": 891452,
+     "sha256": "0c16bd5301abad731163c8d4f489cf29290e6c5efe6bc8eb5169a1dd09b34db7"
+    },
+    {
+     "path": "mulberry_a_lod2.glb",
+     "triangles": 1090,
+     "bytes": 824968,
+     "sha256": "e2b67274d78f0ee254bc75d05e0876663972c2576eede4f00622533ad56bf4f1"
+    }
+   ],
+   "collision": {
+    "shape": "capsule",
+    "radius_m": 0.14,
+    "height_m": 1.4
+   }
+  },
+  {
+   "asset": "mulberry_b",
+   "label": "構樹，幼株，叢生路旁",
+   "species": {
+    "name": "構樹",
+    "scientific": "Broussonetia papyrifera"
+   },
+   "lods": [
+    {
+     "path": "mulberry_b_lod0.glb",
+     "triangles": 3386,
+     "bytes": 920256,
+     "sha256": "a5a9c2b72c4799ed9cce44aa1500a9e6be6b5f5a5f412dc6176a273e93e2e036"
+    },
+    {
+     "path": "mulberry_b_lod1.glb",
+     "triangles": 1128,
+     "bytes": 826124,
+     "sha256": "a8f77ea346a1fa5c8da3680318d41bfdc71ab595cb594f542ec32bf8d6621064"
+    },
+    {
+     "path": "mulberry_b_lod2.glb",
+     "triangles": 566,
+     "bytes": 800980,
+     "sha256": "11c36ef76df76d21f86ea54160b3bd58f2e5aa513add418113da21fc98f4c727"
+    }
+   ],
+   "collision": {
+    "shape": "capsule",
+    "radius_m": 0.045,
+    "height_m": 0.5
+   }
+  },
+  {
+   "asset": "leucaena_a",
+   "label": "銀合歡，成株，樹冠窄而疏",
+   "species": {
+    "name": "銀合歡",
+    "scientific": "Leucaena leucocephala"
+   },
+   "lods": [
+    {
+     "path": "leucaena_a_lod0.glb",
+     "triangles": 4406,
+     "bytes": 1976372,
+     "sha256": "0816c9aa4daa5b6f8d73370a411fa0f8a3d83b1e96f25cf04a4de5d0dd327dcc"
+    },
+    {
+     "path": "leucaena_a_lod1.glb",
+     "triangles": 1594,
+     "bytes": 1862824,
+     "sha256": "653587c3b24e7623738d3e23e41559cc5f8c43922b99209d3d61b4835f1f25d4"
+    },
+    {
+     "path": "leucaena_a_lod2.glb",
+     "triangles": 806,
+     "bytes": 1827524,
+     "sha256": "caf9413e5b60b260944082ef83a506081912d8cff2a209b1805f162afdc2d0de"
+    }
+   ],
+   "collision": {
+    "shape": "capsule",
+    "radius_m": 0.075,
+    "height_m": 1.7
+   }
+  },
+  {
+   "asset": "leucaena_b",
+   "label": "銀合歡，幼株",
+   "species": {
+    "name": "銀合歡",
+    "scientific": "Leucaena leucocephala"
+   },
+   "lods": [
+    {
+     "path": "leucaena_b_lod0.glb",
+     "triangles": 2466,
+     "bytes": 1887344,
+     "sha256": "3faa5fa3af220c393754b5bd1dbb61afc94ad7fe429469d7b94881f915a94bf9"
+    },
+    {
+     "path": "leucaena_b_lod1.glb",
+     "triangles": 988,
+     "bytes": 1833084,
+     "sha256": "d55ca8965e92060c182b12f8a3ccb42fc75386f44a85c7a2e2bae1d27fb08d09"
+    },
+    {
+     "path": "leucaena_b_lod2.glb",
+     "triangles": 516,
+     "bytes": 1814252,
+     "sha256": "861da5cbce8f4e023edf2213e23056bc56bac3f16b3ecb6fd613378a6120f1b0"
+    }
+   ],
+   "collision": {
+    "shape": "capsule",
+    "radius_m": 0.035,
+    "height_m": 0.9
+   }
+  }
+ ]
+}

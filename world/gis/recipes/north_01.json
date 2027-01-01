@@ -1,0 +1,134 @@
+{
+  "release": "north-01",
+  "version": "0.1.0",
+  "source_year": 2023,
+  "tiles": [
+    "tw121_286_2596",
+    "tw121_286_2597"
+  ],
+  "buffer_m": 140,
+  "unverified": [
+    {
+      "from_m": 0,
+      "to_m": 1380,
+      "reason": "中線更新於 2010 至 2018 年，2025 年影像顯示大彎旁正在拓寬，與 2023 年線形未逐段核對"
+    },
+    {
+      "from_m": 1218,
+      "to_m": 1384,
+      "reason": "來源中線在分隔起點有折角，已局部平滑，實際車道位置未量測"
+    },
+    {
+      "from_m": 1380,
+      "to_m": 2870,
+      "reason": "雙中線多為 2024 年更新，2023 年是否已為分隔道路未核對"
+    },
+    {
+      "from_m": 0,
+      "to_m": 2870,
+      "reason": "現場機車通行未獲官方確認"
+    },
+    {
+      "from_m": 0,
+      "to_m": 2870,
+      "reason": "官方里程坐標未取得，里程由 N2596000 起算投影距離"
+    },
+    {
+      "from_m": 1840,
+      "to_m": 2640,
+      "reason": "紅葉溪橋與舞鶴陸橋的橋面高程、寬度、厚度與護欄為推定，沒有橋墩"
+    },
+    {
+      "from_m": 2300,
+      "to_m": 2430,
+      "reason": "舞鶴陸橋南段為依航照與地形補標，橋台位置未量測，橋下鐵路未製作"
+    }
+  ],
+  "dtm": {
+    "title": "2025 年版全臺灣 20 公尺網格數值地形模型 DTM 資料",
+    "url": "https://data.gov.tw/dataset/176927",
+    "license": "政府資料開放授權條款第 1 版",
+    "attribution": "內政部 2025",
+    "sheets": [
+      "96191004",
+      "96191005",
+      "96191014",
+      "96191015"
+    ],
+    "sha256": {
+      "96191004dem.hdr": "da44bf2b2bc8759b0276312e89035595d7fc160e18300f17f107a48e04eaf3dd",
+      "96191004dem.grd": "677255f8b7145c450840356a23c7ca7448056b2a04b2fcdcd572e9ed72cea0d0",
+      "96191005dem.hdr": "1acebbbda723f5d55f52fa933c6ffe6447a22fb538df1177d5bfedf21224c7d6",
+      "96191005dem.grd": "5dc96d33894e96f86af98bdaa3596e180c4569e786c6d3666f6d7f67c9c91276",
+      "96191014dem.hdr": "1e6570cb52ee2b65eafb349d689a08399187c7025884781fbe77e919f798d487",
+      "96191014dem.grd": "dc1947645151a0779c6a3aa26a90e62dd4f4fdd99499f0dec1216562e45a8f55",
+      "96191015dem.hdr": "5785723d1ff62b2da0e1af43529292f283b1d8df55a49c14841aa47dceb32ea2",
+      "96191015dem.grd": "70efcb355831aeb5d37efff44a1235892640cea83f900853dafea3365f4cedd2"
+    }
+  },
+  "road": {
+    "title": "國道及省道（含快速公路以上等級）道路中線",
+    "url": "https://data.gov.tw/dataset/73232",
+    "license": "政府資料開放授權條款第 1 版",
+    "attribution": "內政部國土測繪中心 2026",
+    "sha256": "3ef1ce96d3fe1bfa75d343c4b5bc0ae3a47ccc14b7a969f8555be192436f29b9",
+    "number": "台9",
+    "heading": "north",
+    "width_m": 7.0,
+    "speed_mps": 13.889,
+    "spacing_m": 0.4,
+    "smooth_half_window_m": 10,
+    "max_offset_m": 4.5,
+    "profile_half_window_m": 50
+  },
+  "network": {
+    "snap_m": 60,
+    "bridge_anchor_m": 30,
+    "deck_thickness_m": 1.5,
+    "routes": [
+      {
+        "id": "main",
+        "from": [
+          286483,
+          2595900
+        ],
+        "to": [
+          287100,
+          2598070
+        ],
+        "via": []
+      }
+    ],
+    "joins": [
+      {
+        "tile": "tw121_286_2595",
+        "version": "0.2.0",
+        "sha256": "b930dea2be0078cc0fd18f6875f10a63788e9d24d3bf7845691bd57a30f2573f"
+      }
+    ],
+    "spans": [
+      {
+        "name": "舞鶴陸橋",
+        "from": [
+          286715,
+          2597336
+        ],
+        "to": [
+          286779,
+          2597449
+        ],
+        "reason": "2025 年航照可見鐵路由道路下方穿過且橋面連續，DTM 在此 50 m 內降約 10 m，來源中線漏標為橋"
+      }
+    ],
+    "ease": [
+      {
+        "at": [
+          286465,
+          2596430
+        ],
+        "radius_m": 130,
+        "half_m": 16
+      }
+    ]
+  }
+}

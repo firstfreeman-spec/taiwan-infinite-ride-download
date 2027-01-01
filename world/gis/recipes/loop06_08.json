@@ -1,0 +1,100 @@
+{
+ "release": "loop06-08",
+ "version": "0.1.0",
+ "source_year": 2025,
+ "tiles": [
+  "tw121_195_2613",
+  "tw121_195_2614",
+  "tw121_195_2615",
+  "tw121_196_2615",
+  "tw121_196_2616"
+ ],
+ "buffer_m": 140,
+ "unverified": [
+  {
+   "from_m": 0,
+   "to_m": 4085,
+   "reason": "中線更新於 201408 至 202410，地形日期 20250620 至 20250712，未逐段核對是否相符"
+  },
+  {
+   "from_m": 0,
+   "to_m": 4085,
+   "reason": "每向路寬 7 m 為估計值，慢車道、分隔島、路口與號誌未製作"
+  },
+  {
+   "from_m": 0,
+   "to_m": 4085,
+   "reason": "官方里程與機車通行規定未逐段核對，里程由套件邊界起算"
+  },
+  {
+   "from_m": 0,
+   "to_m": 4085,
+   "reason": "橋梁為簡化橋面，橋寬、厚度、護欄與高程為估計，橋墩未製作"
+  }
+ ],
+ "dtm": {
+  "title": "2026 年版全臺灣 20 公尺網格數值地形模型 DTM 資料",
+  "url": "https://data.gov.tw/dataset/178729",
+  "license": "政府資料開放授權條款第 1 版",
+  "attribution": "內政部 2026",
+  "sheets": [
+   "94202039",
+   "94202049",
+   "94202059"
+  ],
+  "sha256": {
+   "94202039dem.hdr": "96ee6bf444bb4078e8490f1765578be7401faf706756bf7f4d06b87251846187",
+   "94202039dem.grd": "fb0bf5629b3f7b187857aacf6df5f7713d9a4bfefa648ac5af3ab21432195d3f",
+   "94202049dem.hdr": "9527aa2f0b49c76124c42eacdfae5d9100ed160fa511757b50d0775e8af2fff3",
+   "94202049dem.grd": "7fdf2de6facd49cee8740765392de206d032b9c956e82f638a2bcc2af661cef8",
+   "94202059dem.hdr": "d3f2e23a2286918c7a143fa8d8249ae4411912f7c8a278cd36dc1a82d5dd9f20",
+   "94202059dem.grd": "d7098899ed740842d2bf82323078262fa8f4155b18c3dc2d94fbd7fc8c96d992"
+  },
+  "other_years": []
+ },
+ "road": {
+  "title": "國道及省道（含快速公路以上等級）道路中線",
+  "url": "https://data.gov.tw/dataset/73232",
+  "license": "政府資料開放授權條款第 1 版",
+  "attribution": "內政部國土測繪中心 2026",
+  "sha256": "3ef1ce96d3fe1bfa75d343c4b5bc0ae3a47ccc14b7a969f8555be192436f29b9",
+  "number": "台1",
+  "heading": "north",
+  "width_m": 7.0,
+  "speed_mps": 13.889,
+  "spacing_m": 0.4,
+  "smooth_half_window_m": 10,
+  "max_offset_m": 4.5,
+  "profile_half_window_m": 50
+ },
+ "network": {
+  "snap_m": 20,
+  "bridge_anchor_m": 30,
+  "deck_thickness_m": 1.0,
+  "routes": [
+   {
+    "id": "main",
+    "from": [
+     195493.5,
+     2612900.4
+    ],
+    "to": [
+     196252.1,
+     2617099.3
+    ],
+    "via": []
+   }
+  ],
+  "joins": [
+   {
+    "tile": "tw121_195_2612",
+    "version": "0.1.0",
+    "sha256": "c20bfc6ce302a968c779cae0a8877510a478b4cc4fd89504e0a4bb6a16300710",
+    "terrain_only": true
+   }
+  ],
+  "level_decks": [
+   "石龜溪橋"
+  ]
+ }
+}

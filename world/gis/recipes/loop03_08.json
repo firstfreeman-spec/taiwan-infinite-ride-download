@@ -1,0 +1,112 @@
+{
+ "release": "loop03-08",
+ "version": "0.1.0",
+ "source_year": 2024,
+ "tiles": [
+  "tw121_180_2510",
+  "tw121_180_2511",
+  "tw121_180_2512",
+  "tw121_180_2513",
+  "tw121_180_2514"
+ ],
+ "buffer_m": 60,
+ "unverified": [
+  {
+   "from_m": 0,
+   "to_m": 5161,
+   "reason": "中線更新於 201003 至 202403，地形日期 20240628 至 20240628，未逐段核對是否相符"
+  },
+  {
+   "from_m": 0,
+   "to_m": 5161,
+   "reason": "每向路寬 7 m 為估計值，慢車道、分隔島、路口與號誌未製作"
+  },
+  {
+   "from_m": 0,
+   "to_m": 5161,
+   "reason": "官方里程與機車通行規定未逐段核對，里程由套件邊界起算"
+  },
+  {
+   "from_m": 0,
+   "to_m": 5161,
+   "reason": "橋梁為簡化橋面，橋寬、厚度、護欄與高程為估計，橋墩未製作"
+  }
+ ],
+ "dtm": {
+  "title": "2026 年版全臺灣 20 公尺網格數值地形模型 DTM 資料",
+  "url": "https://data.gov.tw/dataset/178729",
+  "license": "政府資料開放授權條款第 1 版",
+  "attribution": "內政部 2026",
+  "sheets": [
+   "94182003",
+   "94182013",
+   "94182023"
+  ],
+  "sha256": {
+   "94182003dem.hdr": "37e07eebf41e1341acee958ce686bd3dc5a103dccbab2dd7a189204fbe0e0143",
+   "94182003dem.grd": "c843919c9f2f2cb0aa7942bc51b0fd2e7f02c40dc66ae1d7af9b72f8410256ca",
+   "94182013dem.hdr": "46a3934cfdafecc63c96d5d1f2fd7daa68db8d557e0d492e8da3d948e34c6d26",
+   "94182013dem.grd": "d534b726876225f13bf45103b186940cb990933c858c8a70469a8b521d5119cf",
+   "94182023dem.hdr": "5436a5af09f2ccf6f8b0e4f4af8fe183e28035d5fc2db3e3a16cfcb16e263c71",
+   "94182023dem.grd": "eb74355b9a18bc8354cce38e1019cea27f6d3e6c6467bf74475cc55e15e2a304"
+  },
+  "other_years": []
+ },
+ "road": {
+  "title": "國道及省道（含快速公路以上等級）道路中線",
+  "url": "https://data.gov.tw/dataset/73232",
+  "license": "政府資料開放授權條款第 1 版",
+  "attribution": "內政部國土測繪中心 2026",
+  "sha256": "3ef1ce96d3fe1bfa75d343c4b5bc0ae3a47ccc14b7a969f8555be192436f29b9",
+  "number": "台1",
+  "heading": "north",
+  "width_m": 7.0,
+  "speed_mps": 13.889,
+  "spacing_m": 0.4,
+  "smooth_half_window_m": 10,
+  "max_offset_m": 4.5,
+  "profile_half_window_m": 50
+ },
+ "network": {
+  "snap_m": 3.0,
+  "bridge_anchor_m": 30,
+  "deck_thickness_m": 1.0,
+  "routes": [
+   {
+    "id": "main",
+    "from": [
+     180243.6,
+     2509980.6
+    ],
+    "to": [
+     180119.5,
+     2515019.0
+    ],
+    "via": []
+   }
+  ],
+  "joins": [
+   {
+    "tile": "tw121_180_2509",
+    "version": "0.1.0",
+    "sha256": "805c322bb418b8d9e6ceefa9855d18365ef20ec87b163e31f0f17d299a2dd41c",
+    "terrain_only": true
+   }
+  ],
+  "level_decks": [
+   "楠梓陸橋",
+   "竹仔門橋",
+   "群界橋"
+  ],
+  "reverse_ends": [
+   [
+    180100.7,
+    2515019.2
+   ],
+   [
+    180232.2,
+    2509980.1
+   ]
+  ]
+ }
+}

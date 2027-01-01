@@ -1,0 +1,3 @@
+# 由 tools/Game/Build.ps1 從已發布的地圖產生，不提交
+Content/Map/
+Content/Ride/

@@ -1,0 +1,280 @@
+{
+ "version": "0.1.0",
+ "license": "project-internal",
+ "source": "專案自製，程式產生，未使用外部模型或照片",
+ "blender": "5.3.1",
+ "units": "m",
+ "up": "+Y",
+ "north": "-Z",
+ "origin": "燈桿底部地面中心",
+ "yaw_zero": "現場方向，方位角由北順時針",
+ "assets": [
+  {
+   "asset": "signal_a",
+   "label": "台 9 線東側，迦納納三路南方",
+   "lods": [
+    {
+     "path": "signal_a_lod0.glb",
+     "triangles": 2376,
+     "bytes": 160856,
+     "sha256": "2de34c01275f4e6505392e25ae578e12dc335d24fd2382bd31701990e5be69bb"
+    },
+    {
+     "path": "signal_a_lod1.glb",
+     "triangles": 650,
+     "bytes": 104564,
+     "sha256": "01f24c793ce2477172bf3dd312025385c34b9f2680ed79a7c552a36a76b84842"
+    },
+    {
+     "path": "signal_a_lod2.glb",
+     "triangles": 128,
+     "bytes": 83800,
+     "sha256": "43e08c637d36c70efc695008fe1e1a09290cc59b14f4fc49f4418b3d33de7a70"
+    }
+   ],
+   "collision": [
+    {
+     "shape": "capsule",
+     "east_m": 0.0,
+     "north_m": 0.0,
+     "radius_m": 0.1,
+     "height_m": 5.0
+    }
+   ],
+   "heads": [
+    {
+     "id": "A1",
+     "type": "horizontal",
+     "azimuth_deg": 195,
+     "seen_by": "台 9 線北上",
+     "basis": "影像可見",
+     "lens_materials": [
+      "M_Signal_A1_Red",
+      "M_Signal_A1_Yellow",
+      "M_Signal_A1_Green"
+     ]
+    },
+    {
+     "id": "A2",
+     "type": "horizontal",
+     "azimuth_deg": 15,
+     "seen_by": "台 9 線南下",
+     "basis": "影像可見",
+     "lens_materials": [
+      "M_Signal_A2_Red",
+      "M_Signal_A2_Yellow",
+      "M_Signal_A2_Green"
+     ]
+    },
+    {
+     "id": "A3",
+     "type": "vertical",
+     "azimuth_deg": 230,
+     "seen_by": "西南岔路",
+     "basis": "影像研判",
+     "lens_materials": [
+      "M_Signal_A3_Red",
+      "M_Signal_A3_Yellow",
+      "M_Signal_A3_Green"
+     ]
+    }
+   ]
+  },
+  {
+   "asset": "signal_b",
+   "label": "台 9 線西側，斑馬線旁",
+   "lods": [
+    {
+     "path": "signal_b_lod0.glb",
+     "triangles": 1770,
+     "bytes": 137124,
+     "sha256": "5527fa4b07efa48b44f3961512e0ec9683ef29c78def09a817d72dc683444c5e"
+    },
+    {
+     "path": "signal_b_lod1.glb",
+     "triangles": 492,
+     "bytes": 95320,
+     "sha256": "a48e78349aff1f0ba5c342e92389b9b12884d199b96c018799c0c65106e01143"
+    },
+    {
+     "path": "signal_b_lod2.glb",
+     "triangles": 98,
+     "bytes": 79876,
+     "sha256": "ac3f753a69aa2631dbb257c93f4f13113edcfca5eb681afd3c5ea62807b22825"
+    }
+   ],
+   "collision": [
+    {
+     "shape": "capsule",
+     "east_m": 0.0,
+     "north_m": 0.0,
+     "radius_m": 0.1,
+     "height_m": 5.0
+    }
+   ],
+   "heads": [
+    {
+     "id": "B1",
+     "type": "horizontal",
+     "azimuth_deg": 22,
+     "seen_by": "台 9 線南下",
+     "basis": "影像可見",
+     "lens_materials": [
+      "M_Signal_B1_Red",
+      "M_Signal_B1_Yellow",
+      "M_Signal_B1_Green"
+     ]
+    },
+    {
+     "id": "B2",
+     "type": "vertical",
+     "azimuth_deg": 95,
+     "seen_by": "迦納納三路",
+     "basis": "影像研判",
+     "lens_materials": [
+      "M_Signal_B2_Red",
+      "M_Signal_B2_Yellow",
+      "M_Signal_B2_Green"
+     ]
+    }
+   ]
+  },
+  {
+   "asset": "signal_c",
+   "label": "台 9 線西側，掃叭頂二路北角，含相鄰路燈桿",
+   "lods": [
+    {
+     "path": "signal_c_lod0.glb",
+     "triangles": 3502,
+     "bytes": 203372,
+     "sha256": "15286f0b8044a133707f088594872159e0bae7eccb7d970fd9798fcfec9089fe"
+    },
+    {
+     "path": "signal_c_lod1.glb",
+     "triangles": 974,
+     "bytes": 121956,
+     "sha256": "cd490a4ac77a7c12d9ebaccc1b3f468525eadd24d7a0bebaca00ca94de4d4ed0"
+    },
+    {
+     "path": "signal_c_lod2.glb",
+     "triangles": 218,
+     "bytes": 91372,
+     "sha256": "27948b4194230922556b5590522a508fdc06b2bf9877c0bc97e55c30957c8400"
+    }
+   ],
+   "collision": [
+    {
+     "shape": "capsule",
+     "east_m": 0.0,
+     "north_m": 0.0,
+     "radius_m": 0.1,
+     "height_m": 5.0
+    },
+    {
+     "shape": "capsule",
+     "east_m": -0.4,
+     "north_m": -1.15,
+     "radius_m": 0.1,
+     "height_m": 5.0
+    }
+   ],
+   "heads": [
+    {
+     "id": "C1",
+     "type": "horizontal",
+     "azimuth_deg": 22,
+     "seen_by": "台 9 線南下",
+     "basis": "影像可見",
+     "lens_materials": [
+      "M_Signal_C1_Red",
+      "M_Signal_C1_Yellow",
+      "M_Signal_C1_Green"
+     ]
+    },
+    {
+     "id": "C2",
+     "type": "horizontal",
+     "azimuth_deg": 202,
+     "seen_by": "台 9 線北上",
+     "basis": "影像可見",
+     "lens_materials": [
+      "M_Signal_C2_Red",
+      "M_Signal_C2_Yellow",
+      "M_Signal_C2_Green"
+     ]
+    },
+    {
+     "id": "C3",
+     "type": "horizontal",
+     "azimuth_deg": 290,
+     "seen_by": "掃叭頂二路",
+     "basis": "推定",
+     "lens_materials": [
+      "M_Signal_C3_Red",
+      "M_Signal_C3_Yellow",
+      "M_Signal_C3_Green"
+     ]
+    },
+    {
+     "id": "C4",
+     "type": "vertical",
+     "azimuth_deg": 200,
+     "seen_by": "台 9 線北上",
+     "basis": "影像研判",
+     "lens_materials": [
+      "M_Signal_C4_Red",
+      "M_Signal_C4_Yellow",
+      "M_Signal_C4_Green"
+     ]
+    }
+   ]
+  },
+  {
+   "asset": "signal_d",
+   "label": "西南岔路口，261 公里牌旁",
+   "lods": [
+    {
+     "path": "signal_d_lod0.glb",
+     "triangles": 1140,
+     "bytes": 111732,
+     "sha256": "f141555dfce4fdf3519f801c1b532cc1aade967cbad545a4239ff08ca51a2cf1"
+    },
+    {
+     "path": "signal_d_lod1.glb",
+     "triangles": 310,
+     "bytes": 84412,
+     "sha256": "1d3a9b3014330fca4fa7ac586b715a4f9df4cdde014320bef6cba76f717890cc"
+    },
+    {
+     "path": "signal_d_lod2.glb",
+     "triangles": 68,
+     "bytes": 75968,
+     "sha256": "f304e14cf725910dc5f5d0fafc7dfeb05ba6986ed98b1072cb5e91bef373687f"
+    }
+   ],
+   "collision": [
+    {
+     "shape": "capsule",
+     "east_m": 0.0,
+     "north_m": 0.0,
+     "radius_m": 0.1,
+     "height_m": 5.0
+    }
+   ],
+   "heads": [
+    {
+     "id": "D1",
+     "type": "horizontal",
+     "azimuth_deg": 35,
+     "seen_by": "迦納納三路",
+     "basis": "影像研判",
+     "lens_materials": [
+      "M_Signal_D1_Red",
+      "M_Signal_D1_Yellow",
+      "M_Signal_D1_Green"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "release": "loop11-12",
+ "version": "0.1.0",
+ "source_year": 2021,
+ "tiles": [
+  "tw121_264_2755",
+  "tw121_265_2755",
+  "tw121_266_2755",
+  "tw121_267_2755"
+ ],
+ "buffer_m": 140,
+ "unverified": [
+  {
+   "from_m": 0,
+   "to_m": 3839,
+   "reason": "中線更新於 201802 至 202601，地形日期 20210618 至 20210618，未逐段核對是否相符"
+  },
+  {
+   "from_m": 0,
+   "to_m": 3839,
+   "reason": "每向路寬 7 m 為估計值，慢車道、分隔島、路口與號誌未製作"
+  },
+  {
+   "from_m": 0,
+   "to_m": 3839,
+   "reason": "官方里程與機車通行規定未逐段核對，里程由套件邊界起算"
+  },
+  {
+   "from_m": 0,
+   "to_m": 3839,
+   "reason": "橋梁為簡化橋面，橋寬、厚度、護欄與高程為估計，橋墩未製作"
+  }
+ ],
+ "dtm": {
+  "title": "2026 年版全臺灣 20 公尺網格數值地形模型 DTM 資料",
+  "url": "https://data.gov.tw/dataset/178729",
+  "license": "政府資料開放授權條款第 1 版",
+  "attribution": "內政部 2026",
+  "sheets": [
+   "96224036",
+   "96224037"
+  ],
+  "sha256": {
+   "96224036dem.hdr": "0f1e267356c17f1ce8f6decc734e23acd472d9f4b5628df83a541582085c03e3",
+   "96224036dem.grd": "0e80474533c9c2b167a8fa5b71e5bec333edc1433589e4bcff13a57cca8f98e0",
+   "96224037dem.hdr": "ef306bbfb3ed4f323be22aa28494cfce109e6639aeb2755834e1b9f5ba041afb",
+   "96224037dem.grd": "f9f582dd899c0ca893180ab269e9d88b1ccbc286654c00b9e31e91c1a076df5b"
+  },
+  "other_years": []
+ },
+ "road": {
+  "title": "國道及省道（含快速公路以上等級）道路中線",
+  "url": "https://data.gov.tw/dataset/73232",
+  "license": "政府資料開放授權條款第 1 版",
+  "attribution": "內政部國土測繪中心 2026",
+  "sha256": "3ef1ce96d3fe1bfa75d343c4b5bc0ae3a47ccc14b7a969f8555be192436f29b9",
+  "number": "台1",
+  "heading": "east",
+  "width_m": 7.0,
+  "speed_mps": 13.889,
+  "spacing_m": 0.4,
+  "smooth_half_window_m": 10,
+  "max_offset_m": 4.5,
+  "profile_half_window_m": 50
+ },
+ "network": {
+  "snap_m": 20,
+  "bridge_anchor_m": 30,
+  "deck_thickness_m": 1.0,
+  "routes": [
+   {
+    "id": "main",
+    "from": [
+     263900.4,
+     2755526.6
+    ],
+    "to": [
+     267775.9,
+     2756099.7
+    ],
+    "via": []
+   }
+  ],
+  "joins": [
+   {
+    "tile": "tw121_263_2755",
+    "version": "0.1.0",
+    "sha256": "58a620df03850f48b49ce2b36c0e6176d1877a3b6e5804c6c148edfc385a0b2e",
+    "terrain_only": true
+   }
+  ],
+  "level_decks": [
+   "大金山橋",
+   "昇平橋",
+   "楊梅橋",
+   "老坑溪橋",
+   "頭重溪橋"
+  ]
+ }
+}

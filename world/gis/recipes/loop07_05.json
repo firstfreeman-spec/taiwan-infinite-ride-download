@@ -1,0 +1,136 @@
+{
+ "release": "loop07-05",
+ "version": "0.1.0",
+ "source_year": 2017,
+ "tiles": [
+  "tw121_198_2639",
+  "tw121_199_2639",
+  "tw121_199_2640",
+  "tw121_200_2640",
+  "tw121_200_2641"
+ ],
+ "buffer_m": 140,
+ "unverified": [
+  {
+   "from_m": 0,
+   "to_m": 3577,
+   "reason": "中線更新於 201002 至 202501，地形日期 20170817 至 20250222，未逐段核對是否相符"
+  },
+  {
+   "from_m": 0,
+   "to_m": 3577,
+   "reason": "每向路寬 7 m 為估計值，慢車道、分隔島、路口與號誌未製作"
+  },
+  {
+   "from_m": 0,
+   "to_m": 3577,
+   "reason": "官方里程與機車通行規定未逐段核對，里程由套件邊界起算"
+  },
+  {
+   "from_m": 0,
+   "to_m": 3577,
+   "reason": "橋梁為簡化橋面，橋寬、厚度、護欄與高程為估計，橋墩未製作"
+  }
+ ],
+ "dtm": {
+  "title": "2026 年版全臺灣 20 公尺網格數值地形模型 DTM 資料",
+  "url": "https://data.gov.tw/dataset/178729",
+  "license": "政府資料開放授權條款第 1 版",
+  "attribution": "內政部 2026",
+  "sheets": [
+   "94201050",
+   "94201060",
+   "95204041",
+   "95204051"
+  ],
+  "sha256": {
+   "94201050dem.hdr": "39ce8fc20a587461c8d895334c891e4cbca31d6ca1914001512eb118d8034164",
+   "94201050dem.grd": "9f70a36008bf5985ac1e224ee7dec3926864c61f7847f96be4205c7693395ff7",
+   "94201060dem.hdr": "faa6f2ca492c68d9deb4b936f95a78f0d6174b5c84695081c53fc0c6918f1119",
+   "94201060dem.grd": "49f923071ab351be4c0d47d7a04cc3a34cb19f7a973a7170382a462445d30add",
+   "95204041dem.hdr": "a72b34222593dcb4c48680b1cfbb47f9311c3cdfe4532e96106486e39588fd01",
+   "95204041dem.grd": "95011dd9a0faee24c930796521d8979d33ddb7c53ab7494469feef826b0e642a",
+   "95204051dem.hdr": "e36e5938f778a8c6114bd59db83485da9f233bb4f42ee7aed1898e54f64c1f4c",
+   "95204051dem.grd": "5343f1fc4d0cb6dc03f5072dfa44cd28dece7d6264bdc8cfaba779525cecd7ba"
+  },
+  "other_years": [
+   {
+    "sheet": "94201060",
+    "date": "20250222",
+    "reason": "該圖幅在所用版本中沒有其他年份的資料。負責人 2026-12-24 指示使用現有最新資料"
+   },
+   {
+    "sheet": "95204051",
+    "date": "20250222",
+    "reason": "該圖幅在所用版本中沒有其他年份的資料。負責人 2026-12-24 指示使用現有最新資料"
+   }
+  ],
+  "other_datums": [
+   {
+    "sheet": "94201060",
+    "datum": "TWD97[2020]",
+    "reason": "道路不經過此幅，與鄰幅重疊處高差為零"
+   },
+   {
+    "sheet": "95204051",
+    "datum": "TWD97[2020]",
+    "reason": "道路不經過此幅，與鄰幅重疊處高差為零"
+   }
+  ]
+ },
+ "road": {
+  "title": "國道及省道（含快速公路以上等級）道路中線",
+  "url": "https://data.gov.tw/dataset/73232",
+  "license": "政府資料開放授權條款第 1 版",
+  "attribution": "內政部國土測繪中心 2026",
+  "sha256": "3ef1ce96d3fe1bfa75d343c4b5bc0ae3a47ccc14b7a969f8555be192436f29b9",
+  "number": "台1",
+  "heading": "east",
+  "width_m": 7.0,
+  "speed_mps": 13.889,
+  "spacing_m": 0.4,
+  "smooth_half_window_m": 10,
+  "max_offset_m": 4.5,
+  "profile_half_window_m": 50
+ },
+ "network": {
+  "snap_m": 20,
+  "bridge_anchor_m": 30,
+  "deck_thickness_m": 1.0,
+  "routes": [
+   {
+    "id": "main",
+    "from": [
+     198177.8,
+     2638900.3
+    ],
+    "to": [
+     201099.6,
+     2641419.8
+    ],
+    "via": []
+   }
+  ],
+  "joins": [
+   {
+    "tile": "tw121_197_2638",
+    "version": "0.1.0",
+    "sha256": "57aab40ea4bb5332f79bf48919b62d661e19df2025d3a96a82e2dc5fa4bd950a",
+    "terrain_only": true
+   },
+   {
+    "tile": "tw121_198_2638",
+    "version": "0.1.0",
+    "sha256": "c33355ca97233ae1d3c6b4b5cf9610ed7a4237156c87f68e78014f2eae05f15e",
+    "terrain_only": true
+   }
+  ],
+  "level_decks": [
+   "北斗橋",
+   "第一溪洲橋",
+   "第三溪洲橋",
+   "第五溪州橋",
+   "第四溪州橋"
+  ]
+ }
+}

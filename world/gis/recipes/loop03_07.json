@@ -1,0 +1,113 @@
+{
+ "release": "loop03-07",
+ "version": "0.1.0",
+ "source_year": 2024,
+ "tiles": [
+  "tw121_179_2506",
+  "tw121_179_2507",
+  "tw121_179_2508",
+  "tw121_180_2508",
+  "tw121_180_2509"
+ ],
+ "buffer_m": 140,
+ "unverified": [
+  {
+   "from_m": 0,
+   "to_m": 4047,
+   "reason": "中線更新於 201412 至 202605，地形日期 20240628 至 20240628，未逐段核對是否相符"
+  },
+  {
+   "from_m": 0,
+   "to_m": 4047,
+   "reason": "每向路寬 7 m 為估計值，慢車道、分隔島、路口與號誌未製作"
+  },
+  {
+   "from_m": 0,
+   "to_m": 4047,
+   "reason": "官方里程與機車通行規定未逐段核對，里程由套件邊界起算"
+  },
+  {
+   "from_m": 0,
+   "to_m": 4047,
+   "reason": "橋梁為簡化橋面，橋寬、厚度、護欄與高程為估計，橋墩未製作"
+  }
+ ],
+ "dtm": {
+  "title": "2026 年版全臺灣 20 公尺網格數值地形模型 DTM 資料",
+  "url": "https://data.gov.tw/dataset/178729",
+  "license": "政府資料開放授權條款第 1 版",
+  "attribution": "內政部 2026",
+  "sheets": [
+   "94182022",
+   "94182023",
+   "94182032",
+   "94182033"
+  ],
+  "sha256": {
+   "94182022dem.hdr": "eb33a77e28a75fbfe20c4c4df0b60fab04d63eb32d87bbfde016d9a8f851c519",
+   "94182022dem.grd": "04fd8f8e7013ffe386a36c96c960595aebce24390e51ca85fc0112c3e610a9bd",
+   "94182023dem.hdr": "5436a5af09f2ccf6f8b0e4f4af8fe183e28035d5fc2db3e3a16cfcb16e263c71",
+   "94182023dem.grd": "eb74355b9a18bc8354cce38e1019cea27f6d3e6c6467bf74475cc55e15e2a304",
+   "94182032dem.hdr": "1479d3286fec86e9bff553758cf8edd835b24da3dd6a3d6c337fdd43e001e408",
+   "94182032dem.grd": "08dc40e8be6f16bf7f0e1912856e8ab6678dd1cf6128c929ae2e1af008661c29",
+   "94182033dem.hdr": "6d5b0dc076f5678511a3aa0d6810fbb0f13ea9cc7e261aa96927494d45c1056e",
+   "94182033dem.grd": "78dc4b0939b5e8ffd473989296ea283997110e981ebee204b1e8659e0e12a9b6"
+  },
+  "other_years": []
+ },
+ "road": {
+  "title": "國道及省道（含快速公路以上等級）道路中線",
+  "url": "https://data.gov.tw/dataset/73232",
+  "license": "政府資料開放授權條款第 1 版",
+  "attribution": "內政部國土測繪中心 2026",
+  "sha256": "3ef1ce96d3fe1bfa75d343c4b5bc0ae3a47ccc14b7a969f8555be192436f29b9",
+  "number": "台1",
+  "heading": "north",
+  "width_m": 7.0,
+  "speed_mps": 13.889,
+  "spacing_m": 0.4,
+  "smooth_half_window_m": 10,
+  "max_offset_m": 4.5,
+  "profile_half_window_m": 50
+ },
+ "network": {
+  "snap_m": 3.0,
+  "bridge_anchor_m": 30,
+  "deck_thickness_m": 1.0,
+  "routes": [
+   {
+    "id": "main",
+    "from": [
+     179620.0,
+     2505900.6
+    ],
+    "to": [
+     180265.1,
+     2510099.6
+    ],
+    "via": []
+   }
+  ],
+  "joins": [
+   {
+    "tile": "tw121_179_2505",
+    "version": "0.1.0",
+    "sha256": "75d6456e58cfe072b848dc68244c4b8f599d792787f9dfac23172d03034aa8d0",
+    "terrain_only": true
+   }
+  ],
+  "level_decks": [
+   "民族橋"
+  ],
+  "reverse_ends": [
+   [
+    180253.7,
+    2510099.1
+   ],
+   [
+    179609.4,
+    2505900.8
+   ]
+  ]
+ }
+}

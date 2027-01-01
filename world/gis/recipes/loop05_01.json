@@ -1,0 +1,103 @@
+{
+ "release": "loop05-01",
+ "version": "0.1.0",
+ "source_year": 2023,
+ "tiles": [
+  "tw121_180_2555",
+  "tw121_180_2556",
+  "tw121_180_2557",
+  "tw121_180_2558",
+  "tw121_180_2559"
+ ],
+ "buffer_m": 140,
+ "unverified": [
+  {
+   "from_m": 0,
+   "to_m": 4693,
+   "reason": "中線更新於 201409 至 202412，地形日期 20231216 至 20231216，未逐段核對是否相符"
+  },
+  {
+   "from_m": 0,
+   "to_m": 4693,
+   "reason": "每向路寬 7 m 為估計值，慢車道、分隔島、路口與號誌未製作"
+  },
+  {
+   "from_m": 0,
+   "to_m": 4693,
+   "reason": "官方里程與機車通行規定未逐段核對，里程由套件邊界起算"
+  },
+  {
+   "from_m": 0,
+   "to_m": 4693,
+   "reason": "橋梁為簡化橋面，橋寬、厚度、護欄與高程為估計，橋墩未製作"
+  }
+ ],
+ "dtm": {
+  "title": "2026 年版全臺灣 20 公尺網格數值地形模型 DTM 資料",
+  "url": "https://data.gov.tw/dataset/178729",
+  "license": "政府資料開放授權條款第 1 版",
+  "attribution": "內政部 2026",
+  "sheets": [
+   "94192043",
+   "94192053",
+   "94192063"
+  ],
+  "sha256": {
+   "94192043dem.hdr": "3338adb971809d3852909b9e2de7f4a89d12b314bc1bb28170678e848cb629c3",
+   "94192043dem.grd": "479cb3361ccbaa0ffeb4401cf1e4d4c88d35d577e2e404996d2d0ae65623c97c",
+   "94192053dem.hdr": "b5756f264a433de743cb57ce653a398294df6d67e08aa732abafdee9d767a3cd",
+   "94192053dem.grd": "3ff1e643d5872a8ed7312380d72fff31213497e9b5a767cdee5b7e4cf412c7d9",
+   "94192063dem.hdr": "db03a211fe7d3522ce9e883ed4e8883ec7672ca6d565a6a5c07f7f8e17405b65",
+   "94192063dem.grd": "67a6afcba4329348d10fb2772b9ee87f0a39eb6803b8adb9634614cab4bf29f6"
+  },
+  "other_years": []
+ },
+ "road": {
+  "title": "國道及省道（含快速公路以上等級）道路中線",
+  "url": "https://data.gov.tw/dataset/73232",
+  "license": "政府資料開放授權條款第 1 版",
+  "attribution": "內政部國土測繪中心 2026",
+  "sha256": "3ef1ce96d3fe1bfa75d343c4b5bc0ae3a47ccc14b7a969f8555be192436f29b9",
+  "number": "台1",
+  "heading": "north",
+  "width_m": 7.0,
+  "speed_mps": 13.889,
+  "spacing_m": 0.4,
+  "smooth_half_window_m": 10,
+  "max_offset_m": 4.5,
+  "profile_half_window_m": 50
+ },
+ "network": {
+  "snap_m": 3.0,
+  "bridge_anchor_m": 30,
+  "deck_thickness_m": 1.0,
+  "routes": [
+   {
+    "id": "main",
+    "from": [
+     179900.7,
+     2555347.2
+    ],
+    "to": [
+     180817.6,
+     2560099.6
+    ],
+    "via": []
+   }
+  ],
+  "joins": [],
+  "level_decks": [
+   "茄拔橋"
+  ],
+  "reverse_ends": [
+   [
+    180801.3,
+    2560099.6
+   ],
+   [
+    179900.7,
+    2555369.4
+   ]
+  ]
+ }
+}
